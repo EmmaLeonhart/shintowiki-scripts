@@ -1,4 +1,5 @@
 Q11514556|P612|Q710786|P1013|Q195793|S854|"http://jinja-kikou.net/bunreibunsya.html"
+Q135013495|P612|Q715632|P1013|Q195793|S854|"http://jinja-kikou.net/bunreibunsya.html"
 Q141683073|P612|Q704702|P1013|Q195793|S854|"http://jinja-kikou.net/bunreibunsya.html"
 Q141847702|P612|Q715632|P1013|Q195793|S854|"http://jinja-kikou.net/bunreibunsya.html"
 Q141883217|P612|Q715632|P1013|Q195793|S854|"http://jinja-kikou.net/bunreibunsya.html"
@@ -142,3 +143,4 @@ Q142095818|P612|Q715632|P1013|Q195793|S854|"http://jinja-kikou.net/bunreibunsya.
 Q142095820|P612|Q715632|P1013|Q195793|S854|"http://jinja-kikou.net/bunreibunsya.html"
 Q142095821|P612|Q715632|P1013|Q195793|S854|"http://jinja-kikou.net/bunreibunsya.html"
 Q142095826|P612|Q703633|P1013|Q195793|S854|"http://jinja-kikou.net/bunreibunsya.html"
+Q142322183|P612|Q705949|P1013|Q195793|S854|"http://jinja-kikou.net/bunreibunsya.html"
