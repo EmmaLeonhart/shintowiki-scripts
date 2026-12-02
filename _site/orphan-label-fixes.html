@@ -29,10 +29,10 @@
 
 <h1>Orphan descriptions we can fix with a label</h1>
 <p class="lede">These are shrine items carrying a <b>description</b> in a language with <b>no label</b> in that language — and for which <code>shinto-label-generator/</code> has <b>already generated</b> the missing label.<br><br>On Wikidata the uniqueness constraint is on the <b>(label, description) pair</b>, so a description with no label stakes the half that matters least and can get the eventual label edit rejected: <b>a description with no label costs a label</b>. <code>audit_orphan_descriptions.py</code> therefore <i>removes</i> such descriptions. That is right only where no label exists. Every row below is an orphan we can <b>fix instead of clear</b> — step 2 of the four-step path in <code>docs/description_label_policy.md</code>.</p>
-<p><b>4,081</b> fixable rows across <b>44</b> languages, out of <b>8,260</b> orphan descriptions total. Generated 2026-12-01 20:50 UTC — read-only, one SPARQL request.</p>
+<p><b>4,083</b> fixable rows across <b>44</b> languages, out of <b>8,260</b> orphan descriptions total. Generated 2026-12-02 04:46 UTC — read-only, one SPARQL request.</p>
 <div class="counts">
-<span class="chip"><a href="#uk">uk</a> 2,017 / 3,021 (67%)</span>
-<span class="chip"><a href="#id">id</a> 1,876 / 4,682 (40%)</span>
+<span class="chip"><a href="#uk">uk</a> 2,016 / 3,021 (67%)</span>
+<span class="chip"><a href="#id">id</a> 1,880 / 4,682 (40%)</span>
 <span class="chip"><a href="#nl">nl</a> 66 / 114 (58%)</span>
 <span class="chip"><a href="#fr">fr</a> 15 / 22 (68%)</span>
 <span class="chip"><a href="#ar">ar</a> 7 / 14 (50%)</span>
@@ -42,11 +42,11 @@
 <span class="chip"><a href="#he">he</a> 4 / 6 (67%)</span>
 <span class="chip"><a href="#zh">zh</a> 4 / 6 (67%)</span>
 <span class="chip"><a href="#el">el</a> 4 / 4 (100%)</span>
-<span class="chip"><a href="#bn">bn</a> 4 / 6 (67%)</span>
 <span class="chip"><a href="#es">es</a> 3 / 9 (33%)</span>
 <span class="chip"><a href="#ro">ro</a> 3 / 4 (75%)</span>
 <span class="chip"><a href="#min">min</a> 3 / 4 (75%)</span>
 <span class="chip"><a href="#fa">fa</a> 3 / 5 (60%)</span>
+<span class="chip"><a href="#bn">bn</a> 3 / 6 (50%)</span>
 <span class="chip"><a href="#ast">ast</a> 3 / 4 (75%)</span>
 <span class="chip"><a href="#tr">tr</a> 3 / 4 (75%)</span>
 <span class="chip"><a href="#pt">pt</a> 3 / 6 (50%)</span>
@@ -76,12 +76,11 @@
 <span class="chip"><a href="#da">da</a> 1 / 5 (20%)</span>
 <span class="chip"><a href="#as">as</a> 1 / 2 (50%)</span>
 </div>
-<h2 id="uk">uk — 2,017 fixable
+<h2 id="uk">uk — 2,016 fixable
  <span class="muted">of 3,021 orphans</span>
 </h2>
-<details><summary>QuickStatements for all 2,017 (uk labels)</summary><textarea readonly onclick="this.select()">Q106852581	Luk	&quot;Святилище Оіва Инарі Тамія&quot;
+<details><summary>QuickStatements for all 2,016 (uk labels)</summary><textarea readonly onclick="this.select()">Q106852581	Luk	&quot;Святилище Оіва Инарі Тамія&quot;
 Q109927163	Luk	&quot;Святилище Мотодзюку&quot;
-Q109929443	Luk	&quot;Святилище Накатё Хікави&quot;
 Q109973515	Luk	&quot;Святилище Асахікави&quot;
 Q110064143	Luk	&quot;Святилище Хананокі Инарі&quot;
 Q110128368	Luk	&quot;Святилище Футахасіри&quot;
@@ -2099,7 +2098,6 @@ Q99463928	Luk	&quot;Святилище Цусіми&quot;</textarea><p class="mu
 <div class="wrap"><table><thead><tr><th>item</th><th>our label</th><th>existing description</th></tr></thead><tbody>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q106852581">Q106852581</a></td><td class="lab">Святилище Оіва Инарі Тамія</td><td class="muted">синтоїстське святилище в Японії</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q109927163">Q109927163</a></td><td class="lab">Святилище Мотодзюку</td><td class="muted">синтоїстське святилище в Японії</td></tr>
-<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q109929443">Q109929443</a></td><td class="lab">Святилище Накатё Хікави</td><td class="muted">синтоїстське святилище в Японії</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q109973515">Q109973515</a></td><td class="lab">Святилище Асахікави</td><td class="muted">синтоїстське святилище в Японії</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q110064143">Q110064143</a></td><td class="lab">Святилище Хананокі Инарі</td><td class="muted">синтоїстське святилище в Японії</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q110128368">Q110128368</a></td><td class="lab">Святилище Футахасіри</td><td class="muted">Синтоїстське святилище у префектурі Міяґі, Японія</td></tr>
@@ -4115,10 +4113,10 @@ Q99463928	Luk	&quot;Святилище Цусіми&quot;</textarea><p class="mu
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q98972336">Q98972336</a></td><td class="lab">Святилище Сіраторі</td><td class="muted">Синтоїстське святилище у префектурі Айті, Японія</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q99463928">Q99463928</a></td><td class="lab">Святилище Цусіми</td><td class="muted">Синтоїстське святилище у префектурі Канаґава, Японія</td></tr>
 </tbody></table></div>
-<h2 id="id">id — 1,876 fixable
+<h2 id="id">id — 1,880 fixable
  <span class="muted">of 4,682 orphans</span>
 </h2>
-<details><summary>QuickStatements for all 1,876 (id labels)</summary><textarea readonly onclick="this.select()">Q11395081	Lid	&quot;Kuil Fuji Omuro Sengen&quot;
+<details><summary>QuickStatements for all 1,880 (id labels)</summary><textarea readonly onclick="this.select()">Q11395081	Lid	&quot;Kuil Fuji Omuro Sengen&quot;
 Q11459659	Lid	&quot;Kuil Fujisan Shimomiya Omuro Sengen&quot;
 Q11509681	Lid	&quot;Kuil Himure Hachimangū&quot;
 Q11548625	Lid	&quot;Kuil Mito Tōshō-gū&quot;
@@ -4333,6 +4331,7 @@ Q134602882	Lid	&quot;Kuil Torimi&quot;
 Q134603019	Lid	&quot;Kuil Inaoi&quot;
 Q134603043	Lid	&quot;Kuil Yamatsumi&quot;
 Q134603054	Lid	&quot;Kuil Sekison&quot;
+Q134603055	Lid	&quot;Kuil Nishi&quot;
 Q134603069	Lid	&quot;Kuil Yokoyama&quot;
 Q134603072	Lid	&quot;Kuil Miyayama&quot;
 Q134603075	Lid	&quot;Kuil Hokushin&quot;
@@ -4697,6 +4696,7 @@ Q134989039	Lid	&quot;Kuil Kanda&quot;
 Q134989051	Lid	&quot;Kuil Matsumoto&quot;
 Q134989057	Lid	&quot;Kuil Sugio&quot;
 Q134989059	Lid	&quot;Kuil Shimizu&quot;
+Q134989063	Lid	&quot;Kuil Ebisu&quot;
 Q134989073	Lid	&quot;Kuil Osaki&quot;
 Q134989083	Lid	&quot;Kuil Kahakamino&quot;
 Q134989126	Lid	&quot;Kuil Nagamine&quot;
@@ -5231,6 +5231,7 @@ Q135434236	Lid	&quot;Kuil Takino&quot;
 Q135434237	Lid	&quot;Kuil Ukemochi&quot;
 Q135434243	Lid	&quot;Kuil Kogarasu&quot;
 Q135434249	Lid	&quot;Kuil Shibi&quot;
+Q135434258	Lid	&quot;Kuil Okusu&quot;
 Q135434259	Lid	&quot;Kuil Kinpo&quot;
 Q135434264	Lid	&quot;Kuil Iitomi&quot;
 Q135434281	Lid	&quot;Kuil Nakama&quot;
@@ -5820,6 +5821,7 @@ Q135463483	Lid	&quot;Kuil Zaō&quot;
 Q135463507	Lid	&quot;Kuil Fudō&quot;
 Q135463511	Lid	&quot;Kuil Kosaka&quot;
 Q135463532	Lid	&quot;Kuil Shirahige-sha&quot;
+Q135463554	Lid	&quot;Kuil Minamiikazawa&quot;
 Q135463556	Lid	&quot;Kuil Akiba&quot;
 Q135463557	Lid	&quot;Kuil Ohosahano&quot;
 Q135463558	Lid	&quot;Kuil Kinpo&quot;
@@ -6210,6 +6212,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134603019">Q134603019</a></td><td class="lab">Kuil Inaoi</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134603043">Q134603043</a></td><td class="lab">Kuil Yamatsumi</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134603054">Q134603054</a></td><td class="lab">Kuil Sekison</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134603055">Q134603055</a></td><td class="lab">Kuil Nishi</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134603069">Q134603069</a></td><td class="lab">Kuil Yokoyama</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134603072">Q134603072</a></td><td class="lab">Kuil Miyayama</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134603075">Q134603075</a></td><td class="lab">Kuil Hokushin</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
@@ -6574,6 +6577,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134989051">Q134989051</a></td><td class="lab">Kuil Matsumoto</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134989057">Q134989057</a></td><td class="lab">Kuil Sugio</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134989059">Q134989059</a></td><td class="lab">Kuil Shimizu</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134989063">Q134989063</a></td><td class="lab">Kuil Ebisu</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134989073">Q134989073</a></td><td class="lab">Kuil Osaki</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134989083">Q134989083</a></td><td class="lab">Kuil Kahakamino</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134989126">Q134989126</a></td><td class="lab">Kuil Nagamine</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
@@ -7108,6 +7112,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135434237">Q135434237</a></td><td class="lab">Kuil Ukemochi</td><td class="muted">kuil Shinto di Prefektur Kagoshima, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135434243">Q135434243</a></td><td class="lab">Kuil Kogarasu</td><td class="muted">kuil Shinto di Prefektur Kagoshima, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135434249">Q135434249</a></td><td class="lab">Kuil Shibi</td><td class="muted">kuil Shinto di Prefektur Kagoshima, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135434258">Q135434258</a></td><td class="lab">Kuil Okusu</td><td class="muted">kuil Shinto di Prefektur Kagoshima, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135434259">Q135434259</a></td><td class="lab">Kuil Kinpo</td><td class="muted">kuil Shinto di Prefektur Kagoshima, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135434264">Q135434264</a></td><td class="lab">Kuil Iitomi</td><td class="muted">kuil Shinto di Prefektur Kagoshima, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135434281">Q135434281</a></td><td class="lab">Kuil Nakama</td><td class="muted">kuil Shinto di Prefektur Kagoshima, Jepang</td></tr>
@@ -7697,6 +7702,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135463507">Q135463507</a></td><td class="lab">Kuil Fudō</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135463511">Q135463511</a></td><td class="lab">Kuil Kosaka</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135463532">Q135463532</a></td><td class="lab">Kuil Shirahige-sha</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135463554">Q135463554</a></td><td class="lab">Kuil Minamiikazawa</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135463556">Q135463556</a></td><td class="lab">Kuil Akiba</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135463557">Q135463557</a></td><td class="lab">Kuil Ohosahano</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135463558">Q135463558</a></td><td class="lab">Kuil Kinpo</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
@@ -8151,19 +8157,6 @@ Q17128375	Lel	&quot;Ιερό Σιρακαμι&quot;</textarea><p class="muted">P
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q131227053">Q131227053</a></td><td class="lab">Ιερό Ονο</td><td class="muted">σελίδα αποσαφήνισης</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q17128375">Q17128375</a></td><td class="lab">Ιερό Σιρακαμι</td><td class="muted">σελίδα αποσαφήνισης εγχειρημάτων Wikimedia</td></tr>
 </tbody></table></div>
-<h2 id="bn">bn — 4 fixable
- <span class="muted">of 6 orphans</span>
-</h2>
-<details><summary>QuickStatements for all 4 (bn labels)</summary><textarea readonly onclick="this.select()">Q11558526	Lbn	&quot;ফ়ুশিমা মন্দির&quot;
-Q123530063	Lbn	&quot;বাতাত্সুমি মন্দির&quot;
-Q131227053	Lbn	&quot;ওনো মন্দির&quot;
-Q17128375	Lbn	&quot;শিরাকামি মন্দির&quot;</textarea><p class="muted">Paste-ready. Delivery still goes through the daily drip — this box is for looking, not a second road to Wikidata.</p></details>
-<div class="wrap"><table><thead><tr><th>item</th><th>our label</th><th>existing description</th></tr></thead><tbody>
-<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q11558526">Q11558526</a></td><td class="lab">ফ়ুশিমা মন্দির</td><td class="muted">উইকিমিডিয়ার দ্ব্যর্থতা নিরসন পাতা</td></tr>
-<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q123530063">Q123530063</a></td><td class="lab">বাতাত্সুমি মন্দির</td><td class="muted">উইকিমিডিয়ার দ্ব্যর্থতা নিরসন পাতা</td></tr>
-<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q131227053">Q131227053</a></td><td class="lab">ওনো মন্দির</td><td class="muted">উইকিমিডিয়ার দ্ব্যর্থতা নিরসন পাতা</td></tr>
-<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q17128375">Q17128375</a></td><td class="lab">শিরাকামি মন্দির</td><td class="muted">উইকিমিডিয়া দ্ব্যর্থতা নিরসন পাতা</td></tr>
-</tbody></table></div>
 <h2 id="es">es — 3 fixable
  <span class="muted">of 9 orphans</span>
 </h2>
@@ -8207,6 +8200,17 @@ Q17128375	Lfa	&quot;معبد شیراکامی&quot;</textarea><p class="muted">P
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q11558526">Q11558526</a></td><td class="lab">معبد فوشیما</td><td class="muted">یک صفحهٔ ابهامزدایی در ویکیپدیا</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q131227053">Q131227053</a></td><td class="lab">معبد اونو</td><td class="muted">یک صفحهٔ ابهامزدایی در ویکیمدیا</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q17128375">Q17128375</a></td><td class="lab">معبد شیراکامی</td><td class="muted">یک صفحهٔ ابهامزدایی در ویکیپدیا</td></tr>
+</tbody></table></div>
+<h2 id="bn">bn — 3 fixable
+ <span class="muted">of 6 orphans</span>
+</h2>
+<details><summary>QuickStatements for all 3 (bn labels)</summary><textarea readonly onclick="this.select()">Q11558526	Lbn	&quot;ফ়ুশিমা মন্দির&quot;
+Q123530063	Lbn	&quot;বাতাত্সুমি মন্দির&quot;
+Q131227053	Lbn	&quot;ওনো মন্দির&quot;</textarea><p class="muted">Paste-ready. Delivery still goes through the daily drip — this box is for looking, not a second road to Wikidata.</p></details>
+<div class="wrap"><table><thead><tr><th>item</th><th>our label</th><th>existing description</th></tr></thead><tbody>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q11558526">Q11558526</a></td><td class="lab">ফ়ুশিমা মন্দির</td><td class="muted">উইকিমিডিয়ার দ্ব্যর্থতা নিরসন পাতা</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q123530063">Q123530063</a></td><td class="lab">বাতাত্সুমি মন্দির</td><td class="muted">উইকিমিডিয়ার দ্ব্যর্থতা নিরসন পাতা</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q131227053">Q131227053</a></td><td class="lab">ওনো মন্দির</td><td class="muted">উইকিমিডিয়ার দ্ব্যর্থতা নিরসন পাতা</td></tr>
 </tbody></table></div>
 <h2 id="ast">ast — 3 fixable
  <span class="muted">of 4 orphans</span>
