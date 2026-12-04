@@ -1,7 +1,7 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q141983290 -->
 <!-- JA: 芦倉八幡神社 | EN_LABEL: (none) | BUCKET: b -->
 <!-- ARTICLE: https://ja.wikipedia.org/wiki/%E8%8A%A6%E5%80%89%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE -->
-<!-- ANSWER: -->
+<!-- ANSWER: KANA: あしくらはちまんじんじゃ -->
 <!-- TASK: read the LEAD above and give this shrine's reading as MODERN HIRAGANA, for Wikidata P1814 (name in kana). Fill ANSWER with exactly one of:
   KANA: <hiragana>        the LEAD states this reading
   GUESS: <hiragana>       the lead states no reading; this is derived (below)
