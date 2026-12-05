@@ -1,7 +1,7 @@
-<!-- ITEM: https://www.wikidata.org/wiki/Q141983290 -->
-<!-- JA: 芦倉八幡神社 | EN_LABEL: (none) | BUCKET: b -->
-<!-- ARTICLE: https://ja.wikipedia.org/wiki/%E8%8A%A6%E5%80%89%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE -->
-<!-- ANSWER: KANA: あしくらはちまんじんじゃ -->
+<!-- ITEM: https://www.wikidata.org/wiki/Q142382638 -->
+<!-- JA: 日枝大神 | EN_LABEL: (none) | BUCKET: b -->
+<!-- ARTICLE: https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9E%9D%E5%A4%A7%E7%A5%9E_%28%E6%A8%AA%E6%B5%9C%E5%B8%82%29 -->
+<!-- ANSWER: -->
 <!-- TASK: read the LEAD above and give this shrine's reading as MODERN HIRAGANA, for Wikidata P1814 (name in kana). Fill ANSWER with exactly one of:
   KANA: <hiragana>        the LEAD states this reading
   GUESS: <hiragana>       the lead states no reading; this is derived (below)
@@ -12,4 +12,4 @@ Rules: give the reading of the SHRINE NAME itself, not a 通称 (common name), n
 When ANSWER is filled this file is done. -->
 
 == LEAD ==
-芦倉八幡神社（あしくらはちまんじんじゃ）は、岐阜県大野郡白川村芦倉にある神社（八幡神社）である。
+日枝大神（ひえおおかみ）は、神奈川県横浜市磯子区磯子に鎮座する神社。
