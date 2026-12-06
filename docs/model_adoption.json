@@ -1,7 +1,7 @@
 {
   "population": {
-    "shrines": 30769,
-    "temples": 27719
+    "shrines": 30771,
+    "temples": 27727
   },
   "reisai": {
     "shrine_items": 3155,
@@ -10,8 +10,8 @@
     "missing_role": 0,
     "with_p793": 102,
     "referenced": 3141,
-    "global_stmts": 10495,
-    "global_any_role": 3359,
+    "global_stmts": 10508,
+    "global_any_role": 3360,
     "global_reisai_role": 3337
   },
   "bunrei": {
@@ -46,11 +46,11 @@
     "legacy_on_p1552": 0
   },
   "p14005": {
-    "items": 4769,
-    "stmts": 5876,
-    "referenced": 3220,
+    "items": 4771,
+    "stmts": 5878,
+    "referenced": 3225,
     "distinct_ranks": 35,
-    "on_humans": 3844,
+    "on_humans": 3846,
     "on_shrines": 923
   },
   "list_membership": {
@@ -69,11 +69,11 @@
   "sango": {
     "stmts": 7755,
     "on_temples": 7605,
-    "temple_p1448_all": 15950
+    "temple_p1448_all": 15954
   },
   "p571": {
     "shrines": 1177,
-    "temples": 3147
+    "temples": 3153
   },
   "identifiers": {
     "p11250": 5773,
@@ -81,7 +81,7 @@
     "p13677": 5090
   },
   "en_labels": {
-    "shrines_en": 28057,
-    "temples_en": 21789
+    "shrines_en": 28058,
+    "temples_en": 21811
   }
 }
