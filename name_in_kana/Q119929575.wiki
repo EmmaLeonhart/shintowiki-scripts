@@ -1,7 +1,7 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q119929575 -->
 <!-- JA: 神部神社 | EN_LABEL: Kanbe Shrine | BUCKET: a -->
 <!-- ARTICLE: https://ja.wikipedia.org/wiki/%E7%A5%9E%E9%83%A8%E7%A5%9E%E7%A4%BE_%28%E5%8D%97%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%E5%B8%82%E4%B8%8B%E5%AE%AE%E5%9C%B0%29 -->
-<!-- ANSWER: -->
+<!-- ANSWER: KANA: かんべじんじゃ -->
 <!-- TASK: this shrine's reading is DISPUTED between two mechanical sources, and the lead above is the tiebreak.
   CANDIDATE A (from the English label): かんべじんじゃ
   CANDIDATE B (from other shrines whose Japanese name is identical): かむへのじんじゃ

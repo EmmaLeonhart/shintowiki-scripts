@@ -1,7 +1,7 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q70203929 -->
 <!-- JA: 桑原神社 | EN_LABEL: Kuwabara Shrine | BUCKET: a -->
 <!-- ARTICLE: https://ja.wikipedia.org/wiki/%E6%A1%91%E5%8E%9F%E7%A5%9E%E7%A4%BE_%28%E5%B8%B8%E7%B7%8F%E5%B8%82%29 -->
-<!-- ANSWER: -->
+<!-- ANSWER: KANA: くわばらじんじゃ -->
 <!-- TASK: this shrine's reading is DISPUTED between two mechanical sources, and the lead above is the tiebreak.
   CANDIDATE A (from the English label): くわばらじんじゃ
   CANDIDATE B (from other shrines whose Japanese name is identical): くわはらじんじゃ
