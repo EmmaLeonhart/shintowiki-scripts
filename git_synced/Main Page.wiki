@@ -6,16 +6,6 @@ We have [https://shinto.miraheze.org/wiki/Special:PrefixIndex?prefix=&namespace=
 
 == Tasks ==
 
-See [[User:EmmaBot]] for current tasks being done cleaning up this wiki.
-
-For decisions / blockers the bot agents need Emma to answer, see '''[[Open questions]]''' — that page is the wiki-side interface where agents post questions and Emma answers them. Edit it directly on the wiki; the answers propagate down to agents on their next session.
-
-=== Current tasks ===
-
-* Clearing the massive histories of pages to make the wiki no longer cause issues for miraheze
-* Updating the task list here
-
-=== Future tasks ===
-* Hopefully Miraheze will accept our new structure. But there are long term concerns
+Get github actions working again. Miraheze disabled it and without it most of our stuff does not work anymore.
 [[Category:Uncategorized pages]]
 [[Category:git synced pages]]
