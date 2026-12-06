@@ -1,5 +1,5 @@
 {
- "_refreshed": "2026-11-29",
+ "_refreshed": "2026-12-06",
  "reisai.txt": [
   "Q100464312|P837|Q2995|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E4%BB%B2%E7%A5%9E%E7%A4%BE_%28%E6%9D%BE%E5%B4%8E%E7%94%BA%29\"",
   "Q100544140|P837|Q2919|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E6%B8%8B%E5%B7%9D%E7%A5%9E%E7%A4%BE_%28%E5%B0%BE%E5%BC%B5%E6%97%AD%E5%B8%82%29\"",
@@ -14956,7 +14956,9 @@
   "Q92454321|P547|Q1284081|P1480|Q18122778|S4656|\"https://ja.wikipedia.org/wiki/%E9%B3%A5%E8%B0%B7%E5%8F%A3%E5%8F%A4%E5%A2%B3\"",
   "Q966298|P119|Q11462119|S4656|\"https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A5%A0%E5%85%AC%E5%BE%A1%E5%A2%93%E6%89%80\""
  ],
- "en_labels_sonnet.txt": [],
+ "en_labels_sonnet.txt": [
+  "Q135463918|Len|\"Iyahiko-sha Shrine\""
+ ],
  "name_in_kana.txt": [],
  "p6262_fandom_links.txt": [],
  "p11250_miraheze_links.txt": [],
@@ -15252,6 +15254,7 @@
   "Q11614619|P825|Q455602|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E8%8A%9D%E5%A4%A7%E7%A5%9E%E5%AE%AE\"",
   "Q11614668|P825|Q171977|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E8%8A%9D%E6%9D%B1%E7%85%A7%E5%AE%AE\"",
   "Q11615937|P825|Q1781862|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E8%8A%B8%E8%83%BD%E6%B5%85%E9%96%93%E7%A5%9E%E7%A4%BE\"",
+  "Q11616260|P825|Q313119|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E8%8B%A5%E5%AE%AE%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE_%28%E8%B1%8A%E5%BE%8C%E9%AB%98%E7%94%B0%E5%B8%82%29\"",
   "Q11618808|P825|Q232803|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E8%8D%92%E7%94%B0%E5%85%AB%E5%B9%A1%E5%AE%AE_%28%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82%29\"",
   "Q11618808|P825|Q317997|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E8%8D%92%E7%94%B0%E5%85%AB%E5%B9%A1%E5%AE%AE_%28%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82%29\"",
   "Q11618808|P825|Q56344982|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E8%8D%92%E7%94%B0%E5%85%AB%E5%B9%A1%E5%AE%AE_%28%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82%29\"",
@@ -16699,6 +16702,5 @@
   "Q135039560|P13723|Q135160342|S4656|\"https://ja.wikipedia.org/wiki/阿久比神社\"",
   "Q135040049|P13723|Q135160342|S4656|\"https://ja.wikipedia.org/wiki/配志和神社\""
  ],
- "address_citation_from_article.txt": [],
- "_attempted": "2026-12-05"
+ "address_citation_from_article.txt": []
 }
