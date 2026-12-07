@@ -1,7 +1,7 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q135040013 -->
 <!-- JA: 石神社 | EN_LABEL: Ishikamino Shrine | BUCKET: a -->
 <!-- ARTICLE: (none) -->
-<!-- ANSWER: -->
+<!-- ANSWER: NO_KANA: no lead; both candidates are real register-style readings of 石神社 (いしかみの / いは(わ)の) and nothing distinguishes which belongs to the 陸奥国桃生郡 entry -->
 <!-- TASK: this shrine's reading is DISPUTED between two mechanical sources, and the lead above is the tiebreak.
   CANDIDATE A (from the English label): いしかみのじんじゃ
   CANDIDATE B (from other shrines whose Japanese name is identical): いはのじんじゃ
