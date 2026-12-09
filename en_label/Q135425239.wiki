@@ -1,6 +1,6 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q135425239 -->
 <!-- KIND: shrine | JA: 二渡神社 | KANA:  -->
-<!-- ANSWER: -->
+<!-- ANSWER: SKIP: reading unsourceable; this is the 桐生市 (Gunma) 二渡神社 and 二渡 is attested both as ニワタリ (NTA 女川町) and フタワタリ (NTA 中津川市), with no furigana found for the Kiryu shrine, so Niwatari vs Futawatari cannot be decided -->
 <!-- TASK: give this item its English Wikidata label (P1448 is NOT involved; this is the `Len` label).
 Conventions, which are not negotiable -- match the files this folds into:
   shrine: '<Stem> Shrine', e.g. Iino Shrine, Kushikino Shrine.

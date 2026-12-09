@@ -1,7 +1,7 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q135155089 -->
 <!-- JA: 四社神社 | EN_LABEL: Yonsha Shrine | BUCKET: a -->
 <!-- ARTICLE: (none) -->
-<!-- ANSWER: -->
+<!-- ANSWER: NO_KANA: no lead; ししゃ and よんしゃ are both attested for 四社神社 elsewhere (NTA: 天理市 ヨンシャ, 丸亀市 ヨンシャ, 揖斐川町 シシャ, 宇陀郡 ししゃ) and nothing attests the Ibaraki shrine, so neither candidate can be chosen -->
 <!-- TASK: this shrine's reading is DISPUTED between two mechanical sources, and the lead above is the tiebreak.
   CANDIDATE A (from the English label): よんしゃじんじゃ
   CANDIDATE B (from other shrines whose Japanese name is identical): ししゃじんじゃ
