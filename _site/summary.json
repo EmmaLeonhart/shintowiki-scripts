@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T16:28:41.534613+00:00",
+  "generated_utc": "2026-12-10T18:09:21.396899+00:00",
   "stats": {
     "linked_to_wikidata": "?",
     "without_wikidata": "?",
@@ -8,16 +8,16 @@
     "untranslated_japanese": "?",
     "double_category_qids": "?",
     "duplicated_qid_redirects": "?",
-    "total_pages": "?",
-    "total_edits": "?"
+    "total_pages": 11110,
+    "total_edits": 3827109
   },
-  "p11250_pending": 0,
+  "p11250_pending": 6271,
   "backlog_counts": {
-    "3": 0,
-    "4": 0,
-    "5": 0,
+    "3": 1681,
+    "4": 8,
+    "5": 1202,
     "6": 0,
-    "7": 0,
-    "8": 0
+    "7": 393,
+    "8": 5
   }
 }
