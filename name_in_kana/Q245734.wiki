@@ -1,7 +1,7 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q245734 -->
 <!-- JA: 倭文神社 | EN_LABEL: Shitori Shrine | BUCKET: a -->
 <!-- ARTICLE: https://ja.wikipedia.org/wiki/%E5%80%AD%E6%96%87%E7%A5%9E%E7%A4%BE_%28%E6%B9%AF%E6%A2%A8%E6%B5%9C%E7%94%BA%29 -->
-<!-- ANSWER: -->
+<!-- ANSWER: KANA: しとりじんじゃ -->
 <!-- TASK: this shrine's reading is DISPUTED between two mechanical sources, and the lead above is the tiebreak.
   CANDIDATE A (from the English label): しとりじんじゃ
   CANDIDATE B (from other shrines whose Japanese name is identical): しどりじんじゃ

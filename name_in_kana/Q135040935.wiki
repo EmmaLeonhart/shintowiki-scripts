@@ -1,7 +1,7 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q135040935 -->
 <!-- JA: 内神社 | EN_LABEL: Uchino Shrine | BUCKET: a -->
 <!-- ARTICLE: https://ja.wikipedia.org/wiki/%E5%86%85%E7%A5%9E%E7%A4%BE_%28%E6%9D%BE%E6%B1%9F%E5%B8%82%29 -->
-<!-- ANSWER: -->
+<!-- ANSWER: KANA: うちじんじゃ -->
 <!-- TASK: this shrine's reading is DISPUTED between two mechanical sources, and the lead above is the tiebreak.
   CANDIDATE A (from the English label): うちのじんじゃ
   CANDIDATE B (from other shrines whose Japanese name is identical): うちじんじゃ
