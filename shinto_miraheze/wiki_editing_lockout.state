@@ -1,6 +1,6 @@
 {
   "locked": true,
-  "locked_until": "2026-12-19",
-  "reason": "daily edit-test FAILED (HTTPError: 403 Client Error: Forbidden for url: https://shinto.miraheze.org/w/api.php?meta=siteinfo%7Cuserinfo%7Cuserinfo&siprop=general%7Cnamespaces&uiprop=groups%7Crights%7Cblockinfo%7Chasmsg&continue=&action=query&format=json | probe: 403 text/html; charset=UTF-8 271790b cf-ray=a6b71a7ab9ea3c9c-ORD -> cloudflare challenge — our connection, not our UA) — locked until tomorrow's test",
-  "checked": "2026-12-17T15:53:55Z"
+  "locked_until": "2026-12-20",
+  "reason": "daily edit-test FAILED (HTTPError: 403 Client Error: Forbidden for url: https://shinto.miraheze.org/w/api.php?meta=siteinfo%7Cuserinfo%7Cuserinfo&siprop=general%7Cnamespaces&uiprop=groups%7Crights%7Cblockinfo%7Chasmsg&continue=&action=query&format=json | probe: 403 text/html; charset=UTF-8 271800b cf-ray=a6bf54666e75cdc0-ORD -> cloudflare challenge — our connection, not our UA) — locked until tomorrow's test",
+  "checked": "2026-12-18T15:51:33Z"
 }
