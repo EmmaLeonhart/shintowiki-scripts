@@ -1,7 +1,7 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q97202442 -->
 <!-- JA: 天皇神社 | EN_LABEL: Tenno Shrine (Otsu) | BUCKET: a -->
 <!-- ARTICLE: https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%9A%87%E7%A5%9E%E7%A4%BE_%28%E5%A4%A7%E6%B4%A5%E5%B8%82%29 -->
-<!-- ANSWER: -->
+<!-- ANSWER: KANA: てんのうじんじゃ -->
 <!-- TASK: this shrine's reading is DISPUTED between two mechanical sources, and the lead above is the tiebreak.
   CANDIDATE A (from the English label): てんのじんじゃ
   CANDIDATE B (from other shrines whose Japanese name is identical): てんのうじんじゃ
