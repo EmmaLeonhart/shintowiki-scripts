@@ -1,7 +1,7 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q117138364 -->
 <!-- JA: 荒木神社 | EN_LABEL: Araki Shrine (Izunokuni) | BUCKET: a -->
 <!-- ARTICLE: https://ja.wikipedia.org/wiki/%E8%8D%92%E6%9C%A8%E7%A5%9E%E7%A4%BE_%28%E4%BC%8A%E8%B1%86%E3%81%AE%E5%9B%BD%E5%B8%82%29 -->
-<!-- ANSWER: -->
+<!-- ANSWER: KANA: あらきじんじゃ -->
 <!-- TASK: this shrine's reading is DISPUTED between two mechanical sources, and the lead above is the tiebreak.
   CANDIDATE A (from the English label): あらきじんじゃ
   CANDIDATE B (from other shrines whose Japanese name is identical): あらきのじんじゃ
