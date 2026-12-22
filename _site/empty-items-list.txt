@@ -1,4 +1,4 @@
-# 4998 empty items (Special:Export dump). QID	lost	label	url
+# 4908 empty items (Special:Export dump). QID	lost	label	url
 Q72941682	121		https://www.wikidata.org/wiki/Q72941682
 Q137124118	32	Gandhara architecture style	https://www.wikidata.org/wiki/Q137124118
 Q124656401	26	Бөтенроссия Саңгыраулар Телевидениесе	https://www.wikidata.org/wiki/Q124656401
@@ -26,10 +26,8 @@ Q76904190	12	Ar y groesffordd : drama Gymraeg mewn pedair act	https://www.wikida
 Q116251486	12		https://www.wikidata.org/wiki/Q116251486
 Q89747648	12	Gerardo Mosquera	https://www.wikidata.org/wiki/Q89747648
 Q22936934	11	Gruta ornamentada paleolítica	https://www.wikidata.org/wiki/Q22936934
-Q109920591	11		https://www.wikidata.org/wiki/Q109920591
 Q12220698	11	طاحونة السيد فابر	https://www.wikidata.org/wiki/Q12220698
 Q142082762	11	Wim Strörman	https://www.wikidata.org/wiki/Q142082762
-Q137642827	11		https://www.wikidata.org/wiki/Q137642827
 Q109428733	11		https://www.wikidata.org/wiki/Q109428733
 Q106504773	10	Tiny Toon Adventures 6	https://www.wikidata.org/wiki/Q106504773
 Q107006452	10	الفا نیوز کال	https://www.wikidata.org/wiki/Q107006452
@@ -55,9 +53,11 @@ Q45709790	8		https://www.wikidata.org/wiki/Q45709790
 Q142175055	8		https://www.wikidata.org/wiki/Q142175055
 Q140689607	8	Finstack	https://www.wikidata.org/wiki/Q140689607
 Q75564915	8	Jakuba Kolasa Street	https://www.wikidata.org/wiki/Q75564915
+Q141434833	8		https://www.wikidata.org/wiki/Q141434833
 Q111399746	8		https://www.wikidata.org/wiki/Q111399746
 Q138725682	8	Místní rybářský spolek KONICE	https://www.wikidata.org/wiki/Q138725682
 Q142195789	8		https://www.wikidata.org/wiki/Q142195789
+Q125690439	8	Alberto Jurado De La Santa	https://www.wikidata.org/wiki/Q125690439
 Q98072169	7	Tumacë me tulë	https://www.wikidata.org/wiki/Q98072169
 Q22920612	7	Etxeberriko Kharbia	https://www.wikidata.org/wiki/Q22920612
 Q142276935	7		https://www.wikidata.org/wiki/Q142276935
@@ -69,7 +69,6 @@ Q140078956	7	Chapel of Saint Joseph (Luhačovice)	https://www.wikidata.org/wiki/
 Q139906398	7	Dvornikovi	https://www.wikidata.org/wiki/Q139906398
 Q141967665	7		https://www.wikidata.org/wiki/Q141967665
 Q142139263	7	Fort and Jogeshwar Bhagwan Temple	https://www.wikidata.org/wiki/Q142139263
-Q35332356	7		https://www.wikidata.org/wiki/Q35332356
 Q38128166	7	Vifärna	https://www.wikidata.org/wiki/Q38128166
 Q85522467	7	Día Internacional dos Bancos	https://www.wikidata.org/wiki/Q85522467
 Q140962990	7	Category:Hanjiangwan Bridge	https://www.wikidata.org/wiki/Q140962990
@@ -165,6 +164,7 @@ Q142199386	3		https://www.wikidata.org/wiki/Q142199386
 Q135542511	3	서울로보틱스	https://www.wikidata.org/wiki/Q135542511
 Q141451415	3	Westwijk, Vlaardingen	https://www.wikidata.org/wiki/Q141451415
 Q142387297	3	Bitaitana & 4 Ors v Kananura	https://www.wikidata.org/wiki/Q142387297
+Q130251693	2	Nandipa Khubone	https://www.wikidata.org/wiki/Q130251693
 Q109431551	2	Rumpun bangsa Indonesia	https://www.wikidata.org/wiki/Q109431551
 Q65964615	2	Category:Mausoleums in Croatia	https://www.wikidata.org/wiki/Q65964615
 Q140031547	2		https://www.wikidata.org/wiki/Q140031547
@@ -190,6 +190,7 @@ Q96211929	2		https://www.wikidata.org/wiki/Q96211929
 Q11812681	2	Do-San tul	https://www.wikidata.org/wiki/Q11812681
 Q20515273	2	Սյունենց	https://www.wikidata.org/wiki/Q20515273
 Q109256090	2		https://www.wikidata.org/wiki/Q109256090
+Q128739570	2		https://www.wikidata.org/wiki/Q128739570
 Q130499147	2	Team Heather	https://www.wikidata.org/wiki/Q130499147
 Q134251969	2	Brigade de surveillance des aires protégées	https://www.wikidata.org/wiki/Q134251969
 Q135400615	2	文雅儀	https://www.wikidata.org/wiki/Q135400615
@@ -204,18 +205,19 @@ Q131908292	2		https://www.wikidata.org/wiki/Q131908292
 Q131908347	2		https://www.wikidata.org/wiki/Q131908347
 Q101558193	2	Tsung-Han S Hsieh	https://www.wikidata.org/wiki/Q101558193
 Q115530656	2	黒津敏行	https://www.wikidata.org/wiki/Q115530656
-Q142070815	2	Marcia Cabrera	https://www.wikidata.org/wiki/Q142070815
 Q141737999	2	Abdul Khaleque	https://www.wikidata.org/wiki/Q141737999
 Q136473373	1		https://www.wikidata.org/wiki/Q136473373
 Q123550400	1	Pierre Nguyên	https://www.wikidata.org/wiki/Q123550400
 Q142187901	1	Tanwar (caste) of Jamrajas	https://www.wikidata.org/wiki/Q142187901
 Q22348531	1	1940s in fashion	https://www.wikidata.org/wiki/Q22348531
 Q15884201	1	Zender-ontvanger	https://www.wikidata.org/wiki/Q15884201
+Q13362246	1		https://www.wikidata.org/wiki/Q13362246
 Q21994209	1	Вароны	https://www.wikidata.org/wiki/Q21994209
 Q117319099	1	SBS GOLF 2	https://www.wikidata.org/wiki/Q117319099
 Q18733434	1		https://www.wikidata.org/wiki/Q18733434
 Q28968506	1	Mq’invari Q’oruldashi	https://www.wikidata.org/wiki/Q28968506
 Q60942437	1	Catégorie:Lobbyiste par nationalité	https://www.wikidata.org/wiki/Q60942437
+Q13362245	1		https://www.wikidata.org/wiki/Q13362245
 Q25968414	1		https://www.wikidata.org/wiki/Q25968414
 Q61028589	1	تصنيف:بيلاروس في القرن 20	https://www.wikidata.org/wiki/Q61028589
 Q65687060	1	تصنيف:العلاقات الأسترالية الملاوية	https://www.wikidata.org/wiki/Q65687060
@@ -246,6 +248,7 @@ Q61025900	1	تصنيف:أشخاص من مقاطعة هينيبين (منيسوت
 Q65687179	1	تصنيف:علاقات بيلاروس الثنائية	https://www.wikidata.org/wiki/Q65687179
 Q65688843	1	تصنيف:المثلية في ملاوي	https://www.wikidata.org/wiki/Q65688843
 Q142189577	1	Rani	https://www.wikidata.org/wiki/Q142189577
+Q33069823	1		https://www.wikidata.org/wiki/Q33069823
 Q68173194	1	تصنيف:علاقات ملاوي الثنائية	https://www.wikidata.org/wiki/Q68173194
 Q97402199	1	Catégorie:Docteur honoris causa de l'université Toulouse-I-Capitole	https://www.wikidata.org/wiki/Q97402199
 Q25805857	1	Predefinição:SO	https://www.wikidata.org/wiki/Q25805857
@@ -255,18 +258,18 @@ Q31872811	1		https://www.wikidata.org/wiki/Q31872811
 Q86359305	1	Категорія:Старшини (СРСР)	https://www.wikidata.org/wiki/Q86359305
 Q140780103	1	Practice HORA	https://www.wikidata.org/wiki/Q140780103
 Q32929268	1		https://www.wikidata.org/wiki/Q32929268
-Q32985954	1		https://www.wikidata.org/wiki/Q32985954
 Q32988430	1		https://www.wikidata.org/wiki/Q32988430
 Q33115991	1	Category:大學校友	https://www.wikidata.org/wiki/Q33115991
 Q43784793	1	تصنيف:أشخاص من محافظة تشوبوت	https://www.wikidata.org/wiki/Q43784793
 Q56353344	1	nonacog gamma	https://www.wikidata.org/wiki/Q56353344
 Q28746364	1	phone standard VoIP	https://www.wikidata.org/wiki/Q28746364
-Q32986048	1		https://www.wikidata.org/wiki/Q32986048
 Q115222076	1	symbols of Sóc Trăng	https://www.wikidata.org/wiki/Q115222076
 Q118947304	1		https://www.wikidata.org/wiki/Q118947304
 Q120966874	1		https://www.wikidata.org/wiki/Q120966874
 Q131349989	1		https://www.wikidata.org/wiki/Q131349989
+Q142058127	1	Li Lacerda	https://www.wikidata.org/wiki/Q142058127
 Q55405077	1	साँचा:ज्ञानसन्दूक झरने	https://www.wikidata.org/wiki/Q55405077
+Q65160396	1		https://www.wikidata.org/wiki/Q65160396
 Q111180231	1	Wettermann	https://www.wikidata.org/wiki/Q111180231
 Q125661640	1	plateau de jeu	https://www.wikidata.org/wiki/Q125661640
 Q140085953	1	inchworm linear motor of magnetically controlled shape memory alloy	https://www.wikidata.org/wiki/Q140085953
@@ -299,7 +302,6 @@ Q130294293	1	Rührberg (Grenzach-Wyhlen)	https://www.wikidata.org/wiki/Q13029429
 Q135350545	1	The Institute for Stem Cell Science and Regenerative Medicine	https://www.wikidata.org/wiki/Q135350545
 Q141947200	1	عماد بخيت	https://www.wikidata.org/wiki/Q141947200
 Q142366903	1		https://www.wikidata.org/wiki/Q142366903
-Q3372895	1		https://www.wikidata.org/wiki/Q3372895
 Q16482218	1	I Libri Gialli dal 101 al 200	https://www.wikidata.org/wiki/Q16482218
 Q19454255	1	الشماريخ في علم التاريخ	https://www.wikidata.org/wiki/Q19454255
 Q20498205	1	Christianae Fidei Religio	https://www.wikidata.org/wiki/Q20498205
@@ -310,6 +312,7 @@ Q110732585	1	Petting, Germany	https://www.wikidata.org/wiki/Q110732585
 Q121289630	1	Militärorden	https://www.wikidata.org/wiki/Q121289630
 Q125909155	1	matchs de football USM Alger – RS Berkane	https://www.wikidata.org/wiki/Q125909155
 Q130338278	1	Deutsche Poolbillard-Meisterschaft 2007	https://www.wikidata.org/wiki/Q130338278
+Q131895077	1		https://www.wikidata.org/wiki/Q131895077
 Q138575087	1	Eigenumsatz	https://www.wikidata.org/wiki/Q138575087
 Q16698297	1	Скиритида	https://www.wikidata.org/wiki/Q16698297
 Q30750342	1	BASE Fatality List	https://www.wikidata.org/wiki/Q30750342
@@ -355,8 +358,13 @@ Q142089311	1	THE ENNORY LAW	https://www.wikidata.org/wiki/Q142089311
 Q142285557	1	Metadat-AI	https://www.wikidata.org/wiki/Q142285557
 Q142296677	1	Shalion	https://www.wikidata.org/wiki/Q142296677
 Q142380634	1	enviiri	https://www.wikidata.org/wiki/Q142380634
+Q142389369	0	Vanessa Ceban	https://www.wikidata.org/wiki/Q142389369
 Q142248640	0	Charles Liénard sieur de L'Olive	https://www.wikidata.org/wiki/Q142248640
+Q141537330	0	Ratovoherizo Harisoa	https://www.wikidata.org/wiki/Q141537330
+Q142184255	0	Loungesetland	https://www.wikidata.org/wiki/Q142184255
+Q142271005	0	Shamuelle	https://www.wikidata.org/wiki/Q142271005
 Q20611237	0	Çê, Amêdî	https://www.wikidata.org/wiki/Q20611237
+Q31764166	0	Deuba	https://www.wikidata.org/wiki/Q31764166
 Q135652259	0	Yaplu-k by Semafor	https://www.wikidata.org/wiki/Q135652259
 Q142206099	0	Avengers: Time Runs Out	https://www.wikidata.org/wiki/Q142206099
 Q142342150	0	GMX studio	https://www.wikidata.org/wiki/Q142342150
@@ -367,12 +375,16 @@ Q136548412	0	Xataka Android	https://www.wikidata.org/wiki/Q136548412
 Q141994322	0	B'LAO	https://www.wikidata.org/wiki/Q141994322
 Q142100969	0	Pronovix	https://www.wikidata.org/wiki/Q142100969
 Q142143407	0	Restodontê	https://www.wikidata.org/wiki/Q142143407
+Q142156552	0	Kelley Curran	https://www.wikidata.org/wiki/Q142156552
+Q142240587	0	Premios Gala Crack	https://www.wikidata.org/wiki/Q142240587
+Q142308934	0	Leandro Mofacto Pena	https://www.wikidata.org/wiki/Q142308934
 Q110121345	0	Imelrhesse	https://www.wikidata.org/wiki/Q110121345
 Q116371765	0	Premiership of Anwar Ibrahim	https://www.wikidata.org/wiki/Q116371765
 Q117309188	0	Dengonomics	https://www.wikidata.org/wiki/Q117309188
 Q124172827	0	Badgasse (Steyr)	https://www.wikidata.org/wiki/Q124172827
 Q127947373	0	Mission Populaire Libre (Krefeld)	https://www.wikidata.org/wiki/Q127947373
 Q142204060	0	Trinax	https://www.wikidata.org/wiki/Q142204060
+Q142373283	0	The LT Project	https://www.wikidata.org/wiki/Q142373283
 Q48928054	0	Xingye (era)	https://www.wikidata.org/wiki/Q48928054
 Q127698834	0	Genkou	https://www.wikidata.org/wiki/Q127698834
 Q131983483	0	Kōchi script	https://www.wikidata.org/wiki/Q131983483
@@ -385,19 +397,21 @@ Q142086976	0	Insha Allah Khan	https://www.wikidata.org/wiki/Q142086976
 Q142154945	0	Bucharest Writers’ Association	https://www.wikidata.org/wiki/Q142154945
 Q142216297	0	Scouty	https://www.wikidata.org/wiki/Q142216297
 Q142234426	0	Rolf Krieger	https://www.wikidata.org/wiki/Q142234426
-Q142307612	0	Jamala Keif	https://www.wikidata.org/wiki/Q142307612
+Q142388833	0	La Nieve	https://www.wikidata.org/wiki/Q142388833
 Q27478414	0	Harvard Business School Working Paper	https://www.wikidata.org/wiki/Q27478414
 Q103842855	0	临江仙·夜登小阁，忆洛中旧游	https://www.wikidata.org/wiki/Q103842855
 Q112065625	0	Chamaegerinae	https://www.wikidata.org/wiki/Q112065625
 Q140387961	0	International Institute of Tropical Agriculture,vulcanizing unit	https://www.wikidata.org/wiki/Q140387961
 Q140547013	0	Haw Chin Teck	https://www.wikidata.org/wiki/Q140547013
 Q141594603	0	Maaroof Ai	https://www.wikidata.org/wiki/Q141594603
+Q141663347	0	Tonkin creeper	https://www.wikidata.org/wiki/Q141663347
 Q141797978	0	NOX LUX	https://www.wikidata.org/wiki/Q141797978
 Q141914040	0	St. Ignitous University Kabale	https://www.wikidata.org/wiki/Q141914040
 Q142044395	0	Shea butter	https://www.wikidata.org/wiki/Q142044395
 Q142067126	0	Burak Kaan Şimşeker	https://www.wikidata.org/wiki/Q142067126
 Q142226087	0	Virinchi Software	https://www.wikidata.org/wiki/Q142226087
 Q142293000	0		https://www.wikidata.org/wiki/Q142293000
+Q3372895	0	poverty in Mexico	https://www.wikidata.org/wiki/Q3372895
 Q97058839	0	نوای اساتید	https://www.wikidata.org/wiki/Q97058839
 Q118957682	0	TAI Anka-3	https://www.wikidata.org/wiki/Q118957682
 Q131983495	0	Pacumol alphabet	https://www.wikidata.org/wiki/Q131983495
@@ -417,7 +431,6 @@ Q142002691	0	shimano experience center	https://www.wikidata.org/wiki/Q142002691
 Q142084000	0	Sultan Jahan Manzil	https://www.wikidata.org/wiki/Q142084000
 Q142099440	0	RENOVETEC	https://www.wikidata.org/wiki/Q142099440
 Q142100434	0		https://www.wikidata.org/wiki/Q142100434
-Q142104281	0	Ali Yabuz	https://www.wikidata.org/wiki/Q142104281
 Q142172802	0	Televic conference	https://www.wikidata.org/wiki/Q142172802
 Q142176185	0	Marcel Visser	https://www.wikidata.org/wiki/Q142176185
 Q142204218	0	Madeinwork	https://www.wikidata.org/wiki/Q142204218
@@ -428,6 +441,7 @@ Q142235086	0	Brain360	https://www.wikidata.org/wiki/Q142235086
 Q142249359	0	La Maison Convertible	https://www.wikidata.org/wiki/Q142249359
 Q142293771	0	Ximena Santaolalla	https://www.wikidata.org/wiki/Q142293771
 Q142294807	0	60th Sprinters Stakes	https://www.wikidata.org/wiki/Q142294807
+Q5493892	0	Veu Rebel	https://www.wikidata.org/wiki/Q5493892
 Q15302724	0	Stilske figure	https://www.wikidata.org/wiki/Q15302724
 Q38254053	0	Operational Amplifiers	https://www.wikidata.org/wiki/Q38254053
 Q81410947	0	Maharashtra shahid jawan	https://www.wikidata.org/wiki/Q81410947
@@ -444,7 +458,6 @@ Q140181552	0	cylindrical lenses	https://www.wikidata.org/wiki/Q140181552
 Q141638783	0	Kazem Gharibabadi on the International Day against Violence	https://www.wikidata.org/wiki/Q141638783
 Q141640236	0	Aiko Iki	https://www.wikidata.org/wiki/Q141640236
 Q141647222	0	The Ethiopian Cloak – Der Äthiopische Mantel – Il mantello etiope	https://www.wikidata.org/wiki/Q141647222
-Q141663347	0	Tonkin creeper	https://www.wikidata.org/wiki/Q141663347
 Q141663763	0	Mayumi Shiraishi	https://www.wikidata.org/wiki/Q141663763
 Q141663779	0	Natsuka Kurita	https://www.wikidata.org/wiki/Q141663779
 Q141775805	0	Thierburg manor	https://www.wikidata.org/wiki/Q141775805
@@ -529,8 +542,6 @@ Q142215853	0	Tembo	https://www.wikidata.org/wiki/Q142215853
 Q142261110	0	Promenade Hotelaria	https://www.wikidata.org/wiki/Q142261110
 Q142262213	0	Solymare	https://www.wikidata.org/wiki/Q142262213
 Q142274047	0	Didi NG Wing Yin	https://www.wikidata.org/wiki/Q142274047
-Q142296176	0	Stracke Immobilien GmbH	https://www.wikidata.org/wiki/Q142296176
-Q142375358	0	AUTONOMOUS 2027	https://www.wikidata.org/wiki/Q142375358
 Q142379596	0	Sebastian Castro	https://www.wikidata.org/wiki/Q142379596
 Q142388932	0	Lord Carrington of Fulham, Matthew Carrington, Baron Carrington of Fulham	https://www.wikidata.org/wiki/Q142388932
 Q12984178	0	Thirupalliyezhuchi	https://www.wikidata.org/wiki/Q12984178
@@ -646,6 +657,7 @@ Q141502244	0	2026 World Athletics Road Running Championships	https://www.wikidat
 Q141745427	0	LAFA	https://www.wikidata.org/wiki/Q141745427
 Q141757169	0	Kreuz-Ritter Krefeld	https://www.wikidata.org/wiki/Q141757169
 Q141896054	0	Negócio no Mapa	https://www.wikidata.org/wiki/Q141896054
+Q142032538	0	Pregel	https://www.wikidata.org/wiki/Q142032538
 Q142084463	0	Zuschauer.io	https://www.wikidata.org/wiki/Q142084463
 Q142085125	0	Krakow z klasa	https://www.wikidata.org/wiki/Q142085125
 Q142104747	0	LumenPax	https://www.wikidata.org/wiki/Q142104747
@@ -659,7 +671,8 @@ Q142306971	0		https://www.wikidata.org/wiki/Q142306971
 Q142307412	0	Kelma	https://www.wikidata.org/wiki/Q142307412
 Q142309730	0	Vidimax Productions	https://www.wikidata.org/wiki/Q142309730
 Q142340202	0	WielerSchema	https://www.wikidata.org/wiki/Q142340202
-Q142392403	0	FanTiVo21	https://www.wikidata.org/wiki/Q142392403
+Q142392508	0	Being Gordon Ramsay	https://www.wikidata.org/wiki/Q142392508
+Q142395884	0	Category:Encephalartinae	https://www.wikidata.org/wiki/Q142395884
 Q12324993	0	Lovhjemmel	https://www.wikidata.org/wiki/Q12324993
 Q25619640	0	သတိပဋ္ဌာန်	https://www.wikidata.org/wiki/Q25619640
 Q25627473	0	ಡೀಸೆಲ್ ಇಂಜಿನ್	https://www.wikidata.org/wiki/Q25627473
@@ -687,6 +700,7 @@ Q64079608	0	Antarctic continental shelves	https://www.wikidata.org/wiki/Q6407960
 Q65277683	0	ابو القاسم گرگانی	https://www.wikidata.org/wiki/Q65277683
 Q65314237	0	Agency of Statistics (Kosovo)	https://www.wikidata.org/wiki/Q65314237
 Q65407440	0	者减钟	https://www.wikidata.org/wiki/Q65407440
+Q76512128	0		https://www.wikidata.org/wiki/Q76512128
 Q84205472	0	Quanzhou Municipal People's Government	https://www.wikidata.org/wiki/Q84205472
 Q85135031	0	COAR	https://www.wikidata.org/wiki/Q85135031
 Q85989887	0	سمکا سرلما جاترا	https://www.wikidata.org/wiki/Q85989887
@@ -762,7 +776,6 @@ Q141320481	0	國粹主義	https://www.wikidata.org/wiki/Q141320481
 Q141457108	0		https://www.wikidata.org/wiki/Q141457108
 Q141457231	0		https://www.wikidata.org/wiki/Q141457231
 Q141536038	0	Del Giorgio	https://www.wikidata.org/wiki/Q141536038
-Q141537330	0	Ratovoherizo Harisoa	https://www.wikidata.org/wiki/Q141537330
 Q141546761	0	Zemo Bagina	https://www.wikidata.org/wiki/Q141546761
 Q141735958	0	Magic Knight Rayearth	https://www.wikidata.org/wiki/Q141735958
 Q141800231	0	Café de la Montaña Marquetalia	https://www.wikidata.org/wiki/Q141800231
@@ -791,8 +804,10 @@ Q142310981	0	Department of Computer Science, UMMTO	https://www.wikidata.org/wiki
 Q142334378	0		https://www.wikidata.org/wiki/Q142334378
 Q142337416	0	SirZeel	https://www.wikidata.org/wiki/Q142337416
 Q142366995	0	Nakirijja Judith	https://www.wikidata.org/wiki/Q142366995
+Q142367063	0		https://www.wikidata.org/wiki/Q142367063
 Q142377700	0	Sahityasindhika	https://www.wikidata.org/wiki/Q142377700
-Q142398850	0	Florian W. Müller	https://www.wikidata.org/wiki/Q142398850
+Q142388100	0		https://www.wikidata.org/wiki/Q142388100
+Q142391804	0		https://www.wikidata.org/wiki/Q142391804
 Q5999551	0	English (Math-Close to zero)	https://www.wikidata.org/wiki/Q5999551
 Q12424988	0	ग्रहलाघव	https://www.wikidata.org/wiki/Q12424988
 Q12941734	0	लातिन लिपि	https://www.wikidata.org/wiki/Q12941734
@@ -1027,7 +1042,6 @@ Q140190920	0	gain-material	https://www.wikidata.org/wiki/Q140190920
 Q140190923	0	grating-compressor	https://www.wikidata.org/wiki/Q140190923
 Q140196434	0	jaw apparatus	https://www.wikidata.org/wiki/Q140196434
 Q140247110	0	Kategori:Australiska basebolltränare	https://www.wikidata.org/wiki/Q140247110
-Q140307227	0	Jaiaw Presbyterian Church	https://www.wikidata.org/wiki/Q140307227
 Q140420479	0	Category:Inhóspitak	https://www.wikidata.org/wiki/Q140420479
 Q140505038	0	Bafulero	https://www.wikidata.org/wiki/Q140505038
 Q140542886	0	Modasar Chaudhry	https://www.wikidata.org/wiki/Q140542886
@@ -1035,8 +1049,6 @@ Q140595079	0	parliamentary opposition party	https://www.wikidata.org/wiki/Q14059
 Q140645831	0	Tú Y Yo (Raymix and Paulina Rubio song)	https://www.wikidata.org/wiki/Q140645831
 Q140670880	0	Mister Supranacional 2026	https://www.wikidata.org/wiki/Q140670880
 Q140680605	0	Chinchilla laniger	https://www.wikidata.org/wiki/Q140680605
-Q140795039	0	Amélia Borges Rodrigues	https://www.wikidata.org/wiki/Q140795039
-Q140795045	0	Almirante Alexandrino	https://www.wikidata.org/wiki/Q140795045
 Q141082338	0	Новые Симпсоны в кино	https://www.wikidata.org/wiki/Q141082338
 Q141432061	0	101st Academy Awards	https://www.wikidata.org/wiki/Q141432061
 Q141485037	0	Sean Bernardini	https://www.wikidata.org/wiki/Q141485037
@@ -1051,6 +1063,7 @@ Q141550062	0	Gjakova Trail Run	https://www.wikidata.org/wiki/Q141550062
 Q141554348	0	הפארק הגדול	https://www.wikidata.org/wiki/Q141554348
 Q141594178	0	Vastaniidae	https://www.wikidata.org/wiki/Q141594178
 Q141646432	0	Алтинли (маьӀнаш)	https://www.wikidata.org/wiki/Q141646432
+Q141677570	0	Brian Rosenstein	https://www.wikidata.org/wiki/Q141677570
 Q141677854	0	Vahid Alizadeh Razzazi	https://www.wikidata.org/wiki/Q141677854
 Q141689711	0	Lina Òdena	https://www.wikidata.org/wiki/Q141689711
 Q141744902	0	Ryan Myher	https://www.wikidata.org/wiki/Q141744902
@@ -1062,10 +1075,10 @@ Q141801077	0	2027年のMoto3	https://www.wikidata.org/wiki/Q141801077
 Q141807551	0	Canton Deido	https://www.wikidata.org/wiki/Q141807551
 Q141833253	0	Kataali	https://www.wikidata.org/wiki/Q141833253
 Q141865653	0	Tumwebaze Geresem	https://www.wikidata.org/wiki/Q141865653
+Q141873783	0	מבצע שאגת יהודה	https://www.wikidata.org/wiki/Q141873783
 Q141880844	0	Aaron Hart	https://www.wikidata.org/wiki/Q141880844
 Q141943444	0	Escuela Nacional de Arte	https://www.wikidata.org/wiki/Q141943444
 Q141988426	0	1. liga ženského hokeje	https://www.wikidata.org/wiki/Q141988426
-Q141993081	0		https://www.wikidata.org/wiki/Q141993081
 Q142004845	0	The Etnography of Infrastructure	https://www.wikidata.org/wiki/Q142004845
 Q142067613	0	Innospeq	https://www.wikidata.org/wiki/Q142067613
 Q142071310	0	Ejunior EDM	https://www.wikidata.org/wiki/Q142071310
@@ -1093,18 +1106,16 @@ Q142212116	0	Kingsford Smith PL.7	https://www.wikidata.org/wiki/Q142212116
 Q142230131	0	Ahmed alzaidi	https://www.wikidata.org/wiki/Q142230131
 Q142234457	0	Sex pillow	https://www.wikidata.org/wiki/Q142234457
 Q142235565	0	Rehan Katrawale	https://www.wikidata.org/wiki/Q142235565
-Q142237578	0	Lordfilmix	https://www.wikidata.org/wiki/Q142237578
 Q142240575	0	Wohnhaus Danieler Weg 1422	https://www.wikidata.org/wiki/Q142240575
 Q142278618	0	LIKE YOU BETTER (Japanese ver.)	https://www.wikidata.org/wiki/Q142278618
 Q142295086	0	Nhanha, Vathiswa	https://www.wikidata.org/wiki/Q142295086
 Q142318585	0	nguyen thi hang	https://www.wikidata.org/wiki/Q142318585
 Q142322879	0	Ümraniye masaj salonu	https://www.wikidata.org/wiki/Q142322879
 Q142339620	0	Ming Express	https://www.wikidata.org/wiki/Q142339620
+Q142341326	0		https://www.wikidata.org/wiki/Q142341326
 Q142342440	0	Pháp Âm Đốn Ngộ	https://www.wikidata.org/wiki/Q142342440
 Q142349898	0	wkil	https://www.wikidata.org/wiki/Q142349898
 Q142377622	0	Akash Nanda	https://www.wikidata.org/wiki/Q142377622
-Q142388100	0		https://www.wikidata.org/wiki/Q142388100
-Q142391804	0		https://www.wikidata.org/wiki/Q142391804
 Q142396724	0	Finnrian	https://www.wikidata.org/wiki/Q142396724
 Q11797792	0	Olejek neroli	https://www.wikidata.org/wiki/Q11797792
 Q12302522	0	Autonomi (produktivitetsfaktor)	https://www.wikidata.org/wiki/Q12302522
@@ -1197,6 +1208,7 @@ Q31794209	0	کەمانژەن	https://www.wikidata.org/wiki/Q31794209
 Q31794397	0	کچی لوڕ	https://www.wikidata.org/wiki/Q31794397
 Q31796742	0	Олноо өргөгдсөн Монгол улсын Засаг захиргааны нэгжүүд	https://www.wikidata.org/wiki/Q31796742
 Q31820659	0	انڊو - يورپين ٻوليون	https://www.wikidata.org/wiki/Q31820659
+Q31822659	0	Wasaaradda Gaadiidka iyo Duulista Hawada	https://www.wikidata.org/wiki/Q31822659
 Q31823122	0	Menydh Karrek	https://www.wikidata.org/wiki/Q31823122
 Q31823140	0	Gorsav Goonkoyntrel	https://www.wikidata.org/wiki/Q31823140
 Q32132212	0	香港話	https://www.wikidata.org/wiki/Q32132212
@@ -1546,6 +1558,7 @@ Q138819805	0	Aimone di Savoia (1242)	https://www.wikidata.org/wiki/Q138819805
 Q138822011	0	Harmonies	https://www.wikidata.org/wiki/Q138822011
 Q138858933	0	Shreyas Gaikwad	https://www.wikidata.org/wiki/Q138858933
 Q139007515	0	Category:Gedalge (publisher)	https://www.wikidata.org/wiki/Q139007515
+Q139266113	0	Relação de Lex Wexner e Jeffrey Epstein	https://www.wikidata.org/wiki/Q139266113
 Q139496303	0	Black Diamond Museum, Angul	https://www.wikidata.org/wiki/Q139496303
 Q139554089	0	Category:Wolf RPG Editor games	https://www.wikidata.org/wiki/Q139554089
 Q139559399	0	Categoría:Bautistas LGBTQ	https://www.wikidata.org/wiki/Q139559399
@@ -1583,8 +1596,6 @@ Q140685882	0	Category:2026年太平洋颱風季	https://www.wikidata.org/wiki/Q1
 Q140723863	0	Milagros Martín	https://www.wikidata.org/wiki/Q140723863
 Q140757143	0	Category:Organisations based in Serbia	https://www.wikidata.org/wiki/Q140757143
 Q140772627	0	Brazil men's national handball team	https://www.wikidata.org/wiki/Q140772627
-Q140794485	0	Leopoldina Bello	https://www.wikidata.org/wiki/Q140794485
-Q140794587	0	Casa do Minho	https://www.wikidata.org/wiki/Q140794587
 Q140811739	0	2026 CONCACAF Central American Cup	https://www.wikidata.org/wiki/Q140811739
 Q140857662	0	Category:People of Fort Collins, Colorado	https://www.wikidata.org/wiki/Q140857662
 Q140952784	0	概念上の拠出建て方式	https://www.wikidata.org/wiki/Q140952784
@@ -1680,9 +1691,9 @@ Q141920477	0	Les Gribamlous	https://www.wikidata.org/wiki/Q141920477
 Q141950298	0	Josie Gallina	https://www.wikidata.org/wiki/Q141950298
 Q141950300	0	Lucy Gallina	https://www.wikidata.org/wiki/Q141950300
 Q141950313	0	Jacqueline Pennewill	https://www.wikidata.org/wiki/Q141950313
+Q141975550	0	Matthew T. Metzler	https://www.wikidata.org/wiki/Q141975550
 Q141992758	0	Ali Mehdi Hemani	https://www.wikidata.org/wiki/Q141992758
 Q142032254	0	Nafisa El Merghany	https://www.wikidata.org/wiki/Q142032254
-Q142032538	0	Pregel	https://www.wikidata.org/wiki/Q142032538
 Q142041070	0	Kyle Lawson	https://www.wikidata.org/wiki/Q142041070
 Q142055179	0	Sola Bamis	https://www.wikidata.org/wiki/Q142055179
 Q142076350	0	Hannah Zeile	https://www.wikidata.org/wiki/Q142076350
@@ -1709,6 +1720,7 @@ Q142118656	0	Mfana Mogale	https://www.wikidata.org/wiki/Q142118656
 Q142121383	0	Żejtune	https://www.wikidata.org/wiki/Q142121383
 Q142123450	0	Dope Spell	https://www.wikidata.org/wiki/Q142123450
 Q142127626	0	Category:Zaidi	https://www.wikidata.org/wiki/Q142127626
+Q142128442	0		https://www.wikidata.org/wiki/Q142128442
 Q142129018	0	Kate Hallett	https://www.wikidata.org/wiki/Q142129018
 Q142129300	0	Federico Ferrante	https://www.wikidata.org/wiki/Q142129300
 Q142130379	0	Dealcar	https://www.wikidata.org/wiki/Q142130379
@@ -1721,11 +1733,10 @@ Q142139292	0	Amir Bahiru	https://www.wikidata.org/wiki/Q142139292
 Q142141387	0	30RISH	https://www.wikidata.org/wiki/Q142141387
 Q142141390	0		https://www.wikidata.org/wiki/Q142141390
 Q142141967	0	Triwave Consulting LLC	https://www.wikidata.org/wiki/Q142141967
-Q142141968	0	2027 FIFA U-17 World Cup	https://www.wikidata.org/wiki/Q142141968
 Q142143404	0	Беларуска-еменскія адносіны	https://www.wikidata.org/wiki/Q142143404
 Q142144719	0	Daundra La'Trice Logan	https://www.wikidata.org/wiki/Q142144719
+Q142154591	0	Jordan Thompson	https://www.wikidata.org/wiki/Q142154591
 Q142154711	0	Nook-It	https://www.wikidata.org/wiki/Q142154711
-Q142156552	0	Kelley Curran	https://www.wikidata.org/wiki/Q142156552
 Q142157695	0	Адносіны Беларусі і ААЭ	https://www.wikidata.org/wiki/Q142157695
 Q142164175	0	Kitty Devlin	https://www.wikidata.org/wiki/Q142164175
 Q142164179	0	Rosa Hesmondhalgh	https://www.wikidata.org/wiki/Q142164179
@@ -1759,7 +1770,6 @@ Q142221474	0	Sharmila rajaram shinde	https://www.wikidata.org/wiki/Q142221474
 Q142223663	0	Māra Liniņa	https://www.wikidata.org/wiki/Q142223663
 Q142228728	0		https://www.wikidata.org/wiki/Q142228728
 Q142228932	0	Skydance EMEAA	https://www.wikidata.org/wiki/Q142228932
-Q142230006	0	Pezzy Montana	https://www.wikidata.org/wiki/Q142230006
 Q142233597	0	יהדות הרפובליקה הדמוקרטית של קונגו	https://www.wikidata.org/wiki/Q142233597
 Q142234631	0		https://www.wikidata.org/wiki/Q142234631
 Q142242280	0	Department of Computer Science, Jamia Millia Islamia	https://www.wikidata.org/wiki/Q142242280
@@ -1777,7 +1787,6 @@ Q142292278	0	Alison Music Label	https://www.wikidata.org/wiki/Q142292278
 Q142292293	0	Daniel Salinas	https://www.wikidata.org/wiki/Q142292293
 Q142306085	0	2027 Major League Soccer season	https://www.wikidata.org/wiki/Q142306085
 Q142307084	0	Dawn type	https://www.wikidata.org/wiki/Q142307084
-Q142308360	0	Corina Kaufman	https://www.wikidata.org/wiki/Q142308360
 Q142309207	0	पारंपरिक धार्मिक लोकगीत	https://www.wikidata.org/wiki/Q142309207
 Q142311247	0	Chhathiyar songs	https://www.wikidata.org/wiki/Q142311247
 Q142319024	0	Adivasi harvest and ritual customs around Poush Sankranti and Poyla Magh	https://www.wikidata.org/wiki/Q142319024
@@ -1795,9 +1804,10 @@ Q142353289	0	Igor Ivanovich Omelchuk	https://www.wikidata.org/wiki/Q142353289
 Q142361561	0	Climate Change in Tanzania	https://www.wikidata.org/wiki/Q142361561
 Q142361851	0	Mabadiliko ya tabianchi Tanzania	https://www.wikidata.org/wiki/Q142361851
 Q142363003	0		https://www.wikidata.org/wiki/Q142363003
+Q142365108	0		https://www.wikidata.org/wiki/Q142365108
+Q142365118	0		https://www.wikidata.org/wiki/Q142365118
 Q142365686	0	Sreeraj KS	https://www.wikidata.org/wiki/Q142365686
 Q142366939	0	dette publique de l'Italie	https://www.wikidata.org/wiki/Q142366939
-Q142367063	0	dette publique de l'Allemagne	https://www.wikidata.org/wiki/Q142367063
 Q142368426	0	Antonia Rasolondrabary	https://www.wikidata.org/wiki/Q142368426
 Q142373126	0	Template:Formula One constructors	https://www.wikidata.org/wiki/Q142373126
 Q142374105	0		https://www.wikidata.org/wiki/Q142374105
@@ -1806,18 +1816,14 @@ Q142378169	0	Twinomugisha Alex alias Twine and Ors v Uganda	https://www.wikidata
 Q142380396	0	winnowing basket	https://www.wikidata.org/wiki/Q142380396
 Q142381871	0	Birsa Munda Hockey Stadium	https://www.wikidata.org/wiki/Q142381871
 Q142385106	0	Crawlers	https://www.wikidata.org/wiki/Q142385106
-Q142385454	0	Sergey V. Muravyov	https://www.wikidata.org/wiki/Q142385454
 Q142386750	0	Syrian Arab Navy (Ba'athist Syria)	https://www.wikidata.org/wiki/Q142386750
+Q142386923	0	Mo Muong	https://www.wikidata.org/wiki/Q142386923
 Q142386932	0	Категория:Изображения:Обложки синглов Ни-Йо	https://www.wikidata.org/wiki/Q142386932
-Q142388888	0	Dr. Mehmet Zahid Kazandı Muayenehanesi	https://www.wikidata.org/wiki/Q142388888
-Q142392397	0	Dan P. Lyons	https://www.wikidata.org/wiki/Q142392397
-Q142395884	0	Category:Encephalartinae	https://www.wikidata.org/wiki/Q142395884
-Q142396460	0	Sam 2nk	https://www.wikidata.org/wiki/Q142396460
-Q142398590	0	Benito Nieves	https://www.wikidata.org/wiki/Q142398590
 Q11699097	0	Furażowanie	https://www.wikidata.org/wiki/Q11699097
 Q12350453	0	Kapelo de Sankta Andreo	https://www.wikidata.org/wiki/Q12350453
 Q12354907	0	Sanatorio - Kurac-Hotelo Imperial	https://www.wikidata.org/wiki/Q12354907
 Q12354909	0	Sanatorio Richmond	https://www.wikidata.org/wiki/Q12354909
+Q12537184	0	Бәйдібек кесенесі	https://www.wikidata.org/wiki/Q12537184
 Q12542550	0	Ешкімүйіз (шоқжұлдыз)	https://www.wikidata.org/wiki/Q12542550
 Q12560152	0	Рибера-д'Эбре	https://www.wikidata.org/wiki/Q12560152
 Q12565576	0	Технологиялық жұмыссыздық	https://www.wikidata.org/wiki/Q12565576
@@ -1834,6 +1840,7 @@ Q12926864	0	ताज महल	https://www.wikidata.org/wiki/Q12926864
 Q12945648	0	सिरिलिक लिपि	https://www.wikidata.org/wiki/Q12945648
 Q12957266	0	Glavna lista Shahrukh Khan-ovih nagrada i nominacija	https://www.wikidata.org/wiki/Q12957266
 Q13085501	0	Mreža poligona	https://www.wikidata.org/wiki/Q13085501
+Q13166854	0	Белдемчи	https://www.wikidata.org/wiki/Q13166854
 Q13174922	0	Экспрессия	https://www.wikidata.org/wiki/Q13174922
 Q13201401	0	Карнайгул	https://www.wikidata.org/wiki/Q13201401
 Q13201706	0	Мурғи марҷон	https://www.wikidata.org/wiki/Q13201706
@@ -1888,11 +1895,14 @@ Q20581282	0	പാർവതി മിൽസ് ലിമിറ്റഡ്	https
 Q20583796	0	Lalawigan ng Caserta	https://www.wikidata.org/wiki/Q20583796
 Q20583922	0	Lalawigan ng Lucca	https://www.wikidata.org/wiki/Q20583922
 Q20596078	0	भेटिकन सिटी	https://www.wikidata.org/wiki/Q20596078
+Q20611690	0	Ҳақдодов Маҳмадшариф Маҳмудович	https://www.wikidata.org/wiki/Q20611690
 Q20618199	0	סאנט העלענע	https://www.wikidata.org/wiki/Q20618199
 Q20822983	0	सेरेङ्गेटि राष्ट्रिय निकुञ्ज	https://www.wikidata.org/wiki/Q20822983
+Q21703869	0	Տաղաչափություն	https://www.wikidata.org/wiki/Q21703869
 Q21778030	0	Ոսպնյակային անտենա	https://www.wikidata.org/wiki/Q21778030
 Q25388629	0	Туризм на Соломоновых Островах	https://www.wikidata.org/wiki/Q25388629
 Q25400812	0	Wietnamska kawa jajeczna	https://www.wikidata.org/wiki/Q25400812
+Q25403770	0	McLaren 675 LT	https://www.wikidata.org/wiki/Q25403770
 Q25425966	0	Armijska ratna komanda ARK D0 u Konjicu	https://www.wikidata.org/wiki/Q25425966
 Q25472746	0	Eremu urriko hizkuntza	https://www.wikidata.org/wiki/Q25472746
 Q25474438	0	Urbodomo de Weißensee	https://www.wikidata.org/wiki/Q25474438
@@ -2426,6 +2436,7 @@ Q105155957	0	Wikiverzita:Importéři	https://www.wikidata.org/wiki/Q105155957
 Q106024574	0	نيدوكروميل	https://www.wikidata.org/wiki/Q106024574
 Q106437256	0	نادي الوحدة (السعودية)	https://www.wikidata.org/wiki/Q106437256
 Q106543137	0	Castelo de Pannonie	https://www.wikidata.org/wiki/Q106543137
+Q106543352	0	Classificação morfológica das galáxias	https://www.wikidata.org/wiki/Q106543352
 Q106543855	0	Dremio	https://www.wikidata.org/wiki/Q106543855
 Q106547061	0	Olho de cereja	https://www.wikidata.org/wiki/Q106547061
 Q106640528	0	Giant GRB Ring	https://www.wikidata.org/wiki/Q106640528
@@ -2657,6 +2668,7 @@ Q130664311	0	Partido Laborista Brasileño	https://www.wikidata.org/wiki/Q1306643
 Q130742893	0	Indo-Parthian kingdom	https://www.wikidata.org/wiki/Q130742893
 Q130980293	0	He Said She Said	https://www.wikidata.org/wiki/Q130980293
 Q130983698	0	Universidade da Malásia	https://www.wikidata.org/wiki/Q130983698
+Q130983782	0	Megaron Txucarramãe	https://www.wikidata.org/wiki/Q130983782
 Q131177801	0	గ్యాంగ్ ఫైటర్	https://www.wikidata.org/wiki/Q131177801
 Q131177988	0	ప్రేమలో	https://www.wikidata.org/wiki/Q131177988
 Q131177993	0	ప్రేయసి	https://www.wikidata.org/wiki/Q131177993
@@ -2847,7 +2859,6 @@ Q140628904	0	105th Tank Division	https://www.wikidata.org/wiki/Q140628904
 Q140696070	0	Բանգլադեշի Սահմանադրություն	https://www.wikidata.org/wiki/Q140696070
 Q140720038	0	دریی قوری	https://www.wikidata.org/wiki/Q140720038
 Q140756565	0	Galinha Pintadinha: O Filme	https://www.wikidata.org/wiki/Q140756565
-Q140794775	0	Casa da Madeira de Lisboa	https://www.wikidata.org/wiki/Q140794775
 Q140795373	0	Tony Award for Best Actor in a Musical	https://www.wikidata.org/wiki/Q140795373
 Q140800518	0	Austrian Attack	https://www.wikidata.org/wiki/Q140800518
 Q140801043	0	満明寺	https://www.wikidata.org/wiki/Q140801043
@@ -2971,7 +2982,6 @@ Q141964321	0	Gonzalo Ulloa Bohn	https://www.wikidata.org/wiki/Q141964321
 Q141967069	0	Mick Saarloos	https://www.wikidata.org/wiki/Q141967069
 Q141968443	0	namlouvání	https://www.wikidata.org/wiki/Q141968443
 Q141975074	0	Глеб Филимов	https://www.wikidata.org/wiki/Q141975074
-Q141975550	0	Matthew T. Metzler	https://www.wikidata.org/wiki/Q141975550
 Q141975552	0	Patrick Sane	https://www.wikidata.org/wiki/Q141975552
 Q141975558	0	Jacob A. Ware	https://www.wikidata.org/wiki/Q141975558
 Q141986942	0	Festival Ngondo	https://www.wikidata.org/wiki/Q141986942
@@ -2999,7 +3009,6 @@ Q142081424	0	Carson Holmes	https://www.wikidata.org/wiki/Q142081424
 Q142081453	0	Andy Carey	https://www.wikidata.org/wiki/Q142081453
 Q142081476	0	Casey Thomas Brown	https://www.wikidata.org/wiki/Q142081476
 Q142082793	0	Lengua de señas inuit	https://www.wikidata.org/wiki/Q142082793
-Q142083553	0	Event://Ayihundida OlympiqueSenegalBenin	https://www.wikidata.org/wiki/Q142083553
 Q142083590	0	סוף טומאה לצאת	https://www.wikidata.org/wiki/Q142083590
 Q142085466	0	Jason Barnett	https://www.wikidata.org/wiki/Q142085466
 Q142085479	0	Kevin L. Johnson	https://www.wikidata.org/wiki/Q142085479
@@ -3075,7 +3084,6 @@ Q142188127	0	Reed Eugene Friend	https://www.wikidata.org/wiki/Q142188127
 Q142188134	0	Łukasz Gibała	https://www.wikidata.org/wiki/Q142188134
 Q142189147	0	Avenida Carrera 45	https://www.wikidata.org/wiki/Q142189147
 Q142192177	0	受付嬢に告白したくてギルドに通いつめたら英雄になってた	https://www.wikidata.org/wiki/Q142192177
-Q142195362	0	NOW (NowFuture)	https://www.wikidata.org/wiki/Q142195362
 Q142197667	0	Ashton Charles Elmes	https://www.wikidata.org/wiki/Q142197667
 Q142198302	0	クセ強彼女は床にいざなう	https://www.wikidata.org/wiki/Q142198302
 Q142198307	0	はじめてのおにいちゃん	https://www.wikidata.org/wiki/Q142198307
@@ -3093,7 +3101,6 @@ Q142231451	0	Célestine Quillet	https://www.wikidata.org/wiki/Q142231451
 Q142235186	0	Волк Князь	https://www.wikidata.org/wiki/Q142235186
 Q142235589	0	Jaime Lincoln Smith	https://www.wikidata.org/wiki/Q142235589
 Q142236556	0	Southshore University College” formerly “Dominion University College	https://www.wikidata.org/wiki/Q142236556
-Q142236697	0	Tralalero Tralala	https://www.wikidata.org/wiki/Q142236697
 Q142237874	0	Kesebacksstugan	https://www.wikidata.org/wiki/Q142237874
 Q142238031	0	Jonseredsvägen	https://www.wikidata.org/wiki/Q142238031
 Q142241950	0	Serge Keleher	https://www.wikidata.org/wiki/Q142241950
@@ -3108,7 +3115,6 @@ Q142265150	0	Celesta Capital	https://www.wikidata.org/wiki/Q142265150
 Q142267407	0	PeyzaX	https://www.wikidata.org/wiki/Q142267407
 Q142267426	0	BitkiAtlas	https://www.wikidata.org/wiki/Q142267426
 Q142269135	0	くるちの杜100年プロジェクト	https://www.wikidata.org/wiki/Q142269135
-Q142271005	0	Shamuelle G. D’Alessandro	https://www.wikidata.org/wiki/Q142271005
 Q142271503	0	Kodai Iwamoto	https://www.wikidata.org/wiki/Q142271503
 Q142271506	0	Yasuhide Yokoi	https://www.wikidata.org/wiki/Q142271506
 Q142271575	0	Kensaku Oshiro	https://www.wikidata.org/wiki/Q142271575
@@ -3129,7 +3135,6 @@ Q142296614	0	Daniel Ayantoye	https://www.wikidata.org/wiki/Q142296614
 Q142307546	0	Idirak	https://www.wikidata.org/wiki/Q142307546
 Q142308091	0	Chloe Cochrane	https://www.wikidata.org/wiki/Q142308091
 Q142308536	0	光腿神器	https://www.wikidata.org/wiki/Q142308536
-Q142308934	0	Leandro Mofacto Pena	https://www.wikidata.org/wiki/Q142308934
 Q142309190	0	पारंपरिक धार्मिक लोकगीत	https://www.wikidata.org/wiki/Q142309190
 Q142309234	0	खाना पकाने के लिए इस्तेमाल किया जाने वाला पारंपरिक मिट्टी का चूल्हा।	https://www.wikidata.org/wiki/Q142309234
 Q142309284	0	आदिवासी कुरुख़ भाषा में लोकगीत	https://www.wikidata.org/wiki/Q142309284
@@ -3149,6 +3154,7 @@ Q142324400	0	Haitian Global Affairs Network (HGAN)	https://www.wikidata.org/wiki
 Q142325457	0	Uchafuzi wa maji Tanzania	https://www.wikidata.org/wiki/Q142325457
 Q142325612	0	SBbet	https://www.wikidata.org/wiki/Q142325612
 Q142326168	0	Ukame nchini Tanzania	https://www.wikidata.org/wiki/Q142326168
+Q142328332	0	Writer's Legacy Team Magazine	https://www.wikidata.org/wiki/Q142328332
 Q142328671	0	Chukwuemeka Prisca	https://www.wikidata.org/wiki/Q142328671
 Q142328677	0	Ihusa Success	https://www.wikidata.org/wiki/Q142328677
 Q142328680	0	Chukwuemeka Precious	https://www.wikidata.org/wiki/Q142328680
@@ -3158,7 +3164,6 @@ Q142336804	0	Rycle	https://www.wikidata.org/wiki/Q142336804
 Q142336997	0	Vanlanduyt Luk	https://www.wikidata.org/wiki/Q142336997
 Q142339507	0	MATAN TABEK AVIRAM	https://www.wikidata.org/wiki/Q142339507
 Q142339513	0	יהלי מייזלס	https://www.wikidata.org/wiki/Q142339513
-Q142341326	0	Vyro	https://www.wikidata.org/wiki/Q142341326
 Q142341928	0	חשיבה דקדוקית	https://www.wikidata.org/wiki/Q142341928
 Q142341988	0	Messik	https://www.wikidata.org/wiki/Q142341988
 Q142342497	0	Sayak Dhar	https://www.wikidata.org/wiki/Q142342497
@@ -3209,16 +3214,13 @@ Q142362962	0	High Relief Committee	https://www.wikidata.org/wiki/Q142362962
 Q142363090	0	Héctor Sauza	https://www.wikidata.org/wiki/Q142363090
 Q142363115	0	Monã Hotel Teresina - Handwritten Collection	https://www.wikidata.org/wiki/Q142363115
 Q142363988	0	Vladislav Chubarov	https://www.wikidata.org/wiki/Q142363988
-Q142364012	0	category:vulva	https://www.wikidata.org/wiki/Q142364012
 Q142364057	0	InsightBridge Global	https://www.wikidata.org/wiki/Q142364057
 Q142366072	0	Guarding Stars	https://www.wikidata.org/wiki/Q142366072
 Q142366077	0	Free Papua Movement	https://www.wikidata.org/wiki/Q142366077
-Q142366405	0	SEOGeeks	https://www.wikidata.org/wiki/Q142366405
 Q142366548	0	Maplebooks	https://www.wikidata.org/wiki/Q142366548
 Q142367201	0	Lipovačka reka	https://www.wikidata.org/wiki/Q142367201
 Q142368129	0	نادرة قرآنية	https://www.wikidata.org/wiki/Q142368129
 Q142369224	0	Russell Higginbotham (Former Swiss Re Employee)	https://www.wikidata.org/wiki/Q142369224
-Q142370127	0	DJ LeMoine	https://www.wikidata.org/wiki/Q142370127
 Q142370187	0	CreateX	https://www.wikidata.org/wiki/Q142370187
 Q142371397	0	Hexalean	https://www.wikidata.org/wiki/Q142371397
 Q142372844	0	Ida Jooste	https://www.wikidata.org/wiki/Q142372844
@@ -3228,9 +3230,7 @@ Q142373964	0	Droply Digital	https://www.wikidata.org/wiki/Q142373964
 Q142375973	0	Michael Korres	https://www.wikidata.org/wiki/Q142375973
 Q142376131	0	Themistoklis Chalvatzis	https://www.wikidata.org/wiki/Q142376131
 Q142376191	0	Manthos Tasios	https://www.wikidata.org/wiki/Q142376191
-Q142377535	0	Sergio Pasarín Rua	https://www.wikidata.org/wiki/Q142377535
 Q142378251	0		https://www.wikidata.org/wiki/Q142378251
-Q142378359	0	CEO DADY TZ	https://www.wikidata.org/wiki/Q142378359
 Q142379379	0	Emilio Perez Power	https://www.wikidata.org/wiki/Q142379379
 Q142379568	0	Mohammad Farid Aziz	https://www.wikidata.org/wiki/Q142379568
 Q142380374	0	חלומות שמורים (אלבום)	https://www.wikidata.org/wiki/Q142380374
@@ -3241,30 +3241,24 @@ Q142385026	0	In the World of Money / В СВЕТА НА ПАРИТЕ	https://www
 Q142385096	0		https://www.wikidata.org/wiki/Q142385096
 Q142385167	0	DaeLune	https://www.wikidata.org/wiki/Q142385167
 Q142385300	0	Cassius Steer	https://www.wikidata.org/wiki/Q142385300
-Q142386923	0	Mo Muong	https://www.wikidata.org/wiki/Q142386923
+Q142385464	0	interval fusion with preference aggregation	https://www.wikidata.org/wiki/Q142385464
+Q142385466	0	preferential median	https://www.wikidata.org/wiki/Q142385466
 Q142387033	0	2026–27 Hatayspor season	https://www.wikidata.org/wiki/Q142387033
 Q142387285	0	Brain Injury Medicaid Waivers by State (56 jurisdictions)	https://www.wikidata.org/wiki/Q142387285
-Q142387898	0	hyhy	https://www.wikidata.org/wiki/Q142387898
 Q142387984	0	Kaan U. Karaaslan	https://www.wikidata.org/wiki/Q142387984
 Q142388677	0	Paul Kühle	https://www.wikidata.org/wiki/Q142388677
 Q142388812	0	When I'm Home	https://www.wikidata.org/wiki/Q142388812
 Q142388821	0	Your God Is Sleeping	https://www.wikidata.org/wiki/Q142388821
 Q142388826	0	This City May Have Chewed Me Up (But It Hasn't Spit Me Out)	https://www.wikidata.org/wiki/Q142388826
 Q142389059	0	Porucha myšlení	https://www.wikidata.org/wiki/Q142389059
-Q142389369	0	Vanessa Ceban	https://www.wikidata.org/wiki/Q142389369
 Q142389373	0	Léa Le Dimna	https://www.wikidata.org/wiki/Q142389373
 Q142389377	0	Adam Locke-Norton	https://www.wikidata.org/wiki/Q142389377
 Q142391035	0	Mirador de Santa Fe	https://www.wikidata.org/wiki/Q142391035
 Q142391488	0	Blockältester	https://www.wikidata.org/wiki/Q142391488
-Q142391927	0	Donato De Tullio	https://www.wikidata.org/wiki/Q142391927
 Q142391990	0	Casa del Corb	https://www.wikidata.org/wiki/Q142391990
-Q142394498	0	Abdellah Elnajar	https://www.wikidata.org/wiki/Q142394498
 Q142394519	0	The Museum of Flight Restoration Center	https://www.wikidata.org/wiki/Q142394519
-Q142394600	0	Talib Hilal	https://www.wikidata.org/wiki/Q142394600
 Q142394727	0	Castell de Calassanç	https://www.wikidata.org/wiki/Q142394727
 Q142396709	0	office of prime minister North Korea	https://www.wikidata.org/wiki/Q142396709
-Q142398521	0	Neoforce	https://www.wikidata.org/wiki/Q142398521
-Q142398633	0	Mirador de la Creu de Guils	https://www.wikidata.org/wiki/Q142398633
 Q55412470	0	Amoebic meningoencephalitis	https://www.wikidata.org/wiki/Q55412470
 Q55412498	0	self-aggressive behaviour	https://www.wikidata.org/wiki/Q55412498
 Q55412560	0	molar wear	https://www.wikidata.org/wiki/Q55412560
@@ -3446,19 +3440,12 @@ Q139882407	0	Q4102597	https://www.wikidata.org/wiki/Q139882407
 Q139883875	0	priority intelligence requirement	https://www.wikidata.org/wiki/Q139883875
 Q139912978	0	Essential Elements of Friendly Information	https://www.wikidata.org/wiki/Q139912978
 Q139912979	0	commander’s critical information requirement	https://www.wikidata.org/wiki/Q139912979
-Q139942187	0	lycée complexe socrate	https://www.wikidata.org/wiki/Q139942187
 Q139955450	0	Maria fe Jesús Magallón Fernández	https://www.wikidata.org/wiki/Q139955450
 Q139962347	0	frankrikes framskutte atomavskrekning	https://www.wikidata.org/wiki/Q139962347
-Q140032599	0	Food Republic	https://www.wikidata.org/wiki/Q140032599
-Q140069860	0	Ministère des Finances, du Budget, de l’Economie, du Plan et de la Coopération	https://www.wikidata.org/wiki/Q140069860
 Q140224314	0	قورية فاطمة	https://www.wikidata.org/wiki/Q140224314
-Q140251172	0	జానకీ విముక్తి	https://www.wikidata.org/wiki/Q140251172
 Q140285665	0	Aathichudi Urai	https://www.wikidata.org/wiki/Q140285665
 Q140286008	0	honorary patronage	https://www.wikidata.org/wiki/Q140286008
-Q140289449	0	चिकित्साकलिका	https://www.wikidata.org/wiki/Q140289449
 Q140298705	0	Ki Parom Bad Ki Khanatang Ki Jaintia	https://www.wikidata.org/wiki/Q140298705
-Q140301070	0	Olowu Street, Badagry	https://www.wikidata.org/wiki/Q140301070
-Q140350213	0	Wande Street, Ajara Badagry	https://www.wikidata.org/wiki/Q140350213
 Q140356833	0	Xi-TWF , TWF, ESF	https://www.wikidata.org/wiki/Q140356833
 Q140357963	0	Universidad Iberoamericana Ciudad de México	https://www.wikidata.org/wiki/Q140357963
 Q140385726	0	International Institute of Tropical Agriculture, mason unit	https://www.wikidata.org/wiki/Q140385726
@@ -3467,7 +3454,6 @@ Q140390097	0	Constitutional Design	https://www.wikidata.org/wiki/Q140390097
 Q140451779	0	International Journal of Civil and Environmental Engineering	https://www.wikidata.org/wiki/Q140451779
 Q140451783	0	International Journal of Physical and Chemical Sciences	https://www.wikidata.org/wiki/Q140451783
 Q140473565	0	Samsung Solid E2370	https://www.wikidata.org/wiki/Q140473565
-Q140502524	0	Zegbata-Gouro	https://www.wikidata.org/wiki/Q140502524
 Q140504904	0	chefferie de bavira	https://www.wikidata.org/wiki/Q140504904
 Q140506060	0	Institut supérieur Pédagogique d'IDJWI	https://www.wikidata.org/wiki/Q140506060
 Q140668414	0	National Institute of Neurological Disorders and Stroke rt-PA Stroke Study Group	https://www.wikidata.org/wiki/Q140668414
@@ -3649,7 +3635,6 @@ Q141671975	0	নোয়াখালী  (দ্ব্যর্থতা নি
 Q141672401	0	Inke Sommerlang	https://www.wikidata.org/wiki/Q141672401
 Q141674677	0	Mikołaj Ratajczak	https://www.wikidata.org/wiki/Q141674677
 Q141677544	0	Al-Salhin El-Obeidi	https://www.wikidata.org/wiki/Q141677544
-Q141677570	0	Brian Rosenstein	https://www.wikidata.org/wiki/Q141677570
 Q141677778	0	Magazine Brockmann	https://www.wikidata.org/wiki/Q141677778
 Q141677981	0	ivane narindoshvili	https://www.wikidata.org/wiki/Q141677981
 Q141677982	0	ivane narindoshvili	https://www.wikidata.org/wiki/Q141677982
@@ -4018,7 +4003,6 @@ Q142018793	0	ÖZKAN TURİZM	https://www.wikidata.org/wiki/Q142018793
 Q142018847	0	EMME Studio Developers Ltd. Description: parent company of EMME HOMES, Paphos, Cyprus	https://www.wikidata.org/wiki/Q142018847
 Q142019565	0	Folia Architecture	https://www.wikidata.org/wiki/Q142019565
 Q142020129	0	Syvo	https://www.wikidata.org/wiki/Q142020129
-Q142020313	0	Caju	https://www.wikidata.org/wiki/Q142020313
 Q142021383	0	HJ WU & COMPANY INC. (CPA)	https://www.wikidata.org/wiki/Q142021383
 Q142021528	0	Big Teens Naija	https://www.wikidata.org/wiki/Q142021528
 Q142021570	0	Hashem Yazor	https://www.wikidata.org/wiki/Q142021570
@@ -4033,7 +4017,6 @@ Q142045995	0	151 Alcobendas - Madrid (Plaza de Castilla)	https://www.wikidata.or
 Q142046060	0	151 Alcobendas - Madrid (Plaza de Castilla, superficie)	https://www.wikidata.org/wiki/Q142046060
 Q142047499	0	152C Madrid (Plaza de Castilla) - San Sebastián de los Reyes (Dehesa Vieja)	https://www.wikidata.org/wiki/Q142047499
 Q142050202	0	Aziah Green	https://www.wikidata.org/wiki/Q142050202
-Q142058127	0	Li Lacerda	https://www.wikidata.org/wiki/Q142058127
 Q142065556	0	máj	https://www.wikidata.org/wiki/Q142065556
 Q142065756	0	纪中元——1938年抗日战争历史人物	https://www.wikidata.org/wiki/Q142065756
 Q142065808	0	Michael Giese	https://www.wikidata.org/wiki/Q142065808
@@ -4208,7 +4191,6 @@ Q142124491	0	Methods and systems for universal storage and access to user-owned 
 Q142124961	0	Moveistore	https://www.wikidata.org/wiki/Q142124961
 Q142125510	0	Gabani Kilisesi	https://www.wikidata.org/wiki/Q142125510
 Q142128424	0	دست کاری افزایش سرعت اینترنت ایران	https://www.wikidata.org/wiki/Q142128424
-Q142128442	0	Len Frketich	https://www.wikidata.org/wiki/Q142128442
 Q142129563	0	Wapstrick.comjave	https://www.wikidata.org/wiki/Q142129563
 Q142129624	0	سیکس فوری	https://www.wikidata.org/wiki/Q142129624
 Q142129661	0	cleraos	https://www.wikidata.org/wiki/Q142129661
@@ -4249,7 +4231,6 @@ Q142151927	0	search and product discovery	https://www.wikidata.org/wiki/Q1421519
 Q142153083	0	M. K. Indira	https://www.wikidata.org/wiki/Q142153083
 Q142154308	0	Bécsi Szelet Magazin	https://www.wikidata.org/wiki/Q142154308
 Q142154472	0	PULA/Developers/fr	https://www.wikidata.org/wiki/Q142154472
-Q142154591	0	Jordan Thompson	https://www.wikidata.org/wiki/Q142154591
 Q142154631	0	Biswadeepa Chakraborty vocalist classical singer female	https://www.wikidata.org/wiki/Q142154631
 Q142154940	0	اعتلال القلوب - محمد بن جعفر الخرائطي	https://www.wikidata.org/wiki/Q142154940
 Q142155029	0	Pluto (2026 film)	https://www.wikidata.org/wiki/Q142155029
@@ -4304,7 +4285,6 @@ Q142183098	0	Bhavapriya Subramaniam	https://www.wikidata.org/wiki/Q142183098
 Q142183372	0	Sophie Oldenstein	https://www.wikidata.org/wiki/Q142183372
 Q142184205	0	LDMax	https://www.wikidata.org/wiki/Q142184205
 Q142184216	0	JINA SERVICE LIMITED PARTNERSHIP	https://www.wikidata.org/wiki/Q142184216
-Q142184255	0	Loungesetland	https://www.wikidata.org/wiki/Q142184255
 Q142185305	0	Chittagong Port Agent	https://www.wikidata.org/wiki/Q142185305
 Q142185374	0	Johann Victor Laurenz von Hettlingen	https://www.wikidata.org/wiki/Q142185374
 Q142185378	0	Franz Ludwig Schnyder von Wartensee	https://www.wikidata.org/wiki/Q142185378
@@ -4337,7 +4317,6 @@ Q142196691	0	Ihotalo	https://www.wikidata.org/wiki/Q142196691
 Q142197224	0	staplový	https://www.wikidata.org/wiki/Q142197224
 Q142197263	0	průtahový	https://www.wikidata.org/wiki/Q142197263
 Q142198180	0	FOE VEE	https://www.wikidata.org/wiki/Q142198180
-Q142198482	0	Hidden Heroes: A Descendants Story	https://www.wikidata.org/wiki/Q142198482
 Q142199478	0	Construire un triangle OAB que OB 6cm ;OA 5cm et AB 4cm 0 puis placer les points M etN tel que OM=3/2 OA etON =3/2 OB 1.MONTRER que les vecteurs MN etAO sont colineaire 2.Endeduire que les droites (MN)et (AB) sont paralleles	https://www.wikidata.org/wiki/Q142199478
 Q142199548	0	Ngwazi keys	https://www.wikidata.org/wiki/Q142199548
 Q142199683	0	1,2,3,4-Tetranitrobenzene	https://www.wikidata.org/wiki/Q142199683
@@ -4420,44 +4399,24 @@ Q142229308	0	Printed Circuit Engineering Association (PCEA)	https://www.wikidata
 Q142230198	0	Gil Kurtz	https://www.wikidata.org/wiki/Q142230198
 Q142230802	0	Djtopremix	https://www.wikidata.org/wiki/Q142230802
 Q142230882	0	Justin Packard	https://www.wikidata.org/wiki/Q142230882
-Q142231221	0	minedash	https://www.wikidata.org/wiki/Q142231221
 Q142231855	0	Security surveillance and entry management operations center	https://www.wikidata.org/wiki/Q142231855
 Q142232356	0	Teri Harkins	https://www.wikidata.org/wiki/Q142232356
 Q142232360	0	Christopher Calhoun	https://www.wikidata.org/wiki/Q142232360
 Q142232370	0	The I/O Consultant	https://www.wikidata.org/wiki/Q142232370
-Q142233480	0	ARTIC	https://www.wikidata.org/wiki/Q142233480
-Q142233569	0	Chaingreen	https://www.wikidata.org/wiki/Q142233569
-Q142233725	0	דן נתניהו	https://www.wikidata.org/wiki/Q142233725
 Q142235249	0	K.M Abhijith	https://www.wikidata.org/wiki/Q142235249
 Q142235376	0	Karnac Books	https://www.wikidata.org/wiki/Q142235376
 Q142236263	0	Chinmayi Tripathi	https://www.wikidata.org/wiki/Q142236263
 Q142236677	0	Tu Tu Tu Sahur	https://www.wikidata.org/wiki/Q142236677
 Q142236683	0	Te Te Te Sahur	https://www.wikidata.org/wiki/Q142236683
-Q142236710	0	Boneca Ambalabu	https://www.wikidata.org/wiki/Q142236710
-Q142236714	0	Tralalero Tralala	https://www.wikidata.org/wiki/Q142236714
 Q142236729	0	Tralalero Tralala	https://www.wikidata.org/wiki/Q142236729
 Q142237301	0	XTREM COATINGS	https://www.wikidata.org/wiki/Q142237301
-Q142237643	0	đáng yêu	https://www.wikidata.org/wiki/Q142237643
-Q142237693	0	Miraculous: Tales of Ladybug & Cat Noir season 8	https://www.wikidata.org/wiki/Q142237693
-Q142237695	0	Miraculous: Tales of Ladybug & Cat Noir season 9	https://www.wikidata.org/wiki/Q142237695
-Q142237697	0	Miraculous: Tales of Ladybug & Cat Noir season 10	https://www.wikidata.org/wiki/Q142237697
-Q142237708	0	Miraculous: Tales of Ladybug & Cat Noir season 11	https://www.wikidata.org/wiki/Q142237708
 Q142238088	0		https://www.wikidata.org/wiki/Q142238088
-Q142238120	0	Mask Singer, season 3	https://www.wikidata.org/wiki/Q142238120
-Q142238122	0	Mask Singer, season 4	https://www.wikidata.org/wiki/Q142238122
-Q142238123	0	Mask Singer, season 5	https://www.wikidata.org/wiki/Q142238123
-Q142238125	0	Mask Singer, season 6	https://www.wikidata.org/wiki/Q142238125
-Q142238128	0	Mask Singer, season 7	https://www.wikidata.org/wiki/Q142238128
-Q142238130	0	Mask Singer, season 8	https://www.wikidata.org/wiki/Q142238130
-Q142238137	0	Mask Singer, season 9	https://www.wikidata.org/wiki/Q142238137
-Q142238139	0	Mask Singer, season 10	https://www.wikidata.org/wiki/Q142238139
 Q142238358	0		https://www.wikidata.org/wiki/Q142238358
 Q142238367	0		https://www.wikidata.org/wiki/Q142238367
 Q142238494	0	(Q381563) descargar acta constitutiva Salvador Pérez Miramontes PE ms 701122 kg 8	https://www.wikidata.org/wiki/Q142238494
 Q142239622	0	Crown Shuffle	https://www.wikidata.org/wiki/Q142239622
 Q142239875	0	CMN Tech	https://www.wikidata.org/wiki/Q142239875
 Q142239967	0	Torggatan	https://www.wikidata.org/wiki/Q142239967
-Q142240587	0	Premio Gala Crack	https://www.wikidata.org/wiki/Q142240587
 Q142240632	0	Kungsgatan	https://www.wikidata.org/wiki/Q142240632
 Q142241084	0	Drottninggatan	https://www.wikidata.org/wiki/Q142241084
 Q142241618	0	Les Éditions du Naja	https://www.wikidata.org/wiki/Q142241618
@@ -4676,7 +4635,6 @@ Q142326161	0	Mabadiliko ya tabianchi na uhaba wa maji katika hifadhi za taifa Ta
 Q142326167	0	चोवाराम साहू	https://www.wikidata.org/wiki/Q142326167
 Q142326329	0	فیلم سکس زنان خارجی	https://www.wikidata.org/wiki/Q142326329
 Q142326987	0	Clyfford Still's Exhibition	https://www.wikidata.org/wiki/Q142326987
-Q142328332	0	Writer's Legacy Team Magazine	https://www.wikidata.org/wiki/Q142328332
 Q142328603	0	id: 8722062405	https://www.wikidata.org/wiki/Q142328603
 Q142328673	0	C 5ive Tv	https://www.wikidata.org/wiki/Q142328673
 Q142328675	0	Lego Edits	https://www.wikidata.org/wiki/Q142328675
@@ -4687,7 +4645,6 @@ Q142329565	0	Lil Majin	https://www.wikidata.org/wiki/Q142329565
 Q142330051	0	Elya Ber Wachtfogel	https://www.wikidata.org/wiki/Q142330051
 Q142330128	0	nissain acura 2003 recalls	https://www.wikidata.org/wiki/Q142330128
 Q142330328	0	NOVACASH - NOVAREACH KRZYSZTOF GUMIELA GLOBAL HOLDINGS USA LLC	https://www.wikidata.org/wiki/Q142330328
-Q142331181	0	Jude Alexander	https://www.wikidata.org/wiki/Q142331181
 Q142331187	0	Seignieur duck de fleury	https://www.wikidata.org/wiki/Q142331187
 Q142331197	0	Rwd Ride	https://www.wikidata.org/wiki/Q142331197
 Q142331343	0	MI6_activities_in_France	https://www.wikidata.org/wiki/Q142331343
@@ -4812,8 +4769,6 @@ Q142363461	0	reşat bisen	https://www.wikidata.org/wiki/Q142363461
 Q142364149	0	Antisthène	https://www.wikidata.org/wiki/Q142364149
 Q142364720	0	Анур чик	https://www.wikidata.org/wiki/Q142364720
 Q142365028	0	أندونات	https://www.wikidata.org/wiki/Q142365028
-Q142365108	0	gender-neutral pronoun	https://www.wikidata.org/wiki/Q142365108
-Q142365118	0	takatāpui	https://www.wikidata.org/wiki/Q142365118
 Q142365548	0	Celia Oreja-Guevara	https://www.wikidata.org/wiki/Q142365548
 Q142365558	0	Almost (a band)	https://www.wikidata.org/wiki/Q142365558
 Q142365566	0	Rihla Business Setup	https://www.wikidata.org/wiki/Q142365566
@@ -4827,7 +4782,6 @@ Q142366296	0		https://www.wikidata.org/wiki/Q142366296
 Q142366391	0	Spa-Sklep	https://www.wikidata.org/wiki/Q142366391
 Q142366392	0	Mehmet Temirtaş	https://www.wikidata.org/wiki/Q142366392
 Q142366448	0	Emmanuel Joseph	https://www.wikidata.org/wiki/Q142366448
-Q142366522	0	University OS	https://www.wikidata.org/wiki/Q142366522
 Q142366533	0	Appnigma AI	https://www.wikidata.org/wiki/Q142366533
 Q142366760	0	Անահիտ Ավետիսյան	https://www.wikidata.org/wiki/Q142366760
 Q142366943	0	Logos Technologies	https://www.wikidata.org/wiki/Q142366943
@@ -4838,11 +4792,9 @@ Q142367556	0	Packaging Online	https://www.wikidata.org/wiki/Q142367556
 Q142368205	0	Trendsetter	https://www.wikidata.org/wiki/Q142368205
 Q142368494	0	Newtown Textile Museum	https://www.wikidata.org/wiki/Q142368494
 Q142369027	0	Mohamed Al Abdulla	https://www.wikidata.org/wiki/Q142369027
-Q142369033	0	tyrannosaurus	https://www.wikidata.org/wiki/Q142369033
 Q142369867	0	brothermediagroup	https://www.wikidata.org/wiki/Q142369867
 Q142371369	0	Broken Loop Brewing	https://www.wikidata.org/wiki/Q142371369
 Q142372980	0	Drivo	https://www.wikidata.org/wiki/Q142372980
-Q142373283	0	The LT Project	https://www.wikidata.org/wiki/Q142373283
 Q142374242	0		https://www.wikidata.org/wiki/Q142374242
 Q142374312	0	Avelok Limited	https://www.wikidata.org/wiki/Q142374312
 Q142375111	0	Adamawa state Adamawa State Pension Board	https://www.wikidata.org/wiki/Q142375111
@@ -4865,15 +4817,11 @@ Q142376938	0	DGDH OS	https://www.wikidata.org/wiki/Q142376938
 Q142376940	0	Infinite Eight	https://www.wikidata.org/wiki/Q142376940
 Q142377089	0	Technial Direction Company	https://www.wikidata.org/wiki/Q142377089
 Q142377193	0	Kiki Ball-Change	https://www.wikidata.org/wiki/Q142377193
-Q142377233	0	business	https://www.wikidata.org/wiki/Q142377233
-Q142377304	0	8849Tech	https://www.wikidata.org/wiki/Q142377304
-Q142377517	0	Sergio Pasarín Rua	https://www.wikidata.org/wiki/Q142377517
 Q142377585	0	Twinnar	https://www.wikidata.org/wiki/Q142377585
 Q142377587	0	ultimos intengrantes de vanda luzbel en los 80,s	https://www.wikidata.org/wiki/Q142377587
 Q142377588	0	Twinnar Daily	https://www.wikidata.org/wiki/Q142377588
 Q142378061	0	Visual Graphx	https://www.wikidata.org/wiki/Q142378061
 Q142378190	0	Exchange Gateway Platform	https://www.wikidata.org/wiki/Q142378190
-Q142378348	0	CEO DADY TZ	https://www.wikidata.org/wiki/Q142378348
 Q142378562	0	Eternities Inc.	https://www.wikidata.org/wiki/Q142378562
 Q142378565	0	Lunari One	https://www.wikidata.org/wiki/Q142378565
 Q142378572	0	AB180	https://www.wikidata.org/wiki/Q142378572
@@ -4899,7 +4847,6 @@ Q142380619	0	enkumbi	https://www.wikidata.org/wiki/Q142380619
 Q142380777	0	North Nation Smokes	https://www.wikidata.org/wiki/Q142380777
 Q142380901	0	Template:Custom Tag	https://www.wikidata.org/wiki/Q142380901
 Q142381243	0	20061501 to 200615060	https://www.wikidata.org/wiki/Q142381243
-Q142381460	0	FLORIANE ALEXIEFF	https://www.wikidata.org/wiki/Q142381460
 Q142381502	0	Akup	https://www.wikidata.org/wiki/Q142381502
 Q142381507	0	Magis Biennale	https://www.wikidata.org/wiki/Q142381507
 Q142381725	0	Oya state Ministry of Budget and Economic Planning	https://www.wikidata.org/wiki/Q142381725
@@ -4908,17 +4855,13 @@ Q142381764	0	Capwest	https://www.wikidata.org/wiki/Q142381764
 Q142381877	0	Spencer W. Frangou	https://www.wikidata.org/wiki/Q142381877
 Q142381956	0	XenoPanel	https://www.wikidata.org/wiki/Q142381956
 Q142381985	0	Fontana otto cannoli	https://www.wikidata.org/wiki/Q142381985
-Q142382913	0	Teli	https://www.wikidata.org/wiki/Q142382913
 Q142382932	0	James Goodale First Amendment lawyer	https://www.wikidata.org/wiki/Q142382932
 Q142383121	0	Tacoma Concert Band	https://www.wikidata.org/wiki/Q142383121
 Q142383205	0	Poltime	https://www.wikidata.org/wiki/Q142383205
 Q142383404	0	Discovery Sicily	https://www.wikidata.org/wiki/Q142383404
 Q142383490	0	Fairway Friends Adventures	https://www.wikidata.org/wiki/Q142383490
 Q142383532	0	Once Upon a Golf Swing (paperback)	https://www.wikidata.org/wiki/Q142383532
-Q142383560	0	eMOBINO	https://www.wikidata.org/wiki/Q142383560
-Q142383575	0	eMOBINO LLC	https://www.wikidata.org/wiki/Q142383575
 Q142383614	0	My Fashion Academy	https://www.wikidata.org/wiki/Q142383614
-Q142383724	0	Logo_IOGS_2026	https://www.wikidata.org/wiki/Q142383724
 Q142384603	0	8296917688	https://www.wikidata.org/wiki/Q142384603
 Q142384622	0	8296917688	https://www.wikidata.org/wiki/Q142384622
 Q142384675	0	Chrisitan Hospital EMS	https://www.wikidata.org/wiki/Q142384675
@@ -4928,12 +4871,9 @@ Q142385319	0	The Silver Method	https://www.wikidata.org/wiki/Q142385319
 Q142385358	0	El Cielo Es Rojo	https://www.wikidata.org/wiki/Q142385358
 Q142385421	0	Tristar Romi Hospital and Maternity	https://www.wikidata.org/wiki/Q142385421
 Q142385451	0	Epistolario de Rufino José Cuervo y Miguel Antonio Caro con Antonio Gómez Restrepo	https://www.wikidata.org/wiki/Q142385451
-Q142385464	0	interval fusion with preference aggregation	https://www.wikidata.org/wiki/Q142385464
-Q142385466	0	preferential median	https://www.wikidata.org/wiki/Q142385466
 Q142386288	0	Japyen James	https://www.wikidata.org/wiki/Q142386288
 Q142386550	0	10K Portraits	https://www.wikidata.org/wiki/Q142386550
 Q142386569	0	Eryanda	https://www.wikidata.org/wiki/Q142386569
-Q142386749	0	What is a McDonald’s burger made of	https://www.wikidata.org/wiki/Q142386749
 Q142386892	0	Vadim Shurin and Anastasia Meshkova	https://www.wikidata.org/wiki/Q142386892
 Q142386903	0	Kaliat	https://www.wikidata.org/wiki/Q142386903
 Q142387004	0	Fürstbischof von Würzburg 1559	https://www.wikidata.org/wiki/Q142387004
@@ -4948,9 +4888,7 @@ Q142388150	0	Kaufhaus Geml	https://www.wikidata.org/wiki/Q142388150
 Q142388178	0	Satyendra nath Brohmo Choudhury	https://www.wikidata.org/wiki/Q142388178
 Q142388473	0	Critics' Choice Television Award for Best Comedy Special	https://www.wikidata.org/wiki/Q142388473
 Q142388531	0	Paul Achobong Tambeng	https://www.wikidata.org/wiki/Q142388531
-Q142388833	0	La Nieve	https://www.wikidata.org/wiki/Q142388833
 Q142388840	0	How to Write a Song Without You	https://www.wikidata.org/wiki/Q142388840
-Q142388938	0	YachtsBlue	https://www.wikidata.org/wiki/Q142388938
 Q142389178	0	Sorin Ovidiu Buda	https://www.wikidata.org/wiki/Q142389178
 Q142389238	0	aionion capital	https://www.wikidata.org/wiki/Q142389238
 Q142389303	0	Husk Power Systems Nigeria	https://www.wikidata.org/wiki/Q142389303
@@ -4962,38 +4900,10 @@ Q142391479	0	KantorKu	https://www.wikidata.org/wiki/Q142391479
 Q142391549	0	Sabrina Mai	https://www.wikidata.org/wiki/Q142391549
 Q142391551	0	Fons Nijhof	https://www.wikidata.org/wiki/Q142391551
 Q142391691	0	Dealls	https://www.wikidata.org/wiki/Q142391691
-Q142391771	0	pedro Reyes Alejandre  inlanguage:es filemime:application/pdf	https://www.wikidata.org/wiki/Q142391771
-Q142391878	0	RustChain	https://www.wikidata.org/wiki/Q142391878
-Q142391907	0	Andrea Burtsev	https://www.wikidata.org/wiki/Q142391907
-Q142392069	0	inteligenciaplicada	https://www.wikidata.org/wiki/Q142392069
-Q142392334	0	Oliver Ramis Dela Peña	https://www.wikidata.org/wiki/Q142392334
-Q142392508	0	show Being Gordon Ramsay	https://www.wikidata.org/wiki/Q142392508
-Q142392798	0	Velstrian Tenderworks	https://www.wikidata.org/wiki/Q142392798
-Q142392885	0	Slotcatalogs	https://www.wikidata.org/wiki/Q142392885
-Q142393127	0	TrustonlineAPP	https://www.wikidata.org/wiki/Q142393127
-Q142393304	0	Instagram password	https://www.wikidata.org/wiki/Q142393304
 Q142394436	0	Green Technology Book: Solutions for confronting climate disasters	https://www.wikidata.org/wiki/Q142394436
-Q142394525	0	Laser Magic	https://www.wikidata.org/wiki/Q142394525
-Q142394526	0	Worsley	https://www.wikidata.org/wiki/Q142394526
 Q142394531	0	Delta Air Lines Museum	https://www.wikidata.org/wiki/Q142394531
 Q142394725	0	OIC CONNÉCT #13	https://www.wikidata.org/wiki/Q142394725
 Q142394835	0	イノベーションハブ共創プロジェクト	https://www.wikidata.org/wiki/Q142394835
-Q142394849	0	Infrabit Systems	https://www.wikidata.org/wiki/Q142394849
 Q142394850	0	Josef Korrita	https://www.wikidata.org/wiki/Q142394850
-Q142395098	0	Firehiwot Sinteyahu	https://www.wikidata.org/wiki/Q142395098
 Q142395135	0	Catégorie:Pomme dans la peinture	https://www.wikidata.org/wiki/Q142395135
-Q142395357	0	Taipe	https://www.wikidata.org/wiki/Q142395357
 Q142395415	0	Girl-Boy (2025)	https://www.wikidata.org/wiki/Q142395415
-Q142395733	0	Clement Majawa	https://www.wikidata.org/wiki/Q142395733
-Q142396025	0	Golden Paints	https://www.wikidata.org/wiki/Q142396025
-Q142396221	0	Diez dolla	https://www.wikidata.org/wiki/Q142396221
-Q142396575	0	Vondera	https://www.wikidata.org/wiki/Q142396575
-Q142396816	0	Lukštų RKB 1927-1940 santuokos metrikų knyga Lukštų Šv. apaštalo evangelisto Jono bažnyčios kunigai haswbstatement:P31=Q3331189	https://www.wikidata.org/wiki/Q142396816
-Q142397214	0	TherapyFind	https://www.wikidata.org/wiki/Q142397214
-Q142398559	0	Zwakhwu	https://www.wikidata.org/wiki/Q142398559
-Q142398611	0	Wobin	https://www.wikidata.org/wiki/Q142398611
-Q142398700	0	POCHANM	https://www.wikidata.org/wiki/Q142398700
-Q142398745	0	Turkish scholar of hadith studies and Arabic papyrology	https://www.wikidata.org/wiki/Q142398745
-Q142398748	0	Türk akademisyen, hadis ve Arapça papiroloji uzmanı	https://www.wikidata.org/wiki/Q142398748
-Q142398889	0	Nills	https://www.wikidata.org/wiki/Q142398889
-Q142398903	0	Vetomo	https://www.wikidata.org/wiki/Q142398903
