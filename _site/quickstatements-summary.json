@@ -2,20 +2,20 @@
   "p459": {
     "name": "P459 qualifiers (determination method)",
     "description": "Add P459 (determination method) to existing P13723 statements \u2014 value-specific (Engishiki, Ritsury\u014d, modern, etc.)",
-    "total": 16991,
+    "total": 16990,
     "remaining": 0,
-    "completed": 16991,
+    "completed": 16990,
     "output_file": "modern_shrine_ranking_qualifiers.txt",
     "lines": 0
   },
   "p4656": {
     "name": "P4656 Japanese Wikipedia references",
     "description": "Add Wikimedia import URL (P4656) references pointing to ja.wikipedia for all P13723 statements",
-    "total": 16991,
-    "remaining": 20,
-    "completed": 16971,
+    "total": 16990,
+    "remaining": 27,
+    "completed": 16963,
     "output_file": "p4656_jawiki_references.txt",
-    "lines": 20
+    "lines": 27
   },
   "hiteisha": {
     "name": "Remove P31 Shikinai Hiteisha",
@@ -27,16 +27,16 @@
   "shikinaisha": {
     "name": "Remove P31 Shikinaisha from Shikinai Ronsha",
     "description": "Remove P31 (instance of) \u2192 Q134917286 (Shikinaisha) from items that have P31=Q135022904 (Shikinai Ronsha)",
-    "remaining": 1,
+    "remaining": 2,
     "output_file": "remove_shikinaisha.txt",
-    "lines": 1
+    "lines": 2
   },
   "engishiki_refs": {
     "name": "Engishiki/Ritsury\u014d references",
     "description": "Add Kokugakuin University sources to Engishiki/Ritsury\u014d P13723 statements",
-    "total": 11915,
+    "total": 11914,
     "remaining": 27,
-    "completed": 11888,
+    "completed": 11887,
     "output_file": "engishiki_add_references.txt",
     "lines": 0,
     "skipped_no_p13677": 17
@@ -107,26 +107,30 @@
       "description": "S\u014dja (provincial shrine enshrining the kami of a province)",
       "source_property": "P31",
       "determined_by": "Q742460",
+      "total": 1,
+      "remaining": 0,
+      "completed": 1,
       "add_file": "migrate_soja_add.txt",
       "remove_file": "migrate_soja_remove.txt",
-      "total": 0,
-      "completed": 0,
-      "remaining": 0,
       "add_lines": 0,
-      "remove_lines": 0
+      "remove_lines": 1,
+      "underspec_file": null,
+      "underspec_lines": 0
     },
     {
       "name": "Ritsury\u014d funding type",
       "description": "Kokuhei-sha, Kanpei-sha, and ritual offering types",
       "source_property": "P31",
       "determined_by": "Q135009120",
+      "total": 3608,
+      "remaining": 1,
+      "completed": 3607,
       "add_file": "migrate_ritsuryo_funding_add.txt",
       "remove_file": "migrate_ritsuryo_funding_remove.txt",
-      "total": 0,
-      "completed": 0,
-      "remaining": 0,
-      "add_lines": 0,
-      "remove_lines": 0
+      "add_lines": 1,
+      "remove_lines": 3606,
+      "underspec_file": "migrate_ritsuryo_funding_underspecified_remove.txt",
+      "underspec_lines": 0
     }
   ],
   "property_edits": {
