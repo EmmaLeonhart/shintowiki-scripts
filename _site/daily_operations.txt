@@ -3606,10 +3606,13 @@ Q11577877|P13723|Q135160342|P459|Q135009120|S248|Q135159299|S13677|"181658"
 -Q94760|P31|Q135160342
 -Q95932360|P31|Q135160342
 -Q97206855|P31|Q135160342
+Q134888875|P13723|Q134917307|S4656|"https://ja.wikipedia.org/wiki/赤田神社_(山口市)"
 Q135038988|P13723|Q134917287|S4656|"https://ja.wikipedia.org/wiki/龍穴神社"
 Q135038988|P13723|Q135160338|S4656|"https://ja.wikipedia.org/wiki/龍穴神社"
 Q135039456|P13723|Q134917287|S4656|"https://ja.wikipedia.org/wiki/諸鍬神社_(愛西市)"
 Q135039456|P13723|Q135160342|S4656|"https://ja.wikipedia.org/wiki/諸鍬神社_(愛西市)"
+Q135039458|P13723|Q134917287|S4656|"https://ja.wikipedia.org/wiki/藤島神社_(あま市)"
+Q135039458|P13723|Q135160342|S4656|"https://ja.wikipedia.org/wiki/藤島神社_(あま市)"
 Q135039462|P13723|Q134917287|S4656|"https://ja.wikipedia.org/wiki/憶感神社"
 Q135039462|P13723|Q135160342|S4656|"https://ja.wikipedia.org/wiki/憶感神社"
 Q135039545|P13723|Q135160342|S4656|"https://ja.wikipedia.org/wiki/石作神社_(長久手市)"
