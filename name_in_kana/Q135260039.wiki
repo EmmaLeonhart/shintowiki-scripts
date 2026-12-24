@@ -1,7 +1,7 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q135260039 -->
 <!-- JA: 高靇神社 | EN_LABEL: Takaokami Shrine | BUCKET: a -->
 <!-- ARTICLE: (none) -->
-<!-- ANSWER: -->
+<!-- ANSWER: NO_KANA: no lead, and 高靇神社 is read differently shrine by shrine — たかお at Matsudo and Nikko, たかおがみ/たかおかみ at Fukuyama, こうりゅう at Tokamachi. Nothing on this item gives a location, so neither candidate can be chosen over the other. -->
 <!-- TASK: this shrine's reading is DISPUTED between two mechanical sources, and the lead above is the tiebreak.
   CANDIDATE A (from the English label): たかおかみじんじゃ
   CANDIDATE B (from other shrines whose Japanese name is identical): たかおじんじゃ
