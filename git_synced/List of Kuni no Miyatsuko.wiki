@@ -195,7 +195,7 @@ Before the ritsuryō system was implemented, Kuni no Miyatsuko existed; however,
 | '''{{ill|Koshi Kuni no Miyatsuko|ja|高志国造}}'''<br />(Etsu Kuni no Miyatsuko)<br />(Koshi Kuni no Miyatsuko) || こし || {{ill|Ichiri no mikoto|ja|市入命}}<br /> (Emperor Seimu period) || The Michi clan (Kimi/Kō) || Central Echizen Province<br /> (Echizen’s Nyu District) || The Sakaki clan, priestly family of Nunakawa Shrine, claims descent. Some say their base was in Echigo Province.
 |-
 | align="center" style="background:#E3E3FF" rowspan="3"| {{ill|Kaga Province|en|Kaga Province|qid=Q907469|lt=Kaga Province}}
-| '''{{ill|Enuma Kuni no Miyatsuko|ja|江沼国造}}''' || えぬま || Shiwakashitashini<br /> ({{ill|Emperor Hanzei|en|Emperor Hanzei|qid=Q329769|lt=Emperor Hanshō}} period) || The Enuma clan (Omuraji) || Southern Kaga Province ||
+| '''{{ill|Enuma Kuni no Miyatsuko|ja|江沼国造|qid=Q141948274}}''' || えぬま || Shiwakashitashini<br /> ({{ill|Emperor Hanzei|en|Emperor Hanzei|qid=Q329769|lt=Emperor Hanshō}} period) || The Enuma clan (Omuraji) || Southern Kaga Province ||
 |-
 | '''{{ill|Kaga Kuni no Miyatsuko|ja|加我国造}}'''<br />(Kaga Kuni no Miyatsuko) || かが || Ōiniehiko-kimi<br /> (Emperor Yūryaku period) || || rowspan="2"|Central Kaga Province ||
 |-
@@ -249,7 +249,7 @@ Before the ritsuryō system was implemented, Kuni no Miyatsuko existed; however,
 | align="center" style="background:#E3E3FF" rowspan="3"| {{ill|Harima Province|en|Harima Province|qid=Q1047523|lt=Harima Province}}
 | '''{{ill|Akashi no Kuni no Miyatsuko|ja|明石国造|comment=changed title based on wikidata|qid=Q108487216}}''' || あかし || Tsumijisokunemi<br /> (Emperor Ōjin period) || The Umi clan (Naohi) || Southeastern Harima Province ||
 |-
-| '''{{ill|Harima Kuni no Miyatsuko|ja|針間国造}}''' || はりま || Ikoshiwake-no-mikoto<br /> (Emperor Seimu period) || The Harima clan (Naohi), or {{ill|Saeki Clan|ja|佐伯直#針間別佐伯直を祖とする佐伯氏}} (Naohi) || Northern Harima Province ||
+| '''{{ill|Harima Kuni no Miyatsuko|ja|針間国造|qid=Q141948286}}''' || はりま || Ikoshiwake-no-mikoto<br /> (Emperor Seimu period) || The Harima clan (Naohi), or {{ill|Saeki Clan|ja|佐伯直#針間別佐伯直を祖とする佐伯氏}} (Naohi) || Northern Harima Province ||
 |-
 | '''{{ill|Harima Kuni no Miyatsuko|ja|針間鴨国造|comment=changed title based on wikidata|qid=Q108487215}}''' || はりまのかも || Ichiiwake-no-mikoto<br /> (Emperor Seimu period) || The Yama clan (Naohi) || Eastern Harima Province ||
 |-
@@ -257,7 +257,7 @@ Before the ritsuryō system was implemented, Kuni no Miyatsuko existed; however,
 | '''{{ill|Kibi no Nakatsuakata Kuni no Miyatsuko|ja|吉備中県国造}}''' || きびのなかつあがた || Akashihiko<br /> (Emperor Sujin period) || The Mitsukabe clan (Naohi) || Mimasaka Province ||
 |-
 | align="center" style="background:#E3E3FF" rowspan="3"| {{ill|Bizen Province|en|Bizen Province|qid=Q1053688|lt=Bizen Province}}
-| '''{{ill|Ōkuni no Miyatsuko (Ōkume)|ja|大伯国造}}''' || おおく || Sakino Ashinemi<br /> (Emperor Ōjin period) || || Eastern Bizen Province ||
+| '''{{ill|Ōkuni no Miyatsuko (Ōkume)|ja|大伯国造|qid=Q141948297}}''' || おおく || Sakino Ashinemi<br /> (Emperor Ōjin period) || || Eastern Bizen Province ||
 |-
 | '''{{ill|Kamitsumichi no Kuni no Miyatsuko|ja|上道国造|comment=changed title based on wikidata|qid=Q126889978}}''' || かみつみち || Tasa Omuraji<br /> (Emperor Ōjin period) || The Kamitsumichi clan (Omuraji) || Central Bizen Province ||
 |-
@@ -271,7 +271,7 @@ Before the ritsuryō system was implemented, Kuni no Miyatsuko existed; however,
 | '''{{ill|Shimotsumichi Kuni no Miyatsuko|ja|下道国造}}''' || しもつみち || Ane-hiko-no-mikoto (Inatakewake)<br /> (Emperor Ōjin period) || The Shimotsumichi clan (Omuraji) || Central Bitchū Province ||
 |-
 | align="center" style="background:#E3E3FF" rowspan="2"| {{ill|Bingo Province|en|Bingo Province|qid=Q1049113|lt=Bingo Province}}
-| '''{{ill|Kibi no Homuchi Kuni no Miyatsuko|ja|吉備品治国造}}'''<br /> (Kibi no Fūji Kuni no Miyatsuko) || きびのほむち || Ōfuna no Ashinemi<br /> (Emperor Seimu period) || The Kibi no Homuchibe clan (Kimi) || Southern Bingo Province ||
+| '''{{ill|Kibi no Homuchi Kuni no Miyatsuko|ja|吉備品治国造|qid=Q141888671}}'''<br /> (Kibi no Fūji Kuni no Miyatsuko) || きびのほむち || Ōfuna no Ashinemi<br /> (Emperor Seimu period) || The Kibi no Homuchibe clan (Kimi) || Southern Bingo Province ||
 |-
 | '''{{ill|Kibi Ana Kuni no Miyatsuko|ja|吉備穴国造}}''' || きびあな || Yachimaya-no-Ashinemi<br /> (Emperor Keikō period) || The Ana clan (Kō) || Eastern Bingo Province ||
 |-
