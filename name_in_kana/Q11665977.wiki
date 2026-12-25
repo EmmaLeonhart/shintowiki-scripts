@@ -1,7 +1,7 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q11665977 -->
 <!-- JA: 飛鳥田神社 | EN_LABEL: Asukada Shrine | BUCKET: a -->
 <!-- ARTICLE: https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%B3%A5%E7%94%B0%E7%A5%9E%E7%A4%BE_%28%E5%90%84%E5%8B%99%E5%8E%9F%E5%B8%82%29 -->
-<!-- ANSWER: -->
+<!-- ANSWER: KANA: あすかたじんじゃ -->
 <!-- TASK: this shrine's reading is DISPUTED between two mechanical sources, and the lead above is the tiebreak.
   CANDIDATE A (from the English label): あすかだじんじゃ
   CANDIDATE B (from other shrines whose Japanese name is identical): あすかたじんじゃ
