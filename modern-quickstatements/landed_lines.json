@@ -1,5 +1,5 @@
 {
- "_refreshed": "2026-12-18",
+ "_refreshed": "2026-12-25",
  "reisai.txt": [
   "Q100464312|P837|Q2995|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E4%BB%B2%E7%A5%9E%E7%A4%BE_%28%E6%9D%BE%E5%B4%8E%E7%94%BA%29\"",
   "Q100544140|P837|Q2919|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E6%B8%8B%E5%B7%9D%E7%A5%9E%E7%A4%BE_%28%E5%B0%BE%E5%BC%B5%E6%97%AD%E5%B8%82%29\"",
@@ -1044,7 +1044,6 @@
   "Q11534137|P837|Q2279|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E6%9F%B3%E5%8E%9F%E5%A4%A9%E7%A5%9E%E7%A4%BE\"",
   "Q11534157|P837|Q2238|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E6%9F%B3%E5%8E%9F%E8%9B%AD%E5%AD%90%E7%A5%9E%E7%A4%BE\"",
   "Q11534265|P837|Q2962|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E6%9F%B3%E5%B3%B6%E6%B5%85%E9%96%93%E7%A5%9E%E7%A4%BE\"",
-  "Q11534678|P837|Q2150|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E6%9F%B4%E5%B3%B6%E7%A5%9E%E7%A4%BE\"",
   "Q11534690|P837|Q2982|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E6%9F%B4%E5%B4%8E%E7%A5%9E%E7%A4%BE_%28%E6%88%91%E5%AD%AB%E5%AD%90%E5%B8%82%29\"",
   "Q11535309|P837|Q2534|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E6%A0%83%E6%9C%A8%E7%9C%8C%E8%AD%B7%E5%9B%BD%E7%A5%9E%E7%A4%BE\"",
   "Q11535866|P837|Q2547|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E6%A0%97%E5%8E%9F%E7%A5%9E%E7%A4%BE_%28%E9%AB%98%E5%B1%B1%E5%B8%82%29\"",
@@ -1346,7 +1345,6 @@
   "Q11585540|P837|Q2850|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B1%B1%E7%A5%9E%E7%A4%BE\"",
   "Q11585576|P837|Q2922|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B2%A1%E7%A5%9E%E7%A4%BE\"",
   "Q11586518|P837|Q2852|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%BC%95%E7%A5%9E%E7%A4%BE\"",
-  "Q11586614|P837|Q2820|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E7%9F%B3%E6%A5%AF%E5%B0%BE%E7%A5%9E%E7%A4%BE\"",
   "Q11586779|P837|Q2930|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E7%9F%B3%E6%B4%A5%E5%A4%AA%E7%A5%9E%E7%A4%BE\"",
   "Q11586788|P837|Q2929|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E7%9F%B3%E6%B4%A5%E7%A5%9E%E7%A4%BE\"",
   "Q11586806|P837|Q2932|P3831|Q11385469|S4656|\"https://ja.wikipedia.org/wiki/%E7%9F%B3%E6%B5%A6%E7%A5%9E%E7%A4%BE\"",
@@ -3715,7 +3713,6 @@
   "Q11402307|P612|Q715632|P1013|Q195793|S854|\"http://jinja-kikou.net/bunreibunsya.html\"",
   "Q11404090|P612|Q714828|P1013|Q195793|S854|\"http://jinja-kikou.net/bunreibunsya.html\"",
   "Q11404272|P612|Q710786|P1013|Q195793|S854|\"http://jinja-kikou.net/bunreibunsya.html\"",
-  "Q11404276|P612|Q710786|P1013|Q195793|S854|\"http://jinja-kikou.net/bunreibunsya.html\"",
   "Q11404278|P612|Q710786|P1013|Q195793|S854|\"http://jinja-kikou.net/bunreibunsya.html\"",
   "Q11405256|P612|Q714828|P1013|Q195793|S854|\"http://jinja-kikou.net/bunreibunsya.html\"",
   "Q11405346|P612|Q703633|P1013|Q195793|S854|\"http://jinja-kikou.net/bunreibunsya.html\"",
@@ -14954,7 +14951,9 @@
   "Q966298|P119|Q11462119|S4656|\"https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A5%A0%E5%85%AC%E5%BE%A1%E5%A2%93%E6%89%80\""
  ],
  "en_labels_sonnet.txt": [],
- "name_in_kana.txt": [],
+ "name_in_kana.txt": [
+  "Q134596556|P1814|\"にちげつじんじゃ\""
+ ],
  "p6262_fandom_links.txt": [],
  "p11250_miraheze_links.txt": [],
  "category_label_fixes.txt": [],
@@ -15096,6 +15095,8 @@
   "Q11395055|P825|Q3080728|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%86%A0%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE\"",
   "Q11396681|P825|Q386563|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%88%A5%E5%AE%AE%E5%A4%A7%E5%B1%B1%E7%A5%87%E7%A5%9E%E7%A4%BE\"",
   "Q11404274|P825|Q382005|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%BA%80%E7%A5%9E%E7%A4%BE_%28%E7%A5%9E%E6%88%B8%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%29\"",
+  "Q11404276|P825|Q276944|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%A4%A9%E7%A5%9E%E7%A4%BE_%28%E6%89%80%E6%B2%A2%E5%B8%82%29\"",
+  "Q11404276|P825|Q382005|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%A4%A9%E7%A5%9E%E7%A4%BE_%28%E6%89%80%E6%B2%A2%E5%B8%82%29\"",
   "Q11405437|P825|Q382005|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%8D%83%E5%A7%AB%E5%A4%A9%E6%BA%80%E5%AE%AE\"",
   "Q11405762|P825|Q1069843|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%8D%83%E7%95%B3%E9%96%A3\"",
   "Q11405762|P825|Q187550|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%8D%83%E7%95%B3%E9%96%A3\"",
@@ -15646,6 +15647,7 @@
   "Q97376108|P825|Q813858|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%A5%96%E7%A5%9E%E7%A4%BE_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%29\"",
   "Q97383604|P825|Q10945095|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%AD%9F%E5%AE%97%E5%B1%B1\"",
   "Q97454404|P825|Q263972|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%A4%AA%E5%AD%90%E5%B1%B1_%28%E5%B1%B1%E9%89%BE%29\"",
+  "Q97454422|P825|Q15924760|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E9%83%AD%E5%B7%A8%E5%B1%B1\"",
   "Q97454524|P825|Q382005|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E6%B2%B9%E5%A4%A9%E7%A5%9E%E5%B1%B1\"",
   "Q97454615|P825|Q4931191|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E4%BC%AF%E7%89%99%E5%B1%B1\"",
   "Q97454621|P825|Q382005|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E9%9C%B0%E5%A4%A9%E7%A5%9E%E5%B1%B1\"",
@@ -15815,6 +15817,7 @@
   "Q11395055|P825|Q3080728|P1932|\"宇迦之御魂大神\"|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%86%A0%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE\"",
   "Q11396681|P825|Q386563|P1932|\"大山積大神\"|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%88%A5%E5%AE%AE%E5%A4%A7%E5%B1%B1%E7%A5%87%E7%A5%9E%E7%A4%BE\"",
   "Q11404274|P825|Q382005|P3831|Q141593105|P1932|\"菅原道真\"|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%BA%80%E7%A5%9E%E7%A4%BE_%28%E7%A5%9E%E6%88%B8%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%29\"",
+  "Q11404276|P825|Q276944|P1932|\"八千矛命\"|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%A4%A9%E7%A5%9E%E7%A4%BE_%28%E6%89%80%E6%B2%A2%E5%B8%82%29\"",
   "Q11405437|P825|Q382005|P3831|Q141593105|P1932|\"菅原道真\"|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%8D%83%E5%A7%AB%E5%A4%A9%E6%BA%80%E5%AE%AE\"",
   "Q11405762|P825|Q1069843|P1932|\"加藤清正\"|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%8D%83%E7%95%B3%E9%96%A3\"",
   "Q11405762|P825|Q187550|P1932|\"豊臣秀吉\"|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%8D%83%E7%95%B3%E9%96%A3\"",
@@ -16442,7 +16445,7 @@
   "Q97376108|P825|Q813858|P1932|\"伊邪那伎命\"|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%A5%96%E7%A5%9E%E7%A4%BE_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%29\"",
   "Q97383604|P825|Q10945095|P1932|\"孟宗\"|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%AD%9F%E5%AE%97%E5%B1%B1\"",
   "Q97454404|P825|Q263972|P3831|Q141593105|P1932|\"聖徳太子\"|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E5%A4%AA%E5%AD%90%E5%B1%B1_%28%E5%B1%B1%E9%89%BE%29\"",
-  "Q97454422|P825|Q15924760|P3831|Q141593105|P1932|\"郭巨\"|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E9%83%AD%E5%B7%A8%E5%B1%B1\"",
+  "Q97454422|P825|Q15924760|P1932|\"郭巨\"|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E9%83%AD%E5%B7%A8%E5%B1%B1\"",
   "Q97454524|P825|Q382005|P3831|Q141593105|P1932|\"菅原道真\"|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E6%B2%B9%E5%A4%A9%E7%A5%9E%E5%B1%B1\"",
   "Q97454615|P825|Q4931191|P1932|\"伯牙\"|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E4%BC%AF%E7%89%99%E5%B1%B1\"",
   "Q97454621|P825|Q382005|P3831|Q141593105|P1932|\"菅原道真\"|S143|Q177837|S4656|\"https://ja.wikipedia.org/wiki/%E9%9C%B0%E5%A4%A9%E7%A5%9E%E5%B1%B1\"",
@@ -16698,6 +16701,5 @@
   "Q135040049|P13723|Q135160342|S4656|\"https://ja.wikipedia.org/wiki/配志和神社\""
  ],
  "p958_qualifiers.txt": [],
- "address_citation_from_article.txt": [],
- "_attempted": "2026-12-24"
+ "address_citation_from_article.txt": []
 }
