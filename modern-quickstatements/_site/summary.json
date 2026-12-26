@@ -2,20 +2,20 @@
   "p459": {
     "name": "P459 qualifiers (determination method)",
     "description": "Add P459 (determination method) to existing P13723 statements \u2014 value-specific (Engishiki, Ritsury\u014d, modern, etc.)",
-    "total": 16990,
+    "total": 16992,
     "remaining": 0,
-    "completed": 16990,
+    "completed": 16992,
     "output_file": "modern_shrine_ranking_qualifiers.txt",
     "lines": 0
   },
   "p4656": {
     "name": "P4656 Japanese Wikipedia references",
     "description": "Add Wikimedia import URL (P4656) references pointing to ja.wikipedia for all P13723 statements",
-    "total": 16990,
-    "remaining": 31,
-    "completed": 16959,
+    "total": 16992,
+    "remaining": 39,
+    "completed": 16953,
     "output_file": "p4656_jawiki_references.txt",
-    "lines": 31
+    "lines": 39
   },
   "hiteisha": {
     "name": "Remove P31 Shikinai Hiteisha",
