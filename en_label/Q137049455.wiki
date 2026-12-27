@@ -1,6 +1,6 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q137049455 -->
 <!-- KIND: shrine | JA: 吉浜八幡社 | KANA:  -->
-<!-- ANSWER: -->
+<!-- ANSWER: LABEL: Yoshihama Hachiman Shrine -->
 <!-- TASK: give this item its English Wikidata label (P1448 is NOT involved; this is the `Len` label).
 Conventions, which are not negotiable -- match the files this folds into:
   shrine: '<Stem> Shrine', e.g. Iino Shrine, Kushikino Shrine.
