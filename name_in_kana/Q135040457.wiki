@@ -1,7 +1,7 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q135040457 -->
 <!-- JA: 中山神社 | EN_LABEL: Utsurahashino Shrine | BUCKET: a -->
 <!-- ARTICLE: (none) -->
-<!-- ANSWER: -->
+<!-- ANSWER: NO_KANA: no lead; うつらはし is not derivable from 中山 by any reading rule and cannot be confirmed from anything visible, and なかやま can only be preferred on regularity grounds, which this task forbids -->
 <!-- TASK: this shrine's reading is DISPUTED between two mechanical sources, and the lead above is the tiebreak.
   CANDIDATE A (from the English label): うつらはしのじんじゃ
   CANDIDATE B (from other shrines whose Japanese name is identical): なかやまじんじゃ

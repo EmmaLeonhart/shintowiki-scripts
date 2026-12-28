@@ -1,7 +1,7 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q135462230 -->
 <!-- JA: 山神社 | EN_LABEL: Yama Shrine | BUCKET: a -->
 <!-- ARTICLE: (none) -->
-<!-- ANSWER: -->
+<!-- ANSWER: NO_KANA: no lead, no location and no place-name; 山神社 is genuinely read both やまじんじゃ and さんじんじゃ in Japan and nothing visible distinguishes this shrine -->
 <!-- TASK: this shrine's reading is DISPUTED between two mechanical sources, and the lead above is the tiebreak.
   CANDIDATE A (from the English label): やまじんじゃ
   CANDIDATE B (from other shrines whose Japanese name is identical): さんじんじゃ
