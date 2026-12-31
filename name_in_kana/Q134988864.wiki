@@ -1,7 +1,7 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q134988864 -->
 <!-- JA: 山田神社 | EN_LABEL: Yamada Shrine | BUCKET: a -->
 <!-- ARTICLE: (none) -->
-<!-- ANSWER: -->
+<!-- ANSWER: GUESS: やまだじんじゃ -->
 <!-- TASK: this shrine's reading is DISPUTED between two mechanical sources, and the lead above is the tiebreak.
   CANDIDATE A (from the English label): やまだじんじゃ
   CANDIDATE B (from other shrines whose Japanese name is identical): やまたのじんじゃ

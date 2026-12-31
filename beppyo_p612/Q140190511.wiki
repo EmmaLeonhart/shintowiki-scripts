@@ -1,7 +1,7 @@
 <!-- ITEM: https://www.wikidata.org/wiki/Q140190511 -->
 <!-- JA: 赤穂大石神社 | EN: (none) | SITELINKS: 0 -->
 <!-- ARTICLE: https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%A9%82%E5%A4%A7%E7%9F%B3%E7%A5%9E%E7%A4%BE -->
-<!-- ANSWER: -->
+<!-- ANSWER: AUTOCHTHONOUS: 旧大石邸内の祠を起こりとし、赤穂浪士を祀る神社として1912年に現地で創建。勧請元の記載なし -->
 <!-- TASK: read the ARTICLE below and identify this shrine's MOTHER HOUSE — the shrine it was branched from (勧請元 / 分霊元 / 総本社 / 本社). This is normally stated in the 由緒 or 歴史 prose, not in the infobox. Fill ANSWER with exactly one of:
   MOTHER: <Qid> # <shrine name>   the mother house, as a Wikidata Q-id
   AUTOCHTHONOUS:                  the article says the shrine is of indigenous/local origin (地主神, 国津神 of the place, founded in situ) with no parent shrine — this is a REAL finding, use Q135508874
