@@ -6054,8 +6054,6 @@ Q11436877	Lko	"오에 신사"
 Q11437164	Lko	"다이센지 사원"
 # Source: ID "Wihara Daihō-ji" (romanization)
 Q11437203	Lko	"다이호지 사원"
-# Source: ID "Kuil Ōarai Isosaki" (romanization)
-Q11437230	Lko	"오아라이이소사키 신사"
 # Source: ID "Wihara Daitō-in" (romanization)
 Q11437238	Lko	"다이토인 사원"
 # Source: ID "Kuil Otsu" (romanization)
@@ -10596,8 +10594,6 @@ Q11580916	Lko	"카이추이나리 신사"
 Q11580961	Lko	"카이조인 사원"
 # Source: ID "Kuil Kōtai" (romanization)
 Q11581010	Lko	"코타이 신사"
-# Source: ID "Kuil Agung Kotai" (romanization)
-Q11581011	Lko	"코타이 대신사"
 # Source: ID "Kuil Kotai" (romanization)
 Q11581015	Lko	"코타이 신사"
 # Source: ID "Kuil Kōsanrei" (romanization)
@@ -15220,6 +15216,8 @@ Q121367960	Lko	"쇼운지 사원"
 Q121436154	Lko	"젠류지 사원"
 # Source: ID "Kuil Tachikaeri Tenmangū" (romanization)
 Q121450875	Lko	"타치카에리텐만구 신사"
+# Source: ID "Kuil Ching Nan" (romanization)
+Q121461624	Lko	"친난 신사"
 # Source: ID "Kuil Nan'nyo" (romanization)
 Q121499631	Lko	"난뇨 신사"
 # Source: ID "Kuil Benzaiten" (romanization)
@@ -35334,8 +35332,6 @@ Q135039720	Lko	"타카헤야노 신사"
 Q135039721	Lko	"히히타노 신사"
 # Source: ID "Kuil Ohohano" (romanization)
 Q135039722	Lko	"오호하노 신사"
-# Source: ID "Kuil Ihatatewono" (romanization)
-Q135039724	Lko	"이하타테오노 신사"
 # Source: ID "Kuil Hietano" (romanization)
 Q135039725	Lko	"히에타노 신사"
 # Source: ID "Kuil Sukiyamano" (romanization)
@@ -37554,8 +37550,6 @@ Q135041265	Lko	"후타마타노 신사"
 Q135041266	Lko	"쿠로야마하치만구 신사"
 # Source: ID "Kuil Kumanomiya" (romanization)
 Q135041267	Lko	"쿠마노미야 신사"
-# Source: ID "Kuil Akada" (romanization)
-Q135041268	Lko	"아카다 신사"
 # Source: ID "Kuil Murayano" (romanization)
 Q135041269	Lko	"무라야노 신사"
 # Source: ID "Kuil Mibu" (romanization)
@@ -37662,10 +37656,6 @@ Q135041375	Lko	"타케 신사"
 Q135041377	Lko	"카시하히메노 신사"
 # Source: ID "Kuil Shitori (ishiimachi)" (romanization)
 Q135041378	Lko	"시토리 신사"
-# Source: ID "Kuil Ibiryou" (romanization)
-Q135041379	Lko	"이비료우 신사"
-# Source: ID "Kuil Funejin" (romanization)
-Q135041380	Lko	"후네진 신사"
 # Source: ID "Kuil Shiratori (Ishiimachi)" (romanization)
 Q135041381	Lko	"시라토리 신사"
 # Source: ID "Kuil Shitaharino" (romanization)
@@ -37742,8 +37732,6 @@ Q135041440	Lko	"이카리 신사"
 Q135041443	Lko	"이카와 신사"
 # Source: ID "Kuil Tokui" (romanization)
 Q135041444	Lko	"토쿠이 신사"
-# Source: ID "Kuil Ōhama Hachiman Daijin" (romanization)
-Q135041445	Lko	"오하마하치만다이진 신사"
 # Source: ID "Kuil Uwatsuhiko" (romanization)
 Q135041446	Lko	"우와쓰히코 신사"
 # Source: ID "Kuil Murotsuno" (romanization)
@@ -40478,6 +40466,8 @@ Q135153951	Lko	"카스가 신사"
 Q135153952	Lko	"키후네 신사"
 # Source: ID "Kuil Kumano" (romanization)
 Q135153953	Lko	"쿠마노 신사"
+# Source: ID "Kuil Sashinono (Kakioka, Ishioka)" (romanization)
+Q135153954	Lko	"사시노노 신사"
 # Source: ID "Kuil Shichi Dai Tenjin Sha" (romanization)
 Q135153955	Lko	"시치다이텐진샤 신사"
 # Source: ID "Kuil Suwa" (romanization)
@@ -40900,8 +40890,6 @@ Q135154239	Lko	"카스가 신사"
 Q135154240	Lko	"키후네 신사"
 # Source: ID "Kuil Kotohira" (romanization)
 Q135154241	Lko	"코토히라 신사"
-# Source: ID "Kuil Sashino" (romanization)
-Q135154243	Lko	"사시노 신사"
 # Source: ID "Kuil Shiratori" (romanization)
 Q135154244	Lko	"시라토리 신사"
 # Source: ID "Kuil Suwa" (romanization)
@@ -44414,6 +44402,12 @@ Q135193032	Lko	"모로쿠치 신사"
 Q135193034	Lko	"쿠니타마 신사"
 # Source: ID "Kuil Uramori" (romanization)
 Q135193035	Lko	"우라모리 신사"
+# Source: ID "Kuil Kaina" (romanization)
+Q135193045	Lko	"카이나 신사"
+# Source: ID "Kuil Ishitateo (Sanogawa)" (romanization)
+Q135193067	Lko	"이시타테오 신사"
+# Source: ID "Kuil Ishitateo (Isobe, Minami-ku, Sagamihara)" (romanization)
+Q135193069	Lko	"이시타테오 신사"
 # Source: ID "Kuil Torakashiha okumiya" (romanization)
 Q135193100	Lko	"토라카시하오쿠미야 신사"
 # Source: ID "Kuil Kuniichigi (Morito, Sakado)" (romanization)
@@ -44424,8 +44418,6 @@ Q135193143	Lko	"타나카 신사"
 Q135193241	Lko	"칸베 신사"
 # Source: ID "Kuil Kanbe" (romanization)
 Q135193242	Lko	"칸베 신사"
-# Source: ID "Kuil Kaina" (romanization)
-Q135193244	Lko	"카이나 신사"
 # Source: ID "Kuil Kanasakura" (romanization)
 Q135193246	Lko	"카나사쿠라 신사"
 # Source: ID "Kuil Kana Zakura" (romanization)
@@ -44434,10 +44426,6 @@ Q135193248	Lko	"카나자쿠라 신사"
 Q135193249	Lko	"카나자쿠라 신사"
 # Source: ID "Kuil Ninomiya" (romanization)
 Q135193252	Lko	"니노미야 신사"
-# Source: ID "Kuil Ishitateo (Sanogawa)" (romanization)
-Q135193268	Lko	"이시타테오 신사"
-# Source: ID "Kuil Ishitateo (Isobe, Minami-ku, Sagamihara)" (romanization)
-Q135193270	Lko	"이시타테오 신사"
 # Source: ID "Kuil Suwa Myōjin (Zama)" (romanization)
 Q135193273	Lko	"스와묘진 신사"
 # Source: ID "Kuil Sugiyama (Chigasaki)" (romanization)
@@ -44496,10 +44484,6 @@ Q135193423	Lko	"미와노에 신사"
 Q135193425	Lko	"미쓰치노카도노미야 신사"
 # Source: ID "Kuil Mitsuchino Oku‑no‑Miya" (romanization)
 Q135193426	Lko	"미쓰치노오쿠노미야 신사"
-# Source: ID "Kuil Sashinono (Kakioka, Ishioka)" (romanization)
-Q135193460	Lko	"사시노노 신사"
-# Source: ID "Kuil Sashinono (Ishioka)" (romanization)
-Q135193461	Lko	"사시노노 신사"
 # Source: ID "Kuil Atago (Kasama)" (romanization)
 Q135193465	Lko	"아타고 신사"
 # Source: ID "Kuil Sawawachigi (Nida)" (romanization)
@@ -62540,8 +62524,6 @@ Q141406056	Lko	"켄코지 사원"
 Q141406059	Lko	"치카도노 신사"
 # Source: ID "Kuil Peking" (romanization)
 Q141824568	Lko	"페킨 신사"
-# Source: ID "Wihara Kennin-ji" (romanization)
-Q1440954	Lko	"켄닌지 사원"
 # Source: ID "Kuil Fushimi Sanpō Inari" (romanization)
 Q1442645	Lko	"후시미산포이나리 신사"
 # Source: ID "Wihara Hase-dera" (romanization)
@@ -69832,6 +69814,8 @@ Q110994903	Lko	"삼오교관동총주회"
 Q110994913	Lko	"신도금도비라교자노신교회"
 # Source: JA "大徳院" (hanja reading)
 Q111001272	Lko	"대덕원"
+# Source: JA "栖了院" (hanja reading)
+Q111018224	Lko	"서료원"
 # Source: JA "正神崇敬会" (hanja reading)
 Q111020035	Lko	"정신숭경회"
 # Source: JA "本妙寺" (hanja reading)
@@ -69976,8 +69960,6 @@ Q112132468	Lko	"교영사"
 Q112144530	Lko	"조원사태전시"
 # Source: JA "龍源院" (hanja reading)
 Q112144782	Lko	"용원원"
-# Source: JA "稲荷神社" (hanja reading)
-Q112148924	Lko	"도하신사"
 # Source: JA "高井大輔" (hanja reading)
 Q112239137	Lko	"고정대보"
 # Source: JA "瑞忍寺" (hanja reading)
@@ -70174,6 +70156,8 @@ Q113543480	Lko	"조도전신사"
 Q11354434	Lko	"삼광사산현시"
 # Source: JA "三光稲荷神社" (hanja reading)
 Q11354441	Lko	"삼광도하신사"
+# Source: JA "三吉神社" (hanja reading)
+Q11354609	Lko	"삼길신사"
 # Source: JA "三囲神社" (hanja reading)
 Q11354713	Lko	"삼위신사"
 # Source: JA "少林寺" (hanja reading)
@@ -71302,8 +71286,8 @@ Q11495372	Lko	"성불사국동시"
 Q11495502	Lko	"성정사"
 # Source: JA "成福寺" (hanja reading)
 Q11495768	Lko	"성복사"
-# Source: JA "成福寺 (鎌倉市)" (hanja reading)
-Q11495769	Lko	"성복사겸창시"
+# Source: JA "成福寺" (hanja reading)
+Q11495769	Lko	"성복사"
 # Source: JA "成願寺" (hanja reading)
 Q11495807	Lko	"성원사"
 # Source: JA "成願寺" (hanja reading)
@@ -71524,8 +71508,8 @@ Q11521046	Lko	"본현사"
 Q11521051	Lko	"본원사덕도시"
 # Source: JA "本龍寺 (札幌市)" (hanja reading)
 Q11521069	Lko	"본룡사찰황시"
-# Source: JA "本龍寺 (鎌倉市)" (hanja reading)
-Q11521071	Lko	"본룡사겸창시"
+# Source: JA "本龍寺" (hanja reading)
+Q11521071	Lko	"본룡사"
 # Source: JA "札幌伏見稲荷神社" (hanja reading)
 Q11521150	Lko	"찰황복견도하신사"
 # Source: JA "村山浅間神社" (hanja reading)
@@ -72520,6 +72504,8 @@ Q11658833	Lko	"양원사월전시"
 Q11659441	Lko	"쌍림사"
 # Source: JA "離宮八幡宮" (hanja reading)
 Q11659484	Lko	"이궁팔번궁"
+# Source: JA "雷電神社" (hanja reading)
+Q11660221	Lko	"뇌전신사"
 # Source: JA "電電宮" (hanja reading)
 Q11660652	Lko	"전전궁"
 # Source: JA "霊光寺" (hanja reading)
@@ -85378,8 +85364,8 @@ Q134928092	Lko	"구이두신사홍소시북근"
 Q134928100	Lko	"사천왕신사"
 # Source: JA "八坂神社 (各務原市蘇原伊吹町)" (hanja reading)
 Q134928112	Lko	"팔판신사각무원시소원이취정"
-# Source: JA "天満宮 (鎌倉市上町屋)" (hanja reading)
-Q134928140	Lko	"천만궁겸창시상정옥"
+# Source: JA "天満宮" (hanja reading)
+Q134928140	Lko	"천만궁"
 # Source: JA "白山神社 (美濃市蕨生)" (hanja reading)
 Q134928241	Lko	"백산신사미농시궐생"
 # Source: JA "二ノ宮神社 (各務原市)" (hanja reading)
@@ -85388,10 +85374,10 @@ Q134928360	Lko	"이노궁신사각무원시"
 Q134928370	Lko	"신명신사각무원시대좌야정"
 # Source: JA "長良神社 (館林市岡野町)" (hanja reading)
 Q134928395	Lko	"장량신사관림시강야정"
-# Source: JA "津島神社 (安八町東結)" (hanja reading)
-Q134928404	Lko	"진도신사안팔정동결"
-# Source: JA "駒形神社 (鎌倉市)" (hanja reading)
-Q134928416	Lko	"구형신사겸창시"
+# Source: JA "津島神社" (hanja reading)
+Q134928404	Lko	"진도신사"
+# Source: JA "駒形神社" (hanja reading)
+Q134928416	Lko	"구형신사"
 # Source: JA "浅地神明社" (hanja reading)
 Q134928434	Lko	"천지신명사"
 # Source: JA "千勝神社 (つくば市)" (hanja reading)
@@ -85430,8 +85416,8 @@ Q134928722	Lko	"웅야신사정전시남정전"
 Q134928738	Lko	"백산신사"
 # Source: JA "池原神社" (hanja reading)
 Q134928745	Lko	"지원신사"
-# Source: JA "五所神社 (鎌倉市)" (hanja reading)
-Q134928754	Lko	"오소신사겸창시"
+# Source: JA "五所神社" (hanja reading)
+Q134928754	Lko	"오소신사"
 # Source: JA "八幡神社 (美濃市片知)" (hanja reading)
 Q134928789	Lko	"팔번신사미농시편지"
 # Source: JA "猿田彦神社 (福井市)" (hanja reading)
@@ -90476,8 +90462,6 @@ Q135153927	Lko	"청마신사"
 Q135153938	Lko	"총체신사"
 # Source: JA "石船神社" (hanja reading)
 Q135153946	Lko	"석선신사"
-# Source: JA "佐志能神社" (hanja reading)
-Q135153954	Lko	"좌지능신사"
 # Source: JA "手接神社" (hanja reading)
 Q135153958	Lko	"수접신사"
 # Source: JA "日笠神社" (hanja reading)
@@ -91414,6 +91398,8 @@ Q135192656	Lko	"허니신사목원권현사"
 Q135192774	Lko	"파야지명신사구사지"
 # Source: JA "石徳高神社(豆塚神社)" (hanja reading)
 Q135192938	Lko	"석덕고신사두총신사"
+# Source: JA "甲斐奈神社" (hanja reading)
+Q135193044	Lko	"갑비내신사"
 # Source: JA "窪八幡神社(大井俣窪八幡神社)" (hanja reading)
 Q135193050	Lko	"와팔번신사대정오와팔번신사"
 # Source: JA "御田八幡神社" (hanja reading)
@@ -103436,8 +103422,6 @@ Q135579315	Lko	"출조신사"
 Q135579316	Lko	"천신사우좌시"
 # Source: JA "出雲神社 (丹波篠山市)" (hanja reading)
 Q135579320	Lko	"출운신사단파소산시"
-# Source: JA "出雲神社（山口市）" (hanja reading)
-Q135579321	Lko	"출운신사산구시"
 # Source: JA "出雲大社新十津川分院" (hanja reading)
 Q135579323	Lko	"출운대사신십진천분원"
 # Source: JA "出雲大社弘前分院" (hanja reading)
@@ -103508,10 +103492,8 @@ Q135579603	Lko	"십이소신사미마시"
 Q135579604	Lko	"십이소신사일고촌"
 # Source: JA "十二社神社 (いの町)" (hanja reading)
 Q135579605	Lko	"십이사신사이노정"
-# Source: JA "甲斐奈神社 (笛吹市春日居町国府)" (hanja reading)
-Q135579606	Lko	"갑비내신사적취시춘일거정국부"
-# Source: JA "甲斐奈神社 (笛吹市一宮町橋立)" (hanja reading)
-Q135579607	Lko	"갑비내신사적취시일궁정교립"
+# Source: JA "甲斐奈神社" (hanja reading)
+Q135579607	Lko	"갑비내신사"
 # Source: JA "加茂神社 (大崎市)" (hanja reading)
 Q135579623	Lko	"가무신사대기시"
 # Source: JA "加茂神社 (山形市)" (hanja reading)
@@ -106744,6 +106726,8 @@ Q137130635	Lko	"보광원"
 Q137136035	Lko	"보성사"
 # Source: JA "長明寺" (hanja reading)
 Q137138845	Lko	"장명사"
+# Source: JA "惣社宮" (hanja reading)
+Q137148687	Lko	"총사궁"
 # Source: JA "剱神社" (hanja reading)
 Q137171521	Lko	"검신사"
 # Source: JA "椿神社" (hanja reading)
@@ -106766,6 +106750,8 @@ Q137321800	Lko	"소주정팔운신사"
 Q137321813	Lko	"수하신사"
 # Source: JA "大伝馬町八雲神社" (hanja reading)
 Q137321831	Lko	"대전마정팔운신사"
+# Source: JA "八屋砥津島神社" (hanja reading)
+Q137321843	Lko	"팔옥지진도신사"
 # Source: JA "五霊神社" (hanja reading)
 Q137343468	Lko	"오령신사"
 # Source: JA "木下神社" (hanja reading)
@@ -106852,6 +106838,10 @@ Q137682801	Lko	"파저신사"
 Q137685557	Lko	"소산신사"
 # Source: JA "大徳寺" (hanja reading)
 Q137689098	Lko	"대덕사"
+# Source: JA "瑞泉寺" (hanja reading)
+Q137689293	Lko	"서천사"
+# Source: JA "妙延寺" (hanja reading)
+Q137689332	Lko	"묘연사"
 # Source: JA "清光院" (hanja reading)
 Q137689715	Lko	"청광원"
 # Source: JA "中山神社" (hanja reading)
@@ -107404,8 +107394,6 @@ Q140446041	Lko	"적성신사동생시신리정판교"
 Q140446042	Lko	"적성신사동생시신리정무정"
 # Source: JA "赤城神社 (桐生市黒保根町八木原)" (hanja reading)
 Q140446043	Lko	"적성신사동생시흑보근정팔목원"
-# Source: JA "赤城神社 (桐生市黒保根町下田沢)" (hanja reading)
-Q140446044	Lko	"적성신사동생시흑보근정하전택"
 # Source: JA "赤城神社 (伊勢崎市宮前町)" (hanja reading)
 Q140446045	Lko	"적성신사이세기시궁전정"
 # Source: JA "赤城神社 (伊勢崎市国定町)" (hanja reading)
@@ -107444,6 +107432,8 @@ Q140446132	Lko	"출운대사고천수교회"
 Q140446133	Lko	"출운대사마레시아강사"
 # Source: JA "赤城神社 (前橋市荒口町)" (hanja reading)
 Q140446402	Lko	"적성신사전교시황구정"
+# Source: JA "紫雲山西光寺" (hanja reading)
+Q140446731	Lko	"자운산서광사"
 # Source: JA "京都三熊野" (hanja reading)
 Q140447336	Lko	"경도삼웅야"
 # Source: JA "出雲大社函館教会" (hanja reading)
@@ -107744,8 +107734,8 @@ Q141645898	Lko	"오진신사"
 Q141658693	Lko	"여의사"
 # Source: JA "専福寺" (hanja reading)
 Q141663641	Lko	"부복사"
-# Source: JA "命主神社" (hanja reading)
-Q141677508	Lko	"명주신사"
+# Source: JA "命神社" (hanja reading)
+Q141677508	Lko	"명신사"
 # Source: JA "白山神社" (hanja reading)
 Q141683073	Lko	"백산신사"
 # Source: JA "大津神社" (hanja reading)
@@ -108100,8 +108090,6 @@ Q141980894	Lko	"동복사"
 Q141980896	Lko	"송림사"
 # Source: JA "熊野神社" (hanja reading)
 Q141980901	Lko	"웅야신사"
-# Source: JA "城山神社" (hanja reading)
-Q141980903	Lko	"성산신사"
 # Source: JA "浅間神社" (hanja reading)
 Q141980904	Lko	"천간신사"
 # Source: JA "天神社" (hanja reading)
@@ -109264,6 +109252,60 @@ Q142311025	Lko	"대천사"
 Q142322183	Lko	"주길신사"
 # Source: JA "妙政寺" (hanja reading)
 Q142347256	Lko	"묘정사"
+# Source: JA "塩竈神社" (hanja reading)
+Q142377168	Lko	"염조신사"
+# Source: JA "徳林寺" (hanja reading)
+Q142378563	Lko	"덕림사"
+# Source: JA "日枝大神" (hanja reading)
+Q142382638	Lko	"일지대신"
+# Source: JA "海清寺" (hanja reading)
+Q142385120	Lko	"해청사"
+# Source: JA "圓通寺" (hanja reading)
+Q142394537	Lko	"원통사"
+# Source: JA "慈泉寺" (hanja reading)
+Q142462035	Lko	"자천사"
+# Source: JA "常楽寺" (hanja reading)
+Q142556961	Lko	"상악사"
+# Source: JA "小野神社" (hanja reading)
+Q142622941	Lko	"소야신사"
+# Source: JA "矢彦神社" (hanja reading)
+Q142623008	Lko	"시언신사"
+# Source: JA "松泉寺" (hanja reading)
+Q142827071	Lko	"송천사"
+# Source: JA "六神社" (hanja reading)
+Q142827246	Lko	"육신사"
+# Source: JA "六神社" (hanja reading)
+Q142827511	Lko	"육신사"
+# Source: JA "尾崎神社" (hanja reading)
+Q142854440	Lko	"미기신사"
+# Source: JA "豊光稲荷神社" (hanja reading)
+Q142875050	Lko	"풍광도하신사"
+# Source: JA "安海熊野社" (hanja reading)
+Q142887653	Lko	"안해웅야사"
+# Source: JA "康徳寺" (hanja reading)
+Q142888295	Lko	"강덕사"
+# Source: JA "大成龍神社" (hanja reading)
+Q142888754	Lko	"대성룡신사"
+# Source: JA "須佐神社 (三次市)" (hanja reading)
+Q142888793	Lko	"수좌신사삼차시"
+# Source: JA "久井稲生神社" (hanja reading)
+Q142889010	Lko	"구정도생신사"
+# Source: JA "府中八幡神社 (広島県)" (hanja reading)
+Q142891093	Lko	"부중팔번신사광도현"
+# Source: JA "西方寺" (hanja reading)
+Q142959489	Lko	"서방사"
+# Source: JA "竈門神社上宮" (hanja reading)
+Q143104350	Lko	"조문신사상궁"
+# Source: JA "報徳二宮神社大豊分社" (hanja reading)
+Q143138028	Lko	"보덕이궁신사대풍분사"
+# Source: JA "東田神明宮" (hanja reading)
+Q143157878	Lko	"동전신명궁"
+# Source: JA "国分神社" (hanja reading)
+Q143421691	Lko	"국분신사"
+# Source: JA "杜本神社" (hanja reading)
+Q143422581	Lko	"두본신사"
+# Source: JA "弓削神社" (hanja reading)
+Q143450964	Lko	"궁삭신사"
 # Source: JA "平間寺" (hanja reading)
 Q1504465	Lko	"평간사"
 # Source: JA "蓮花寺" (hanja reading)
@@ -109280,6 +109322,8 @@ Q16482294	Lko	"부사산신앙노대상토운술노원천"
 Q167146	Lko	"등기팔번궁"
 # Source: JA "厦門神社" (hanja reading)
 Q17025103	Lko	"하문신사"
+# Source: JA "太平山" (hanja reading)
+Q17177184	Lko	"태평산"
 # Source: JA "安禅寺" (hanja reading)
 Q17192562	Lko	"안선사"
 # Source: JA "安養寺" (hanja reading)
@@ -111116,8 +111160,6 @@ Q57445946	Lko	"지식사"
 Q57603743	Lko	"광동신사"
 # Source: JA "比賣神社" (hanja reading)
 Q5765240	Lko	"비매신사"
-# Source: JA "浄土真宗本願寺派ハワイ開教区" (hanja reading)
-Q5897245	Lko	"정토진종본원사파하와이개교구"
 # Source: JA "常膳寺" (hanja reading)
 Q59046527	Lko	"상선사"
 # Source: JA "高山寺" (hanja reading)
