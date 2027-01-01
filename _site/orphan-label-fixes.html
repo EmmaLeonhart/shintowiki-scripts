@@ -29,10 +29,10 @@
 
 <h1>Orphan descriptions we can fix with a label</h1>
 <p class="lede">These are shrine items carrying a <b>description</b> in a language with <b>no label</b> in that language — and for which <code>shinto-label-generator/</code> has <b>already generated</b> the missing label.<br><br>On Wikidata the uniqueness constraint is on the <b>(label, description) pair</b>, so a description with no label stakes the half that matters least and can get the eventual label edit rejected: <b>a description with no label costs a label</b>. <code>audit_orphan_descriptions.py</code> therefore <i>removes</i> such descriptions. That is right only where no label exists. Every row below is an orphan we can <b>fix instead of clear</b> — step 2 of the four-step path in <code>docs/description_label_policy.md</code>.</p>
-<p><b>4,083</b> fixable rows across <b>44</b> languages, out of <b>8,260</b> orphan descriptions total. Generated 2027-01-01 11:08 UTC — read-only, one SPARQL request.</p>
+<p><b>4,104</b> fixable rows across <b>44</b> languages, out of <b>8,260</b> orphan descriptions total. Generated 2027-01-01 15:56 UTC — read-only, one SPARQL request.</p>
 <div class="counts">
 <span class="chip"><a href="#uk">uk</a> 2,016 / 3,021 (67%)</span>
-<span class="chip"><a href="#id">id</a> 1,880 / 4,682 (40%)</span>
+<span class="chip"><a href="#id">id</a> 1,901 / 4,682 (41%)</span>
 <span class="chip"><a href="#nl">nl</a> 66 / 114 (58%)</span>
 <span class="chip"><a href="#fr">fr</a> 15 / 22 (68%)</span>
 <span class="chip"><a href="#ar">ar</a> 7 / 14 (50%)</span>
@@ -4113,10 +4113,10 @@ Q99463928	Luk	&quot;Святилище Цусіми&quot;</textarea><p class="mu
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q98972336">Q98972336</a></td><td class="lab">Святилище Сіраторі</td><td class="muted">Синтоїстське святилище у префектурі Айті, Японія</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q99463928">Q99463928</a></td><td class="lab">Святилище Цусіми</td><td class="muted">Синтоїстське святилище у префектурі Канаґава, Японія</td></tr>
 </tbody></table></div>
-<h2 id="id">id — 1,880 fixable
+<h2 id="id">id — 1,901 fixable
  <span class="muted">of 4,682 orphans</span>
 </h2>
-<details><summary>QuickStatements for all 1,880 (id labels)</summary><textarea readonly onclick="this.select()">Q11395081	Lid	&quot;Kuil Fuji Omuro Sengen&quot;
+<details><summary>QuickStatements for all 1,901 (id labels)</summary><textarea readonly onclick="this.select()">Q11395081	Lid	&quot;Kuil Fuji Omuro Sengen&quot;
 Q11459659	Lid	&quot;Kuil Fujisan Shimomiya Omuro Sengen&quot;
 Q11509681	Lid	&quot;Kuil Himure Hachimangū&quot;
 Q11548625	Lid	&quot;Kuil Mito Tōshō-gū&quot;
@@ -4321,6 +4321,7 @@ Q134598841	Lid	&quot;Kuil Takeuchi&quot;
 Q134598865	Lid	&quot;Kuil Nyū&quot;
 Q134598876	Lid	&quot;Kuil Hirata&quot;
 Q134598916	Lid	&quot;Kuil Goryō&quot;
+Q134598929	Lid	&quot;Kuil Hirayama&quot;
 Q134598932	Lid	&quot;Kuil Meiji&quot;
 Q134598937	Lid	&quot;Kuil Tenshō&quot;
 Q134598944	Lid	&quot;Kuil Kotai&quot;
@@ -4328,6 +4329,7 @@ Q134598966	Lid	&quot;Kuil Izumi&quot;
 Q134598967	Lid	&quot;Kuil Dairoku&quot;
 Q134602837	Lid	&quot;Kuil Niko&quot;
 Q134602882	Lid	&quot;Kuil Torimi&quot;
+Q134602914	Lid	&quot;Kuil Raikō&quot;
 Q134603019	Lid	&quot;Kuil Inaoi&quot;
 Q134603043	Lid	&quot;Kuil Yamatsumi&quot;
 Q134603054	Lid	&quot;Kuil Sekison&quot;
@@ -4401,6 +4403,7 @@ Q134886306	Lid	&quot;Kuil Chikata&quot;
 Q134886355	Lid	&quot;Kuil Īmori&quot;
 Q134886380	Lid	&quot;Kuil Nagai&quot;
 Q134886392	Lid	&quot;Kuil Futahashira&quot;
+Q134886407	Lid	&quot;Kuil Agana&quot;
 Q134886418	Lid	&quot;Kuil Okubo&quot;
 Q134886437	Lid	&quot;Kuil Ota&quot;
 Q134886492	Lid	&quot;Kuil Afuri Tenjin&quot;
@@ -4420,7 +4423,10 @@ Q134886709	Lid	&quot;Kuil Ōuchi&quot;
 Q134886710	Lid	&quot;Kuil Yatsurugi&quot;
 Q134886713	Lid	&quot;Kuil Dairai&quot;
 Q134886723	Lid	&quot;Kuil Tokoyokihime&quot;
+Q134886732	Lid	&quot;Kuil Agano&quot;
+Q134886733	Lid	&quot;Kuil Koiwai&quot;
 Q134886739	Lid	&quot;Kuil Ojika&quot;
+Q134886746	Lid	&quot;Kuil Hagi&quot;
 Q134886747	Lid	&quot;Kuil Yamatotakeru&quot;
 Q134886846	Lid	&quot;Kuil Oya&quot;
 Q134886853	Lid	&quot;Kuil Kuroishi&quot;
@@ -4447,13 +4453,16 @@ Q134887069	Lid	&quot;Kuil Kumano Daijin&quot;
 Q134887070	Lid	&quot;Kuil Takinomiya&quot;
 Q134887082	Lid	&quot;Kuil Fujita&quot;
 Q134887087	Lid	&quot;Kuil Tsurugi&quot;
+Q134887088	Lid	&quot;Kuil Hatake&quot;
 Q134887110	Lid	&quot;Kuil Kaizuka&quot;
+Q134887163	Lid	&quot;Kuil Furuya&quot;
 Q134887164	Lid	&quot;Kuil Yakushi&quot;
 Q134887169	Lid	&quot;Kuil Shiroyama Inari&quot;
 Q134887208	Lid	&quot;Kuil Yahatayama&quot;
 Q134887228	Lid	&quot;Kuil Kumano Daijin&quot;
 Q134887238	Lid	&quot;Kuil Kumano Daijin&quot;
 Q134887248	Lid	&quot;Kuil Yamatsumi&quot;
+Q134887257	Lid	&quot;Kuil Tsunemochi&quot;
 Q134887269	Lid	&quot;Kuil Nomago&quot;
 Q134887275	Lid	&quot;Kuil Fujimori Inari (Tokorozawa)&quot;
 Q134887293	Lid	&quot;Kuil Ō&quot;
@@ -4464,6 +4473,7 @@ Q134887348	Lid	&quot;Kuil Inari&quot;
 Q134887368	Lid	&quot;Kuil Takasaka&quot;
 Q134887374	Lid	&quot;Kuil Yokomino&quot;
 Q134887376	Lid	&quot;Kuil Sankō&quot;
+Q134887387	Lid	&quot;Kuil Sayada&quot;
 Q134887390	Lid	&quot;Kuil Toyofutsu&quot;
 Q134887407	Lid	&quot;Kuil Tsurugi&quot;
 Q134887430	Lid	&quot;Kuil Muku&quot;
@@ -4515,6 +4525,7 @@ Q134956047	Lid	&quot;Kuil Taki&quot;
 Q134956053	Lid	&quot;Kuil Tsushima&quot;
 Q134956069	Lid	&quot;Kuil Tanaka&quot;
 Q134956085	Lid	&quot;Kuil Gion&quot;
+Q134956119	Lid	&quot;Kuil Kazusa Inari&quot;
 Q134956140	Lid	&quot;Kuil Keiman Ōi&quot;
 Q134956151	Lid	&quot;Kuil Iseshinmeigū&quot;
 Q134956161	Lid	&quot;Kuil Miwa&quot;
@@ -4587,6 +4598,7 @@ Q134956900	Lid	&quot;Kuil Ryūgū&quot;
 Q134956905	Lid	&quot;Kuil Minowa&quot;
 Q134956920	Lid	&quot;Kuil Shōtoku&quot;
 Q134956928	Lid	&quot;Kuil Miura&quot;
+Q134956936	Lid	&quot;Kuil Ōkamiyama Hachiman-gū&quot;
 Q134956969	Lid	&quot;Kuil Isonokami&quot;
 Q134956976	Lid	&quot;Kuil Tsushima&quot;
 Q134956982	Lid	&quot;Kuil Yamaguchi&quot;
@@ -4659,6 +4671,7 @@ Q134958187	Lid	&quot;Kuil Daiba&quot;
 Q134958234	Lid	&quot;Kuil Benten&quot;
 Q134958253	Lid	&quot;Kuil Shinra&quot;
 Q134958274	Lid	&quot;Kuil Akaiwa&quot;
+Q134958277	Lid	&quot;Kuil Megawa Hachiman-gū&quot;
 Q134958305	Lid	&quot;Kuil Nichigetsu&quot;
 Q134958308	Lid	&quot;Kuil Ōnamochi&quot;
 Q134958331	Lid	&quot;Kuil Ikenomiya&quot;
@@ -4686,6 +4699,7 @@ Q134988934	Lid	&quot;Kuil Shiio&quot;
 Q134988936	Lid	&quot;Kuil Shō Hachimangū&quot;
 Q134988939	Lid	&quot;Kuil Tennō&quot;
 Q134988980	Lid	&quot;Kuil Tsukimoto&quot;
+Q134988989	Lid	&quot;Kuil Hidaki&quot;
 Q134988993	Lid	&quot;Kuil Nagara&quot;
 Q134988995	Lid	&quot;Kuil Shiroyama&quot;
 Q134989002	Lid	&quot;Kuil Takagi&quot;
@@ -4713,6 +4727,7 @@ Q134989179	Lid	&quot;Kuil Kigumano&quot;
 Q134989188	Lid	&quot;Kuil Tarumi&quot;
 Q134989191	Lid	&quot;Kuil Muku&quot;
 Q134989194	Lid	&quot;Kuil Kogarasu&quot;
+Q134989197	Lid	&quot;Kuil Sōsha-gū&quot;
 Q134989207	Lid	&quot;Kuil Hoko Hachiman&quot;
 Q134989209	Lid	&quot;Kuil Sanbu&quot;
 Q134989211	Lid	&quot;Kuil Kawakami&quot;
@@ -4777,7 +4792,6 @@ Q135153923	Lid	&quot;Kuil Obara&quot;
 Q135153924	Lid	&quot;Kuil Ishii&quot;
 Q135153927	Lid	&quot;Kuil Aoso&quot;
 Q135153946	Lid	&quot;Kuil Ihafuneno&quot;
-Q135153954	Lid	&quot;Kuil Sashino&quot;
 Q135153958	Lid	&quot;Kuil Tesugi&quot;
 Q135153977	Lid	&quot;Kuil Hitokotonushi&quot;
 Q135154005	Lid	&quot;Kuil Nichigetsu&quot;
@@ -5095,6 +5109,7 @@ Q135425433	Lid	&quot;Kuil Ōta&quot;
 Q135425484	Lid	&quot;Kuil Higashi&quot;
 Q135425514	Lid	&quot;Kuil Totsuka&quot;
 Q135425521	Lid	&quot;Kuil Imai&quot;
+Q135425540	Lid	&quot;Kuil Urushihara&quot;
 Q135425556	Lid	&quot;Kuil Ikushina&quot;
 Q135425578	Lid	&quot;Kuil Kojima&quot;
 Q135425595	Lid	&quot;Kuil Niko&quot;
@@ -5107,6 +5122,7 @@ Q135425671	Lid	&quot;Kuil Ryugu&quot;
 Q135425681	Lid	&quot;Kuil Nukabe&quot;
 Q135425688	Lid	&quot;Kuil Haji&quot;
 Q135425689	Lid	&quot;Kuil Nakanosawa&quot;
+Q135425712	Lid	&quot;Kuil Okusawa&quot;
 Q135425719	Lid	&quot;Kuil Ōtori&quot;
 Q135425737	Lid	&quot;Kuil Sazagi&quot;
 Q135425747	Lid	&quot;Kuil Nagara&quot;
@@ -5168,6 +5184,7 @@ Q135433682	Lid	&quot;Kuil Minamiu&quot;
 Q135433690	Lid	&quot;Kuil Itsukushima&quot;
 Q135433693	Lid	&quot;Kuil Kushikino&quot;
 Q135433695	Lid	&quot;Kuil Shibi&quot;
+Q135433704	Lid	&quot;Kuil Hirayama&quot;
 Q135433720	Lid	&quot;Kuil Hayama&quot;
 Q135433744	Lid	&quot;Kuil Oikami&quot;
 Q135433786	Lid	&quot;Kuil Ichijō&quot;
@@ -5528,18 +5545,21 @@ Q135460798	Lid	&quot;Kuil Inari&quot;
 Q135460801	Lid	&quot;Kuil Nakao&quot;
 Q135460804	Lid	&quot;Kuil Uenoyama&quot;
 Q135460870	Lid	&quot;Kuil Shimoyama&quot;
+Q135460895	Lid	&quot;Kuil Kazamaki&quot;
 Q135460899	Lid	&quot;Kuil Kosuga&quot;
 Q135460901	Lid	&quot;Kuil Shikasho&quot;
 Q135460932	Lid	&quot;Kuil Tsurugi&quot;
 Q135460944	Lid	&quot;Kuil Fuji&quot;
 Q135460947	Lid	&quot;Kuil Mononobe&quot;
 Q135460961	Lid	&quot;Kuil Tenjin-sha&quot;
+Q135460973	Lid	&quot;Kuil Hirayama&quot;
 Q135460975	Lid	&quot;Kuil Kurohime&quot;
 Q135460996	Lid	&quot;Kuil Kamo&quot;
 Q135461015	Lid	&quot;Kuil Asaino&quot;
 Q135461042	Lid	&quot;Kuil Sumiyoshi-sha&quot;
 Q135461043	Lid	&quot;Kuil Takahashi&quot;
 Q135461060	Lid	&quot;Kuil Kashima&quot;
+Q135461061	Lid	&quot;Kuil Kazamaki&quot;
 Q135461067	Lid	&quot;Kuil Shinbo&quot;
 Q135461100	Lid	&quot;Kuil Toyokuni&quot;
 Q135461102	Lid	&quot;Kuil Haguro-sha&quot;
@@ -5632,6 +5652,7 @@ Q135462011	Lid	&quot;Kuil Wakamiya&quot;
 Q135462040	Lid	&quot;Kuil Onamuchi&quot;
 Q135462059	Lid	&quot;Kuil Kusanagi-sha&quot;
 Q135462065	Lid	&quot;Kuil Makishinmei-gu&quot;
+Q135462075	Lid	&quot;Kuil Kazamaki&quot;
 Q135462079	Lid	&quot;Kuil Kotohira-sha&quot;
 Q135462114	Lid	&quot;Kuil Fuji&quot;
 Q135462117	Lid	&quot;Kuil Ōyamato&quot;
@@ -6202,6 +6223,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134598865">Q134598865</a></td><td class="lab">Kuil Nyū</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134598876">Q134598876</a></td><td class="lab">Kuil Hirata</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134598916">Q134598916</a></td><td class="lab">Kuil Goryō</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134598929">Q134598929</a></td><td class="lab">Kuil Hirayama</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134598932">Q134598932</a></td><td class="lab">Kuil Meiji</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134598937">Q134598937</a></td><td class="lab">Kuil Tenshō</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134598944">Q134598944</a></td><td class="lab">Kuil Kotai</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
@@ -6209,6 +6231,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134598967">Q134598967</a></td><td class="lab">Kuil Dairoku</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134602837">Q134602837</a></td><td class="lab">Kuil Niko</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134602882">Q134602882</a></td><td class="lab">Kuil Torimi</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134602914">Q134602914</a></td><td class="lab">Kuil Raikō</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134603019">Q134603019</a></td><td class="lab">Kuil Inaoi</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134603043">Q134603043</a></td><td class="lab">Kuil Yamatsumi</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134603054">Q134603054</a></td><td class="lab">Kuil Sekison</td><td class="muted">kuil Shinto di Prefektur Chiba, Jepang</td></tr>
@@ -6282,6 +6305,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886355">Q134886355</a></td><td class="lab">Kuil Īmori</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886380">Q134886380</a></td><td class="lab">Kuil Nagai</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886392">Q134886392</a></td><td class="lab">Kuil Futahashira</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886407">Q134886407</a></td><td class="lab">Kuil Agana</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886418">Q134886418</a></td><td class="lab">Kuil Okubo</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886437">Q134886437</a></td><td class="lab">Kuil Ota</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886492">Q134886492</a></td><td class="lab">Kuil Afuri Tenjin</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
@@ -6301,7 +6325,10 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886710">Q134886710</a></td><td class="lab">Kuil Yatsurugi</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886713">Q134886713</a></td><td class="lab">Kuil Dairai</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886723">Q134886723</a></td><td class="lab">Kuil Tokoyokihime</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886732">Q134886732</a></td><td class="lab">Kuil Agano</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886733">Q134886733</a></td><td class="lab">Kuil Koiwai</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886739">Q134886739</a></td><td class="lab">Kuil Ojika</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886746">Q134886746</a></td><td class="lab">Kuil Hagi</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886747">Q134886747</a></td><td class="lab">Kuil Yamatotakeru</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886846">Q134886846</a></td><td class="lab">Kuil Oya</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134886853">Q134886853</a></td><td class="lab">Kuil Kuroishi</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
@@ -6328,13 +6355,16 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887070">Q134887070</a></td><td class="lab">Kuil Takinomiya</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887082">Q134887082</a></td><td class="lab">Kuil Fujita</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887087">Q134887087</a></td><td class="lab">Kuil Tsurugi</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887088">Q134887088</a></td><td class="lab">Kuil Hatake</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887110">Q134887110</a></td><td class="lab">Kuil Kaizuka</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887163">Q134887163</a></td><td class="lab">Kuil Furuya</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887164">Q134887164</a></td><td class="lab">Kuil Yakushi</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887169">Q134887169</a></td><td class="lab">Kuil Shiroyama Inari</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887208">Q134887208</a></td><td class="lab">Kuil Yahatayama</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887228">Q134887228</a></td><td class="lab">Kuil Kumano Daijin</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887238">Q134887238</a></td><td class="lab">Kuil Kumano Daijin</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887248">Q134887248</a></td><td class="lab">Kuil Yamatsumi</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887257">Q134887257</a></td><td class="lab">Kuil Tsunemochi</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887269">Q134887269</a></td><td class="lab">Kuil Nomago</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887275">Q134887275</a></td><td class="lab">Kuil Fujimori Inari (Tokorozawa)</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887293">Q134887293</a></td><td class="lab">Kuil Ō</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
@@ -6345,6 +6375,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887368">Q134887368</a></td><td class="lab">Kuil Takasaka</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887374">Q134887374</a></td><td class="lab">Kuil Yokomino</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887376">Q134887376</a></td><td class="lab">Kuil Sankō</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887387">Q134887387</a></td><td class="lab">Kuil Sayada</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887390">Q134887390</a></td><td class="lab">Kuil Toyofutsu</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887407">Q134887407</a></td><td class="lab">Kuil Tsurugi</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134887430">Q134887430</a></td><td class="lab">Kuil Muku</td><td class="muted">kuil Shinto di Prefektur Saitama, Jepang</td></tr>
@@ -6396,6 +6427,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134956053">Q134956053</a></td><td class="lab">Kuil Tsushima</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134956069">Q134956069</a></td><td class="lab">Kuil Tanaka</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134956085">Q134956085</a></td><td class="lab">Kuil Gion</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134956119">Q134956119</a></td><td class="lab">Kuil Kazusa Inari</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134956140">Q134956140</a></td><td class="lab">Kuil Keiman Ōi</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134956151">Q134956151</a></td><td class="lab">Kuil Iseshinmeigū</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134956161">Q134956161</a></td><td class="lab">Kuil Miwa</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
@@ -6468,6 +6500,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134956905">Q134956905</a></td><td class="lab">Kuil Minowa</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134956920">Q134956920</a></td><td class="lab">Kuil Shōtoku</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134956928">Q134956928</a></td><td class="lab">Kuil Miura</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134956936">Q134956936</a></td><td class="lab">Kuil Ōkamiyama Hachiman-gū</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134956969">Q134956969</a></td><td class="lab">Kuil Isonokami</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134956976">Q134956976</a></td><td class="lab">Kuil Tsushima</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134956982">Q134956982</a></td><td class="lab">Kuil Yamaguchi</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
@@ -6540,6 +6573,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134958234">Q134958234</a></td><td class="lab">Kuil Benten</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134958253">Q134958253</a></td><td class="lab">Kuil Shinra</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134958274">Q134958274</a></td><td class="lab">Kuil Akaiwa</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134958277">Q134958277</a></td><td class="lab">Kuil Megawa Hachiman-gū</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134958305">Q134958305</a></td><td class="lab">Kuil Nichigetsu</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134958308">Q134958308</a></td><td class="lab">Kuil Ōnamochi</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134958331">Q134958331</a></td><td class="lab">Kuil Ikenomiya</td><td class="muted">kuil Shinto di Prefektur Shizuoka, Jepang</td></tr>
@@ -6567,6 +6601,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134988936">Q134988936</a></td><td class="lab">Kuil Shō Hachimangū</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134988939">Q134988939</a></td><td class="lab">Kuil Tennō</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134988980">Q134988980</a></td><td class="lab">Kuil Tsukimoto</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134988989">Q134988989</a></td><td class="lab">Kuil Hidaki</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134988993">Q134988993</a></td><td class="lab">Kuil Nagara</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134988995">Q134988995</a></td><td class="lab">Kuil Shiroyama</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134989002">Q134989002</a></td><td class="lab">Kuil Takagi</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
@@ -6594,6 +6629,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134989188">Q134989188</a></td><td class="lab">Kuil Tarumi</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134989191">Q134989191</a></td><td class="lab">Kuil Muku</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134989194">Q134989194</a></td><td class="lab">Kuil Kogarasu</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134989197">Q134989197</a></td><td class="lab">Kuil Sōsha-gū</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134989207">Q134989207</a></td><td class="lab">Kuil Hoko Hachiman</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134989209">Q134989209</a></td><td class="lab">Kuil Sanbu</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q134989211">Q134989211</a></td><td class="lab">Kuil Kawakami</td><td class="muted">kuil Shinto di Prefektur Kagawa, Jepang</td></tr>
@@ -6658,7 +6694,6 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135153924">Q135153924</a></td><td class="lab">Kuil Ishii</td><td class="muted">kuil Shinto di Prefektur Ibaraki, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135153927">Q135153927</a></td><td class="lab">Kuil Aoso</td><td class="muted">kuil Shinto di Prefektur Ibaraki, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135153946">Q135153946</a></td><td class="lab">Kuil Ihafuneno</td><td class="muted">kuil Shinto di Prefektur Ibaraki, Jepang</td></tr>
-<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135153954">Q135153954</a></td><td class="lab">Kuil Sashino</td><td class="muted">kuil Shinto di Prefektur Ibaraki, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135153958">Q135153958</a></td><td class="lab">Kuil Tesugi</td><td class="muted">kuil Shinto di Prefektur Ibaraki, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135153977">Q135153977</a></td><td class="lab">Kuil Hitokotonushi</td><td class="muted">kuil Shinto di Prefektur Ibaraki, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135154005">Q135154005</a></td><td class="lab">Kuil Nichigetsu</td><td class="muted">kuil Shinto di Prefektur Ibaraki, Jepang</td></tr>
@@ -6976,6 +7011,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135425484">Q135425484</a></td><td class="lab">Kuil Higashi</td><td class="muted">kuil Shinto di Prefektur Gunma, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135425514">Q135425514</a></td><td class="lab">Kuil Totsuka</td><td class="muted">kuil Shinto di Prefektur Gunma, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135425521">Q135425521</a></td><td class="lab">Kuil Imai</td><td class="muted">kuil Shinto di Prefektur Gunma, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135425540">Q135425540</a></td><td class="lab">Kuil Urushihara</td><td class="muted">kuil Shinto di Prefektur Gunma, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135425556">Q135425556</a></td><td class="lab">Kuil Ikushina</td><td class="muted">kuil Shinto di Prefektur Gunma, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135425578">Q135425578</a></td><td class="lab">Kuil Kojima</td><td class="muted">kuil Shinto di Prefektur Gunma, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135425595">Q135425595</a></td><td class="lab">Kuil Niko</td><td class="muted">kuil Shinto di Prefektur Gunma, Jepang</td></tr>
@@ -6988,6 +7024,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135425681">Q135425681</a></td><td class="lab">Kuil Nukabe</td><td class="muted">kuil Shinto di Prefektur Gunma, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135425688">Q135425688</a></td><td class="lab">Kuil Haji</td><td class="muted">kuil Shinto di Prefektur Gunma, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135425689">Q135425689</a></td><td class="lab">Kuil Nakanosawa</td><td class="muted">kuil Shinto di Prefektur Gunma, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135425712">Q135425712</a></td><td class="lab">Kuil Okusawa</td><td class="muted">kuil Shinto di Prefektur Gunma, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135425719">Q135425719</a></td><td class="lab">Kuil Ōtori</td><td class="muted">kuil Shinto di Prefektur Gunma, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135425737">Q135425737</a></td><td class="lab">Kuil Sazagi</td><td class="muted">kuil Shinto di Prefektur Gunma, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135425747">Q135425747</a></td><td class="lab">Kuil Nagara</td><td class="muted">kuil Shinto di Prefektur Gunma, Jepang</td></tr>
@@ -7049,6 +7086,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135433690">Q135433690</a></td><td class="lab">Kuil Itsukushima</td><td class="muted">kuil Shinto di Prefektur Kagoshima, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135433693">Q135433693</a></td><td class="lab">Kuil Kushikino</td><td class="muted">kuil Shinto di Prefektur Kagoshima, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135433695">Q135433695</a></td><td class="lab">Kuil Shibi</td><td class="muted">kuil Shinto di Prefektur Kagoshima, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135433704">Q135433704</a></td><td class="lab">Kuil Hirayama</td><td class="muted">kuil Shinto di Prefektur Kagoshima, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135433720">Q135433720</a></td><td class="lab">Kuil Hayama</td><td class="muted">kuil Shinto di Prefektur Kagoshima, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135433744">Q135433744</a></td><td class="lab">Kuil Oikami</td><td class="muted">kuil Shinto di Prefektur Kagoshima, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135433786">Q135433786</a></td><td class="lab">Kuil Ichijō</td><td class="muted">kuil Shinto di Prefektur Kagoshima, Jepang</td></tr>
@@ -7409,18 +7447,21 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135460801">Q135460801</a></td><td class="lab">Kuil Nakao</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135460804">Q135460804</a></td><td class="lab">Kuil Uenoyama</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135460870">Q135460870</a></td><td class="lab">Kuil Shimoyama</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135460895">Q135460895</a></td><td class="lab">Kuil Kazamaki</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135460899">Q135460899</a></td><td class="lab">Kuil Kosuga</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135460901">Q135460901</a></td><td class="lab">Kuil Shikasho</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135460932">Q135460932</a></td><td class="lab">Kuil Tsurugi</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135460944">Q135460944</a></td><td class="lab">Kuil Fuji</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135460947">Q135460947</a></td><td class="lab">Kuil Mononobe</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135460961">Q135460961</a></td><td class="lab">Kuil Tenjin-sha</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135460973">Q135460973</a></td><td class="lab">Kuil Hirayama</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135460975">Q135460975</a></td><td class="lab">Kuil Kurohime</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135460996">Q135460996</a></td><td class="lab">Kuil Kamo</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135461015">Q135461015</a></td><td class="lab">Kuil Asaino</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135461042">Q135461042</a></td><td class="lab">Kuil Sumiyoshi-sha</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135461043">Q135461043</a></td><td class="lab">Kuil Takahashi</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135461060">Q135461060</a></td><td class="lab">Kuil Kashima</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135461061">Q135461061</a></td><td class="lab">Kuil Kazamaki</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135461067">Q135461067</a></td><td class="lab">Kuil Shinbo</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135461100">Q135461100</a></td><td class="lab">Kuil Toyokuni</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135461102">Q135461102</a></td><td class="lab">Kuil Haguro-sha</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
@@ -7513,6 +7554,7 @@ Q702042	Lid	&quot;Kuil Hie&quot;</textarea><p class="muted">Paste-ready. Deliver
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135462040">Q135462040</a></td><td class="lab">Kuil Onamuchi</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135462059">Q135462059</a></td><td class="lab">Kuil Kusanagi-sha</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135462065">Q135462065</a></td><td class="lab">Kuil Makishinmei-gu</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
+<tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135462075">Q135462075</a></td><td class="lab">Kuil Kazamaki</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135462079">Q135462079</a></td><td class="lab">Kuil Kotohira-sha</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135462114">Q135462114</a></td><td class="lab">Kuil Fuji</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
 <tr><td class="q"><a href="https://www.wikidata.org/wiki/Q135462117">Q135462117</a></td><td class="lab">Kuil Ōyamato</td><td class="muted">kuil Shinto di Prefektur Niigata, Jepang</td></tr>
